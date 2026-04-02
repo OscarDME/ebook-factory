@@ -1,0 +1,16 @@
+{
+  "title": "BOSKI MAKARON — BEZGLUTENOWY",
+  "subtitle": "Domowy makaron o idealnej teksturze — bez glutenu, bez kompromisów",
+  "tipo": "recetario_bono",
+  "theme": "recetario",
+  "language": "Polish",
+  "author": "Anna Kowalska",
+  "audience": "Amantes de la pasta que quieren hacer pasta fresca casera sin gluten con textura auténtica.",
+  "tone": "Artesanal, italiano, apasionado. Como un maestro pastificio enseñando su arte.",
+  "target": {
+    "pages": 70,
+    "wordCount": 24000,
+    "recipes": 40
+  },
+  "imageStyle": "professional food photography, Italian pasta making, flour dust, rustic Italian kitchen, warm lighting, no text"
+}

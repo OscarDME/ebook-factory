@@ -1,0 +1,16 @@
+{
+  "title": "BIZCOCHOS SALUDABLES",
+  "subtitle": "Bizcochos húmedos y tiernos, perfectos para el desayuno o la merienda",
+  "tipo": "recetario_bono",
+  "theme": "recetario",
+  "language": "Español",
+  "author": "Isabella Conti",
+  "audience": "Familias que buscan opciones dulces saludables sin gluten para el desayuno y la merienda.",
+  "tone": "Dulce, hogareño, fácil de seguir. Recetas que cualquiera puede hacer.",
+  "target": {
+    "pages": 50,
+    "wordCount": 16000,
+    "recipes": 25
+  },
+  "imageStyle": "professional food photography, warm bakery lighting, rustic wooden table, flour dust, artisan style, shallow depth of field, no text, no letters, no words"
+}

@@ -1,0 +1,17 @@
+{
+  "title": "MOJA ZDRAVA PEKARA",
+  "subtitle": "Preko 500 recepata bez glutena za hleb, picu, pastu i peciva",
+  "tipo": "recetario",
+  "theme": "recetario",
+  "language": "Serbian",
+  "author": "Ana Jovanović",
+  "audience": "Personas con celiaquía, sensibilidad al gluten o familias que buscan alternativas saludables sin sacrificar el sabor del pan, la pizza y la repostería tradicional.",
+  "tone": "Cálido, maternal, inspirador y práctico. Como una chef que te guía con amor y experiencia.",
+  "target": {
+    "pages": 280,
+    "wordCount": 100000,
+    "chapters": 20,
+    "recipesPerChapter": 25
+  },
+  "imageStyle": "professional food photography, warm bakery lighting, rustic wooden table, flour dust, artisan style, shallow depth of field, no text, no letters, no words"
+}

@@ -1,0 +1,186 @@
+{
+  "bookTitle": "DONAS Y CROISSANTS SIN GLUTEN",
+  "subtitle": "Masas suaves, capas hojaldradas y resultados dignos de panadería",
+  "chapters": [
+    {
+      "n": 1,
+      "title": "Introducción a la Panadería Sin Gluten",
+      "description": "Descubre los secretos para lograr texturas perfectas en masas sin gluten. Entenderás las harinas y combinaciones clave, así como técnicas fundamentales.",
+      "recipes": [
+        {
+          "name": "Premezcla de Harinas Sin Gluten Básica",
+          "difficulty": "Fácil",
+          "time": "10 minutos",
+          "servings": 1000,
+          "imagePrompt": "A bowl filled with a mixture of gluten-free flours, such as rice flour, tapioca starch, and potato starch, with measuring cups and spoons scattered around. Natural lighting."
+        },
+        {
+          "name": "Goma Xantana Casera (Opcional)",
+          "difficulty": "Fácil",
+          "time": "5 minutos",
+          "servings": 100,
+          "imagePrompt": "A small jar containing a fine white powder, labeled 'Xanthan Gum Substitute'. A wooden spoon rests beside it. Soft studio lighting."
+        },
+        {
+          "name": "Levadura Activa Seca: Activación Perfecta",
+          "difficulty": "Fácil",
+          "time": "15 minutos",
+          "servings": 50,
+          "imagePrompt": "A clear glass bowl with warm water and active dry yeast bubbling on the surface. A wooden spoon is stirring the mixture. Overhead shot with natural light."
+        }
+      ],
+      "imagePrompt": "An assortment of gluten-free flours, starches, and binders neatly arranged on a wooden countertop, ready for baking. Soft, natural light."
+    },
+    {
+      "n": 2,
+      "title": "Donas Irresistibles: Clásicas y Rellenas",
+      "description": "Explora el mundo de las donas sin gluten, desde las clásicas glaseadas hasta las rellenas de cremas decadentes. Logra una miga esponjosa y un exterior ligeramente crujiente.",
+      "recipes": [
+        {
+          "name": "Donas Glaseadas Clásicas Sin Gluten",
+          "difficulty": "Media",
+          "time": "45 minutos",
+          "servings": 12,
+          "imagePrompt": "A stack of fluffy gluten-free glazed donuts, glistening with a simple white glaze, on a rustic wooden board. A few crumbs are scattered around. Bright, inviting light."
+        },
+        {
+          "name": "Donas de Chocolate Fundido Sin Gluten",
+          "difficulty": "Media",
+          "time": "50 minutos",
+          "servings": 12,
+          "imagePrompt": "A close-up of decadent gluten-free chocolate donuts generously coated in rich dark chocolate ganache, with sprinkles. A bite is taken out of one donut. Moody, dramatic lighting."
+        },
+        {
+          "name": "Donas Rellenas de Crema Pastelera Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "1 hora 15 minutos",
+          "servings": 10,
+          "imagePrompt": "A cut-open gluten-free donut revealing a generous filling of smooth vanilla pastry cream. A dusting of powdered sugar on top. Soft, warm lighting."
+        },
+        {
+          "name": "Donas de Canela y Azúcar Sin Gluten",
+          "difficulty": "Media",
+          "time": "40 minutos",
+          "servings": 12,
+          "imagePrompt": "Golden brown gluten-free donuts rolled in a fragrant mixture of cinnamon and sugar, arranged on a cooling rack. Sunlight streams from the side."
+        }
+      ],
+      "imagePrompt": "A colorful assortment of freshly baked gluten-free donuts, some glazed, some dusted with sugar, and some filled, displayed on a bakery counter. Natural light."
+    },
+    {
+      "n": 3,
+      "title": "Croissants Perfectos: Capas de Delicia",
+      "description": "Domina la técnica del hojaldrado sin gluten para crear croissants escamosos y aireados. Aprenderás el laminado y la fermentación para un resultado profesional.",
+      "recipes": [
+        {
+          "name": "Masa de Croissant Sin Gluten Base",
+          "difficulty": "Avanzada",
+          "time": "2 horas (más tiempo de enfriamiento)",
+          "servings": 12,
+          "imagePrompt": "A close-up of a well-laminated gluten-free dough, showing distinct layers of butter and dough. It's on a floured surface. Overhead shot with soft lighting."
+        },
+        {
+          "name": "Croissants Clásicos Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "3 horas (incluyendo horneado)",
+          "servings": 10,
+          "imagePrompt": "Golden-brown, flaky gluten-free croissants arranged elegantly on a white ceramic plate. Steam subtly rises from one. Soft morning light."
+        },
+        {
+          "name": "Croissants de Chocolate (Pain au Chocolat) Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "3 horas 15 minutos",
+          "servings": 10,
+          "imagePrompt": "Two exquisite gluten-free chocolate croissants, one cut to reveal melted dark chocolate inside, placed on a slate serving board. Dim, warm lighting."
+        },
+        {
+          "name": "Croissants de Almendra Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "3 horas 30 minutos",
+          "servings": 10,
+          "imagePrompt": "A beautiful gluten-free almond croissant, dusted with powdered sugar and topped with toasted slivered almonds, on a rustic wooden table. Natural afternoon light."
+        }
+      ],
+      "imagePrompt": "A baker's hands carefully folding and laminating a large sheet of gluten-free dough on a marble countertop, emphasizing the layers. Soft, directional light."
+    },
+    {
+      "n": 4,
+      "title": "Bollería Dulce y Salada Sin Gluten",
+      "description": "Amplía tu repertorio con otras delicias sin gluten, desde bollos dulces hasta opciones saladas para acompañar. Experimenta con diferentes formas y rellenos.",
+      "recipes": [
+        {
+          "name": "Bollos de Canela Sin Gluten",
+          "difficulty": "Media",
+          "time": "1 hora",
+          "servings": 8,
+          "imagePrompt": "Fluffy gluten-free cinnamon rolls, topped with a creamy cream cheese frosting, arranged in a baking dish. A swirl of frosting drips down the side. Cozy, warm lighting."
+        },
+        {
+          "name": "Panecillos Dulces de Naranja Sin Gluten",
+          "difficulty": "Media",
+          "time": "1 hora 10 minutos",
+          "servings": 10,
+          "imagePrompt": "Soft, golden gluten-free sweet orange rolls, lightly glazed, stacked on a vintage cake stand. Fresh orange slices nearby. Bright, cheerful light."
+        },
+        {
+          "name": "Palmeritas de Hojaldre Sin Gluten (Palmiers)",
+          "difficulty": "Avanzada",
+          "time": "1 hora 30 minutos",
+          "servings": 15,
+          "imagePrompt": "Crispy, caramelized gluten-free palmiers, shaped like palm leaves, dusted with granulated sugar, on a parchment-lined baking sheet. Close-up shot."
+        },
+        {
+          "name": "Trenza de Frutas Dulce Sin Gluten",
+          "difficulty": "Media",
+          "time": "1 hora 20 minutos",
+          "servings": 8,
+          "imagePrompt": "A beautiful braided gluten-free sweet bread filled with mixed berries, dusted with powdered sugar. Arranged on a wooden cutting board. Soft, diffused light."
+        }
+      ],
+      "imagePrompt": "A delightful spread of assorted gluten-free sweet pastries, including rolls, braids, and palmiers, on a rustic wooden table. Natural light filtering through a window."
+    },
+    {
+      "n": 5,
+      "title": "Técnicas Avanzadas y Soluciones Creativas",
+      "description": "Perfecciona tus habilidades con técnicas avanzadas como el uso de fermentos, masa madre sin gluten, y obtén soluciones creativas para tus creaciones.",
+      "recipes": [
+        {
+          "name": "Masa Madre Sin Gluten (Starter)",
+          "difficulty": "Avanzada",
+          "time": "7 días (mantenimiento diario)",
+          "servings": 200,
+          "imagePrompt": "A bubbly, active gluten-free sourdough starter in a glass jar, showing signs of fermentation. A wooden spoon rests beside it. Overhead shot with natural light."
+        },
+        {
+          "name": "Croissants con Masa Madre Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "4 horas (más tiempo de fermentación)",
+          "servings": 10,
+          "imagePrompt": "A perfectly baked gluten-free croissant made with sourdough starter, showcasing its airy crumb structure and golden crust. A small slice is taken. Studio lighting."
+        },
+        {
+          "name": "Pan Dulce de Masa Madre Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "3 horas 30 minutos (más tiempo de fermentación)",
+          "servings": 12,
+          "imagePrompt": "A rustic loaf of gluten-free sweet bread, made with sourdough, with a beautifully scored crust and a slightly open crumb. Arranged on a linen cloth. Soft, natural light."
+        },
+        {
+          "name": "Eclairs Sin Gluten con Crema Diplomat",
+          "difficulty": "Avanzada",
+          "time": "1 hora 30 minutos",
+          "servings": 8,
+          "imagePrompt": "Elegant gluten-free eclairs filled with delicate diplomat cream and topped with a glossy chocolate glaze. A single éclair is bitten. Sophisticated lighting."
+        },
+        {
+          "name": "Profiteroles Rellenos de Chantilly Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "1 hora 15 minutos",
+          "servings": 15,
+          "imagePrompt": "Light and airy gluten-free profiteroles generously filled with fresh whipped cream and lightly dusted with powdered sugar. Arranged in a circle. Bright, clean lighting."
+        }
+      ],
+      "imagePrompt": "A baker meticulously working with a gluten-free sourdough starter and dough, highlighting the complex process of creating advanced gluten-free baked goods. Soft, focused lighting."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Rețete de Boluri Proteice",
+  "subtitle": "Boluri Sănătoase și Bogate în Proteine — Pregătite pentru Congelator",
+  "author": "Andrei Munteanu",
+  "language": "Romanian",
+  "theme": "recetario",
+  "tipo": "recetario",
+  "tocTitle": "Cuprins",
+  "skipBlockPages": true,
+  "recipesDir": "../../src/data/bonos/generated/bowls-proteicos-freezer",
+  "target": { "pages": 200 },
+  "ui": {
+    "prepTime": "Timp de pregătire",
+    "servings": "Porții",
+    "protein": "Proteine",
+    "ingredients": "Ingrediente",
+    "instructions": "Instrucțiuni",
+    "nutrition": "Informații Nutriționale",
+    "kcal": "kcal",
+    "protein_label": "Proteine",
+    "carbs": "Carbohidrați",
+    "fat": "Grăsimi",
+    "minutes": "min",
+    "step": "Pas",
+    "tags": "Etichete"
+  }
+}

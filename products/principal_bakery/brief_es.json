@@ -1,0 +1,17 @@
+{
+  "title": "MI PANADERÍA SALUDABLE",
+  "subtitle": "Más de 500 recetas sin gluten para disfrutar del pan, la pizza, la pasta y la repostería sin renunciar al sabor",
+  "tipo": "recetario",
+  "theme": "recetario",
+  "language": "Español",
+  "author": "Isabella Conti",
+  "audience": "Personas con celiaquía, sensibilidad al gluten o familias que buscan alternativas saludables sin sacrificar el sabor del pan, la pizza y la repostería tradicional.",
+  "tone": "Cálido, maternal, inspirador y práctico. Como una chef que te guía con amor y experiencia.",
+  "target": {
+    "pages": 280,
+    "wordCount": 100000,
+    "chapters": 20,
+    "recipesPerChapter": 25
+  },
+  "imageStyle": "professional food photography, warm bakery lighting, rustic wooden table, flour dust, artisan style, shallow depth of field, no text, no letters, no words"
+}

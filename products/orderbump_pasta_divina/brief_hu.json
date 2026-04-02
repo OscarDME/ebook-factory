@@ -1,0 +1,16 @@
+{
+  "title": "ISTENI TÉSZTA — GLUTÉNMENTES",
+  "subtitle": "Házi tészta tökéletes textúrával — glutén nélkül, kompromisszumok nélkül",
+  "tipo": "recetario_bono",
+  "theme": "recetario",
+  "language": "Hungarian",
+  "author": "Nagy Anna",
+  "audience": "Amantes de la pasta que quieren hacer pasta fresca casera sin gluten con textura auténtica.",
+  "tone": "Artesanal, italiano, apasionado. Como un maestro pastificio enseñando su arte.",
+  "target": {
+    "pages": 70,
+    "wordCount": 24000,
+    "recipes": 40
+  },
+  "imageStyle": "professional food photography, Italian pasta making, flour dust, rustic Italian kitchen, warm lighting, no text"
+}

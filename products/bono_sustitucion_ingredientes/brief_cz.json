@@ -1,0 +1,16 @@
+{
+  "title": "PRŮVODCE NAHRAZOVÁNÍM INGREDIENCÍ",
+  "subtitle": "Vyměňte ingredience a opravte jakýkoli recept bez hádání",
+  "tipo": "guia",
+  "theme": "recetario",
+  "language": "Czech",
+  "author": "Petra Nováková",
+  "audience": "Cualquier persona que cocina sin gluten y necesita saber cómo adaptar recetas tradicionales.",
+  "tone": "Claro, técnico pero accesible. Manual de referencia rápida.",
+  "target": {
+    "pages": 40,
+    "wordCount": 12000,
+    "chapters": 6
+  },
+  "imageStyle": "flat illustration, kitchen ingredients, clean modern, warm colors, light background, no text, no letters"
+}

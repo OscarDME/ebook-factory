@@ -1,0 +1,30 @@
+{
+  "title": "Guía de Organización, Meal Prep y Conservación",
+  "subtitle": "Trucos Profesionales para Preparar, Guardar y Conservar tus Ensaladas Toda la Semana",
+  "author": "",
+  "language": "Español",
+  "theme": "recetario",
+  "tipo": "guia",
+  "tocTitle": "Índice",
+  "target": {
+    "chapters": 6,
+    "wordCount": 15000
+  },
+  "audience": "Personas ocupadas que quieren comer ensaladas toda la semana sin perder tiempo",
+  "tone": "Práctico, organizado, motivador",
+  "ui": {
+    "prepTime": "Tiempo de preparación",
+    "servings": "Porciones",
+    "protein": "Proteína",
+    "ingredients": "Ingredientes",
+    "instructions": "Instrucciones",
+    "nutrition": "Información Nutricional",
+    "kcal": "kcal",
+    "protein_label": "Proteína",
+    "carbs": "Carbohidratos",
+    "fat": "Grasa",
+    "minutes": "min",
+    "step": "Paso",
+    "tags": "Etiquetas"
+  }
+}

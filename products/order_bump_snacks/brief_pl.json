@@ -1,0 +1,16 @@
+{
+  "title": "PRZEWODNIK PO ZDROWYCH PRZEKĄSKACH",
+  "subtitle": "100 szybkich przekąsek, które utrzymają Twoją energię bez sabotowania wyników",
+  "tipo": "bono_texto",
+  "theme": "horizontal",
+  "language": "Polish",
+  "author": "Tomasz Lewandowski",
+  "audience": "Personas que entrenan en casa y buscan opciones de alimentación rápidas y saludables para entre comidas.",
+  "tone": "Práctico, directo, motivador y fácil de aplicar",
+  "imageStyle": "minimal flat illustration, food photography style, fresh ingredients, clean modern, light background, no text",
+  "target": {
+    "pages": 40,
+    "wordCount": 10000,
+    "chapters": 4
+  }
+}

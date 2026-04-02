@@ -1,0 +1,16 @@
+{
+  "title": "GUDOMLIG PASTA — GLUTENFRI",
+  "subtitle": "Hemlagad pasta med perfekt textur — utan gluten, utan kompromisser",
+  "tipo": "recetario_bono",
+  "theme": "recetario",
+  "language": "Swedish",
+  "author": "Anna Andersson",
+  "audience": "Amantes de la pasta que quieren hacer pasta fresca casera sin gluten con textura auténtica.",
+  "tone": "Artesanal, italiano, apasionado. Como un maestro pastificio enseñando su arte.",
+  "target": {
+    "pages": 70,
+    "wordCount": 24000,
+    "recipes": 40
+  },
+  "imageStyle": "professional food photography, Italian pasta making, flour dust, rustic Italian kitchen, warm lighting, no text"
+}

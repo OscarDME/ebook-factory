@@ -1,0 +1,16 @@
+{
+  "title": "HÄLSOSAM MÅLTIDSPLANERARE",
+  "subtitle": "Planera din vecka, spara tid och var konsekvent från dag ett",
+  "tipo": "planner",
+  "theme": "recetario",
+  "language": "Swedish",
+  "author": "Anna Andersson",
+  "audience": "Personas que necesitan organizar su semana de comidas sin gluten de forma práctica.",
+  "tone": "Organizado, motivador, minimalista. Herramienta práctica.",
+  "target": {
+    "pages": 35,
+    "wordCount": 10000,
+    "chapters": 4
+  },
+  "imageStyle": "flat illustration, kitchen ingredients, clean modern, warm colors, light background, no text, no letters"
+}

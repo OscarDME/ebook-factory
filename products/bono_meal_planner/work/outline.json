@@ -1,0 +1,51 @@
+{
+  "bookTitle": "PLANIFICADOR DE COMIDAS SALUDABLES",
+  "subtitle": "Planifica tu semana, ahorra tiempo y mantén la constancia desde el día uno",
+  "chapters": [
+    {
+      "n": 1,
+      "title": "Cómo planificar comidas sin gluten",
+      "goal": "Enseñar los fundamentos para planificar comidas que sean nutritivas y libres de gluten, adaptándose a las necesidades individuales.",
+      "sections": [
+        "Introducción a la alimentación sin gluten",
+        "Principios de la planificación de comidas saludables",
+        "Estrategias para la sustitución de ingredientes con gluten"
+      ],
+      "imagePrompt": "A clean, modern kitchen counter with fresh gluten-free ingredients like vegetables, fruits, and lean proteins, a notebook, and a pen, suggesting organization and healthy eating."
+    },
+    {
+      "n": 2,
+      "title": "Plantillas semanales (4 semanas)",
+      "goal": "Proporcionar plantillas estructuradas para que el usuario organice sus comidas de forma semanal durante un mes, facilitando la variedad y el equilibrio.",
+      "sections": [
+        "Semana 1: Desayunos, almuerzos y cenas",
+        "Semana 2: Variedad y nuevas recetas",
+        "Semana 3: Adaptación a gustos y tiempo disponible",
+        "Semana 4: Consolidación de hábitos"
+      ],
+      "imagePrompt": "A weekly meal planner template with colorful sections for breakfast, lunch, and dinner, showing handwritten notes and checkmarks, conveying a sense of accomplishment and planning."
+    },
+    {
+      "n": 3,
+      "title": "Listas de compras",
+      "goal": "Guiar al usuario en la creación de listas de compras eficientes y basadas en la planificación semanal, minimizando el desperdicio y optimizando las compras.",
+      "sections": [
+        "Cómo crear listas de compras inteligentes",
+        "Categorización de ingredientes por secciones del supermercado",
+        "Consejos para comprar de forma económica y sostenible"
+      ],
+      "imagePrompt": "A neatly organized shopping list with categories like 'Produce', 'Proteins', 'Grains', and 'Pantry Staples', accompanied by a shopping cart icon and a healthy grocery bag."
+    },
+    {
+      "n": 4,
+      "title": "Meal prep y batch cooking",
+      "goal": "Explicar las técnicas de preparación de comidas por adelantado (meal prep) y cocción en lotes (batch cooking) para ahorrar tiempo y asegurar comidas saludables listas para consumir.",
+      "sections": [
+        "Beneficios del meal prep y batch cooking",
+        "Ejemplos prácticos de preparación de comidas",
+        "Almacenamiento y conservación de alimentos preparados"
+      ],
+      "imagePrompt": "A visually appealing arrangement of pre-portioned meals in clear containers, showcasing variety and freshness, with an emphasis on efficiency and healthy lifestyle."
+    }
+  ]
+}

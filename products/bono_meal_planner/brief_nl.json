@@ -1,0 +1,16 @@
+{
+  "title": "GEZONDE MAALTIJDPLANNER",
+  "subtitle": "Plan je week, bespaar tijd en blijf consistent vanaf dag één",
+  "tipo": "planner",
+  "theme": "recetario",
+  "language": "Dutch",
+  "author": "Sophie van Dijk",
+  "audience": "Personas que necesitan organizar su semana de comidas sin gluten de forma práctica.",
+  "tone": "Organizado, motivador, minimalista. Herramienta práctica.",
+  "target": {
+    "pages": 35,
+    "wordCount": 10000,
+    "chapters": 4
+  },
+  "imageStyle": "flat illustration, kitchen ingredients, clean modern, warm colors, light background, no text, no letters"
+}

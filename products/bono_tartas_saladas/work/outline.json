@@ -1,0 +1,172 @@
+{
+  "bookTitle": "TARTAS SALADAS SIN GLUTEN",
+  "subtitle": "Bases para tartas y rellenos salados — simples, deliciosos y confiables",
+  "chapters": [
+    {
+      "n": 1,
+      "title": "Bases Versátiles Sin Gluten",
+      "description": "Descubre la clave para tartas saladas perfectas: bases crujientes y sabrosas, libres de gluten, que se adaptan a cualquier relleno.",
+      "recipes": [
+        {
+          "name": "Base Clásica de Harina de Arroz y Almendra",
+          "difficulty": "Fácil",
+          "time": "30 minutos",
+          "servings": 6,
+          "imagePrompt": "Food photography of a golden-brown, round gluten-free tart crust, slightly puffed in the center, on a rustic wooden board."
+        },
+        {
+          "name": "Base Crujiente de Semillas y Psyllium",
+          "difficulty": "Fácil",
+          "time": "35 minutos",
+          "servings": 6,
+          "imagePrompt": "Close-up food photography of a textured gluten-free tart base studded with visible seeds like flax and sunflower, showing a crispy edge."
+        },
+        {
+          "name": "Base de Maíz y Alforfón con Hierbas",
+          "difficulty": "Media",
+          "time": "40 minutos",
+          "servings": 6,
+          "imagePrompt": "Overhead food photography of a delicate gluten-free tart base infused with fresh green herbs, resting on a white marble surface."
+        }
+      ],
+      "imagePrompt": "A collection of beautifully prepared gluten-free tart bases in different shapes and textures, arranged invitingly on a light-colored countertop."
+    },
+    {
+      "n": 2,
+      "title": "Verduras de Temporada y Sabores del Huerto",
+      "description": "Celebra la frescura con tartas repletas de verduras de temporada, combinadas con quesos y hierbas aromáticas para un festín saludable.",
+      "recipes": [
+        {
+          "name": "Tarta de Espárragos, Queso de Cabra y Limón",
+          "difficulty": "Media",
+          "time": "50 minutos",
+          "servings": 6,
+          "imagePrompt": "Food photography of a rustic gluten-free tart filled with bright green asparagus spears, crumbled goat cheese, and a hint of lemon zest, in natural light."
+        },
+        {
+          "name": "Tarta de Puerros Caramelizados y Tomillo",
+          "difficulty": "Media",
+          "time": "55 minutos",
+          "servings": 6,
+          "imagePrompt": "Elegant food photography of a gluten-free tart with deeply caramelized leeks and fresh thyme sprigs, served on a dark slate plate."
+        },
+        {
+          "name": "Tarta de Calabacín, Menta y Queso Feta",
+          "difficulty": "Fácil",
+          "time": "45 minutos",
+          "servings": 6,
+          "imagePrompt": "Vibrant food photography of a gluten-free tart showcasing thinly sliced zucchini, fresh mint leaves, and crumbled feta cheese, with a shallow depth of field."
+        },
+        {
+          "name": "Tarta de Champiñones Salteados, Ajo y Perejil",
+          "difficulty": "Fácil",
+          "time": "40 minutos",
+          "servings": 6,
+          "imagePrompt": "Hearty food photography of a gluten-free tart generously filled with golden-brown sautéed mushrooms, garlic, and fresh parsley."
+        }
+      ],
+      "imagePrompt": "A vibrant spread of gluten-free savory tarts featuring an abundance of fresh vegetables and herbs, presented on a wooden table."
+    },
+    {
+      "n": 3,
+      "title": "Proteínas Deliciosas y Rellenos Sustanciosos",
+      "description": "Explora combinaciones audaces con pollo, pescado y opciones vegetarianas para crear tartas saladas que satisfacen y deleitan.",
+      "recipes": [
+        {
+          "name": "Tarta de Pollo al Curry y Coco",
+          "difficulty": "Media",
+          "time": "1 hora",
+          "servings": 6,
+          "imagePrompt": "Exotic food photography of a gluten-free tart with a rich, creamy curry chicken and coconut filling, garnished with cilantro."
+        },
+        {
+          "name": "Tarta de Salmón Ahumado, Eneldo y Crema Agria",
+          "difficulty": "Fácil",
+          "time": "45 minutos",
+          "servings": 6,
+          "imagePrompt": "Refined food photography of a gluten-free tart topped with delicate slices of smoked salmon, fresh dill, and a dollop of sour cream."
+        },
+        {
+          "name": "Tarta de Lentejas, Espinacas y Romero",
+          "difficulty": "Media",
+          "time": "1 hora 15 minutos",
+          "servings": 6,
+          "imagePrompt": "Earthy food photography of a hearty gluten-free tart filled with a savory mixture of lentils, spinach, and fragrant rosemary."
+        },
+        {
+          "name": "Tarta de Cerdo Desmenuzado BBQ y Maíz Dulce",
+          "difficulty": "Media",
+          "time": "1 hora 30 minutos",
+          "servings": 6,
+          "imagePrompt": "Comfort food photography of a gluten-free tart filled with smoky BBQ pulled pork and sweet corn kernels, with a golden crust."
+        }
+      ],
+      "imagePrompt": "A selection of substantial gluten-free savory tarts showcasing various protein-rich fillings like chicken, fish, and lentils."
+    },
+    {
+      "n": 4,
+      "title": "Sabores Mediterráneos y Toques Exóticos",
+      "description": "Viaja a través de sabores vibrantes con inspiraciones mediterráneas y toques exóticos, perfectos para sorprender en cualquier ocasión.",
+      "recipes": [
+        {
+          "name": "Tarta de Alcachofas, Aceitunas y Pimientos Rojos Asados",
+          "difficulty": "Media",
+          "time": "50 minutos",
+          "servings": 6,
+          "imagePrompt": "Vibrant food photography of a gluten-free Mediterranean tart filled with artichoke hearts, Kalamata olives, and roasted red peppers."
+        },
+        {
+          "name": "Tarta de Berenjenas Ahumadas, Tahini y Comino",
+          "difficulty": "Media",
+          "time": "1 hora",
+          "servings": 6,
+          "imagePrompt": "Intriguing food photography of a gluten-free tart with a smoky eggplant and tahini filling, seasoned with cumin, on a patterned plate."
+        },
+        {
+          "name": "Tarta de Tomate Seco, Albahaca y Piñones",
+          "difficulty": "Fácil",
+          "time": "40 minutos",
+          "servings": 6,
+          "imagePrompt": "Sun-drenched food photography of a gluten-free tart bursting with sun-dried tomatoes, fresh basil leaves, and toasted pine nuts."
+        },
+        {
+          "name": "Tarta de Cordero Especiado con Yogur y Menta",
+          "difficulty": "Avanzada",
+          "time": "1 hora 30 minutos",
+          "servings": 6,
+          "imagePrompt": "Bold food photography of a gluten-free tart with a rich, spiced lamb filling, topped with a swirl of cooling yogurt and fresh mint."
+        }
+      ],
+      "imagePrompt": "A vibrant display of gluten-free savory tarts inspired by Mediterranean and Middle Eastern flavors, featuring colorful ingredients."
+    },
+    {
+      "n": 5,
+      "title": "Tartas Dulces con Giro Salado",
+      "description": "Descubre cómo ingredientes tradicionalmente dulces pueden transformarse en rellenos salados sorprendentes, creando tartas únicas e inolvidables.",
+      "recipes": [
+        {
+          "name": "Tarta de Manzana Verde, Queso Azul y Nueces",
+          "difficulty": "Media",
+          "time": "55 minutos",
+          "servings": 6,
+          "imagePrompt": "Surprising food photography of a gluten-free tart with thin slices of green apple, pockets of blue cheese, and crunchy walnuts, on a dark background."
+        },
+        {
+          "name": "Tarta de Higos Frescos, Prosciutto y Balsámico",
+          "difficulty": "Fácil",
+          "time": "45 minutos",
+          "servings": 6,
+          "imagePrompt": "Sophisticated food photography of a gluten-free tart topped with fresh figs, delicate prosciutto slices, and a balsamic glaze drizzle."
+        },
+        {
+          "name": "Tarta de Pera, Brie y Romero",
+          "difficulty": "Media",
+          "time": "50 minutos",
+          "servings": 6,
+          "imagePrompt": "Elegant food photography of a gluten-free tart featuring soft pear slices, melted brie cheese, and fresh rosemary sprigs."
+        }
+      ],
+      "imagePrompt": "An artistic arrangement of gluten-free savory tarts that creatively incorporate sweet ingredients like fruit and cheese."
+    }
+  ]
+}

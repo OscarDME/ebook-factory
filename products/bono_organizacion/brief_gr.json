@@ -1,0 +1,15 @@
+{
+  "title": "ΑΠΛΗ ΟΡΓΑΝΩΣΗ ΓΙΑ ΚΟΡΕΣΜΕΝΑ ΜΥΑΛΑ",
+  "subtitle": "Ένα σαφές σύστημα για να τακτοποιείς το μυαλό και τις εργασίες σου χωρίς άγχος",
+  "tipo": "bono",
+  "theme": "moderno",
+  "language": "Greek",
+  "author": "Kostas Papadopoulos",
+  "audience": "Personas con muchas responsabilidades que se sienten saturadas y no saben por dónde empezar.",
+  "tone": "Claro, ordenado, tranquilizador. Como un mentor que simplifica lo complejo.",
+  "target": {
+    "pages": 100,
+    "wordCount": 30000,
+    "chapters": 8
+  }
+}

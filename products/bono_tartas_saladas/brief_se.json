@@ -1,0 +1,16 @@
+{
+  "title": "GLUTENFRIA SALTA PAJER",
+  "subtitle": "Pajbottnar och salta fyllningar — enkla, läckra och pålitliga",
+  "tipo": "recetario_bono",
+  "theme": "recetario",
+  "language": "Swedish",
+  "author": "Anna Andersson",
+  "audience": "Personas que buscan opciones saladas sin gluten para almuerzos, cenas ligeras o reuniones.",
+  "tone": "Sofisticado pero accesible. Recetas elegantes fáciles de ejecutar.",
+  "target": {
+    "pages": 45,
+    "wordCount": 14000,
+    "recipes": 20
+  },
+  "imageStyle": "professional food photography, warm bakery lighting, rustic wooden table, flour dust, artisan style, shallow depth of field, no text, no letters, no words"
+}

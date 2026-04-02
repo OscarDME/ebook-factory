@@ -1,0 +1,28 @@
+{
+  "title": "1001 Rețete de Mic Dejun Sănătos",
+  "subtitle": "Cartea de Bucate Supremă pentru Mic Dejun — Din Toată Lumea",
+  "author": "Andrei Munteanu",
+  "language": "Romanian",
+  "theme": "recetario",
+  "tipo": "recetario",
+  "tocTitle": "Cuprins",
+"recipesDir": "../../src/data/desayunos/generated",
+  "target": {
+    "pages": 400
+  },
+  "ui": {
+    "prepTime": "Timp de pregătire",
+    "servings": "Porții",
+    "protein": "Proteine",
+    "ingredients": "Ingrediente",
+    "instructions": "Instrucțiuni",
+    "nutrition": "Informații Nutriționale",
+    "kcal": "kcal",
+    "protein_label": "Proteine",
+    "carbs": "Carbohidrați",
+    "fat": "Grăsimi",
+    "minutes": "min",
+    "step": "Pas",
+    "tags": "Etichete"
+  }
+}

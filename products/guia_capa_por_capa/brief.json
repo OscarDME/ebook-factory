@@ -1,0 +1,30 @@
+{
+  "title": "Guía del Método Capa por Capa",
+  "subtitle": "Cómo Armar Ensaladas Perfectas Paso a Paso con Más de 50 Ingredientes Ideales",
+  "author": "",
+  "language": "Español",
+  "theme": "recetario",
+  "tipo": "guia",
+  "tocTitle": "Índice",
+  "target": {
+    "chapters": 6,
+    "wordCount": 15000
+  },
+  "audience": "Personas que quieren ensaladas deliciosas sin aburrirse",
+  "tone": "Práctico, motivador, visual",
+  "ui": {
+    "prepTime": "Tiempo de preparación",
+    "servings": "Porciones",
+    "protein": "Proteína",
+    "ingredients": "Ingredientes",
+    "instructions": "Instrucciones",
+    "nutrition": "Información Nutricional",
+    "kcal": "kcal",
+    "protein_label": "Proteína",
+    "carbs": "Carbohidratos",
+    "fat": "Grasa",
+    "minutes": "min",
+    "step": "Paso",
+    "tags": "Etiquetas"
+  }
+}

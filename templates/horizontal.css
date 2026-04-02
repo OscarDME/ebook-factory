@@ -1,0 +1,353 @@
+/* ======================================================= */
+/* TEMA FITNESS PREMIUM - 12 WEEK WORKOUT (LANDSCAPE)      */
+/* ======================================================= */
+
+/* Importar fuentes de Google */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:ital,wght@0,700;0,900;1,900&display=swap');
+
+@page {
+  size: A4 landscape;
+  margin: 18mm 22mm; /* Márgenes amplios para respirar */
+}
+
+:root {
+  --bg: #ffffff;
+  --ink: #0F172A;        /* Negro carbón premium */
+  --muted: #64748B;      /* Gris técnico */
+  --accent: #FF4F00;     /* Naranja Neón Deportivo */
+  --accent-soft: rgba(255, 79, 0, 0.08);
+  --line: #E2E8F0;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--ink);
+  background-color: var(--bg);
+}
+
+.book {
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+/* ======================================================= */
+/* PORTADA (COVER)                                         */
+/* ======================================================= */
+h1.cover-title {
+  font-family: "Montserrat", sans-serif;
+  font-size: 72px;
+  font-weight: 900;
+  text-align: center;
+  text-transform: uppercase;
+  color: var(--ink);
+  letter-spacing: -0.03em;
+  line-height: 1;
+  margin: 18vh 0 10px 0;
+  border-bottom: none; /* Quita la raya de los h1 normales */
+  padding-bottom: 0;
+}
+
+/* La palabra "2026" o parte del título en color acento (si aplica) */
+h1.cover-title::after {
+  content: "";
+  display: block;
+  width: 120px;
+  height: 8px;
+  background-color: var(--accent);
+  margin: 25px auto 0 auto;
+}
+
+h2.cover-subtitle {
+  font-family: "Montserrat", sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  text-align: center;
+  color: var(--accent);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-top: 0;
+  background: none; /* Quita el fondo negro de los h2 normales */
+  transform: none;  /* Quita la inclinación de los h2 normales */
+  padding: 0;
+  display: block;
+}
+
+p.cover-author {
+  text-align: center;
+  font-family: "Montserrat", sans-serif;
+  font-size: 16px;
+  color: var(--muted);
+  margin-top: 40px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ======================================================= */
+/* UTILIDADES                                              */
+/* ======================================================= */
+.pagebreak {
+  break-before: page;
+  page-break-before: always;
+  clear: both; /* Vital para limpiar las imágenes flotantes */
+}
+
+/* ======================================================= */
+/* TÍTULOS DE CONTENIDO                                    */
+/* ======================================================= */
+
+/* H1: Título de la Semana */
+h1 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 48px;
+  font-weight: 900;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin: 0 0 30px 0;
+  padding-bottom: 15px;
+  border-bottom: 4px solid var(--ink);
+  letter-spacing: -0.02em;
+}
+
+/* H2: Título de los Días (Ej. DÍA 1: PECHO Y TRÍCEPS) */
+h2 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  background-color: var(--ink);
+  color: #ffffff;
+  display: inline-block;
+  padding: 8px 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin: 40px 0 25px 0;
+  transform: skewX(-10deg); /* Toque de velocidad/deporte */
+}
+
+/* Enderezar el texto dentro de la caja inclinada */
+h2::before {
+  content: '';
+  display: inline-block;
+}
+
+/* H3: Nombre del Ejercicio */
+h3 {
+  clear: both; /* Asegura que el siguiente ejercicio baje si la imagen anterior es muy alta */
+  font-family: "Montserrat", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--accent);
+  text-transform: uppercase;
+  margin: 30px 0 15px 0;
+  display: flex;
+  align-items: center;
+}
+
+/* Pequeño cuadrado decorativo antes del nombre del ejercicio */
+h3::before {
+  content: "";
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  background-color: var(--accent);
+  margin-right: 12px;
+}
+
+/* ======================================================= */
+/* LAYOUT DE EJERCICIOS (IMAGEN IZQ, TEXTO DER)            */
+/* ======================================================= */
+
+/* Magia para que la imagen se quede a la izquierda y el texto fluya */
+p > img[src*="images/"] {
+  float: left;
+  width: 240px;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 16px;
+  margin: 0 30px 20px 0;
+  border: 1px solid var(--line);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+  background-color: #FAFAFA;
+}
+
+/* ======================================================= */
+/* LISTAS Y TEXTO (Series, Repeticiones, Tips)             */
+/* ======================================================= */
+
+ul, ol {
+  margin: 0 0 20px 0;
+  padding: 0 0 0 24px;
+  list-style: none;
+}
+
+/* Solo empujar listas cuando están justo después de una imagen flotante */
+p > img[src*="images/"] + ul,
+p > img[src*="images/"] + ol {
+  margin-left: 270px;
+  padding-left: 0;
+}
+
+/* Si hay texto normal (como la descripción del ejercicio) */
+p {
+  margin-bottom: 12px;
+}
+
+/* Viñetas personalizadas para las series/reps */
+ul li {
+  margin-bottom: 10px;
+  padding-left: 25px;
+  position: relative;
+  font-size: 15px;
+  color: var(--ink);
+}
+
+ul li::before {
+  content: "⚡"; /* Icono de energía */
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 14px;
+}
+
+/* Resaltar números (Series/Reps) automáticamente si van en negrita */
+strong {
+  font-weight: 600;
+  color: var(--ink);
+  background-color: var(--accent-soft);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+/* ======================================================= */
+/* BLOQUES DE NOTAS / TIPS DE ENTRENADOR                   */
+/* ======================================================= */
+blockquote {
+  clear: both; /* Limpia por si la imagen de arriba es larga */
+  background: var(--bg);
+  border: 2px solid var(--line);
+  border-left: 6px solid var(--accent);
+  padding: 18px 24px;
+  margin: 30px 0;
+  font-style: normal;
+  font-weight: 600;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+}
+
+blockquote p {
+  margin: 0;
+}
+
+/* ======================================================= */
+/* ESTILOS PARA TABLAS (RUTINAS Y NUTRICIÓN)               */
+/* ======================================================= */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 30px 0;
+  font-size: 14px;
+  text-align: left;
+  border-radius: 8px;
+  overflow: hidden; /* Esencial para que las esquinas redondeadas funcionen */
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.04); /* Sombra elegante */
+}
+
+/* El encabezado de la tabla (Headers) */
+table thead tr {
+  background-color: var(--ink); /* Negro carbón */
+  color: #ffffff;
+  text-transform: uppercase;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+/* Espaciado interno de las celdas */
+table th, 
+table td {
+  padding: 14px 18px;
+}
+
+/* Filas del cuerpo */
+table tbody tr {
+  border-bottom: 1px solid var(--line);
+  background-color: var(--bg);
+}
+
+/* Efecto cebra (filas alternas en gris súper claro) para no perderse leyendo */
+table tbody tr:nth-of-type(even) {
+  background-color: #F8FAFC; 
+}
+
+/* Borde naranja de acento al final de la tabla para cerrarla con fuerza */
+table tbody tr:last-of-type {
+  border-bottom: 3px solid var(--accent);
+}
+
+/* Resaltar la primera columna (el nombre del ejercicio) */
+table tbody td:first-child {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* ======================================================= */
+/* ÍNDICE (TOC)                                            */
+/* ======================================================= */
+.toc {
+  padding: 10px 0;
+}
+
+.toc h1 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 48px;
+  font-weight: 900;
+  text-transform: uppercase;
+  color: var(--ink);
+  border-bottom: 4px solid var(--ink);
+  padding-bottom: 15px;
+  margin-bottom: 30px;
+  letter-spacing: -0.02em;
+}
+
+.toc-list {
+  margin-top: 20px;
+}
+
+.toc-item {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+}
+
+/* Línea de puntos entre título y número */
+.toc-item::after {
+  content: "";
+  flex: 1;
+  border-bottom: 2px dotted var(--line);
+  margin: 0 14px;
+  order: 2;
+}
+
+.toc-item a {
+  font-family: "Montserrat", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  order: 1;
+}
+
+.toc-item a:hover {
+  color: var(--accent);
+}
+
+/* Barra naranja de acento al primer ítem del índice */
+.toc-item:first-child {
+  border-top: 3px solid var(--accent);
+  padding-top: 20px;
+}

@@ -1,0 +1,58 @@
+{
+  "productName": "Helados y Smoothies con Whey",
+  "language": "Español",
+  "outputDir": "src/data/whey_sorvetes/generated",
+  "generateImages": false,
+  "blocks": [
+    {
+      "name": "Helados Proteicos",
+      "sections": [
+        "Helados de Frutas",
+        "Helados de Chocolate",
+        "Helados Cremosos",
+        "Paletas de Hielo Fitness"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Smoothies Clásicos",
+      "sections": [
+        "Smoothies de Berry",
+        "Smoothies Tropicales",
+        "Smoothies de Banana",
+        "Smoothies de Mango"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Smoothies Especiales",
+      "sections": [
+        "Smoothies Verdes Detox",
+        "Smoothies de Café",
+        "Smoothies de Avena",
+        "Smoothies de Mantequilla de Maní"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Smoothie Bowls",
+      "sections": [
+        "Açaí Bowls Proteicos",
+        "Bowls de Frutas del Bosque",
+        "Bowls Tropicales",
+        "Bowls de Chocolate"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Frappes y Milkshakes",
+      "sections": [
+        "Frappes Fitness",
+        "Milkshakes Proteicos",
+        "Frozen Yogurt con Whey",
+        "Bebidas Heladas Especiales"
+      ],
+      "recipesPerSection": 10
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title": "500 Recetas Fitness con Proteína Whey",
+  "subtitle": "El Libro Definitivo de Recetas Saludables y Deliciosas con Whey Protein",
+  "author": "",
+  "language": "Español",
+  "theme": "recetario",
+  "tipo": "recetario",
+  "tocTitle": "Índice",
+  "recipesDir": "../../src/data/whey_fitness/generated",
+  "target": {
+    "pages": 600
+  },
+  "ui": {
+    "prepTime": "Tiempo de preparación",
+    "servings": "Porciones",
+    "protein": "Proteína",
+    "ingredients": "Ingredientes",
+    "instructions": "Instrucciones",
+    "nutrition": "Información Nutricional",
+    "kcal": "kcal",
+    "protein_label": "Proteína",
+    "carbs": "Carbohidratos",
+    "fat": "Grasa",
+    "minutes": "min",
+    "step": "Paso",
+    "tags": "Etiquetas"
+  }
+}

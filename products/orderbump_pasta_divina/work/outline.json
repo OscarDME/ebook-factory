@@ -1,0 +1,221 @@
+{
+  "bookTitle": "PASTA DIVINA — SIN GLUTEN",
+  "subtitle": "Pasta casera con textura perfecta — sin gluten, sin compromisos",
+  "chapters": [
+    {
+      "n": 1,
+      "title": "Los Fundamentos de la Pasta Sin Gluten",
+      "description": "Descubre los secretos para crear la base perfecta de pasta sin gluten. Aprenderemos sobre las harinas ideales, la hidratación correcta y las técnicas que garantizan una textura auténtica.",
+      "recipes": [
+        {
+          "name": "Fettuccine Clásico Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "45 minutos",
+          "servings": 4,
+          "imagePrompt": "A top-down shot of fresh, homemade fettuccine noodles, lightly floured, arranged in a neat pile on a rustic wooden board. Soft, natural light illuminates the delicate strands."
+        },
+        {
+          "name": "Tallarines de Arroz Integral",
+          "difficulty": "Fácil",
+          "time": "50 minutos",
+          "servings": 4,
+          "imagePrompt": "Close-up of golden-brown, slightly irregular rice flour fettuccine, glistening with a touch of olive oil, resting on a white ceramic plate. A sprig of basil adds a pop of color."
+        },
+        {
+          "name": "Gnocchi Suaves de Patata y Almendra",
+          "difficulty": "Media",
+          "time": "1 hora",
+          "servings": 4,
+          "imagePrompt": "A rustic bowl filled with fluffy, irregular potato and almond gnocchi, lightly dusted with gluten-free flour, with a gentle scattering of fresh parsley. The texture is soft and inviting."
+        },
+        {
+          "name": "Lasaña Recta Sin Gluten",
+          "difficulty": "Media",
+          "time": "1 hora 15 minutos",
+          "servings": 6,
+          "imagePrompt": "An overhead view of a baked gluten-free lasagna, with golden-brown cheese bubbling on top, showing visible layers of pasta and rich sauce peeking through the sides. Steam gently rises."
+        },
+        {
+          "name": "Pasta de Maíz y Trigo Sarraceno",
+          "difficulty": "Fácil",
+          "time": "40 minutos",
+          "servings": 3,
+          "imagePrompt": "Short, textured pasta pieces made from corn and buckwheat flour, tossed with a light vinaigrette, arranged artfully on a dark slate platter. The pasta has a hearty, rustic appearance."
+        }
+      ],
+      "imagePrompt": "A beautifully arranged collection of various uncooked gluten-free pasta shapes (fettuccine, tagliatelle, fusilli) on a wooden table, surrounded by bowls of gluten-free flours (rice, almond, tapioca) and a few fresh eggs. The scene evokes artisanal pasta making."
+    },
+    {
+      "n": 2,
+      "title": "Formas Clásicas Redescubiertas",
+      "description": "Dominaremos las formas más queridas de la pasta italiana, adaptadas para la perfección sin gluten. Desde los espaguetis hasta los rigatoni, sentirás la diferencia en cada bocado.",
+      "recipes": [
+        {
+          "name": "Espaguetis a la Carbonara Sin Gluten",
+          "difficulty": "Media",
+          "time": "30 minutos",
+          "servings": 4,
+          "imagePrompt": "A close-up shot of perfectly cooked gluten-free spaghetti, coated in a creamy, eggy carbonara sauce with crispy pancetta bits and grated Pecorino Romano, served in a shallow white bowl. A grind of black pepper adds depth."
+        },
+        {
+          "name": "Macarrones con Queso Cremoso Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "35 minutos",
+          "servings": 5,
+          "imagePrompt": "A comforting bowl of baked gluten-free macaroni and cheese, topped with a golden-brown crust of melted cheese and breadcrumbs. The creamy sauce oozes out from the sides, looking utterly decadent."
+        },
+        {
+          "name": "Rigatoni con Boloñesa Rústica Sin Gluten",
+          "difficulty": "Media",
+          "time": "1 hora 30 minutos",
+          "servings": 6,
+          "imagePrompt": "Hearty gluten-free rigatoni pasta, generously coated in a rich, slow-cooked beef and tomato bolognese sauce, garnished with fresh basil leaves and a sprinkle of Parmesan. Served in a deep ceramic dish."
+        },
+        {
+          "name": "Penne a la Vodka Sin Gluten",
+          "difficulty": "Media",
+          "time": "30 minutos",
+          "servings": 4,
+          "imagePrompt": "Vibrant gluten-free penne pasta coated in a creamy, blush-pink vodka sauce with a hint of spice, garnished with fresh parsley. Served in a modern, minimalist bowl, highlighting the sauce's texture."
+        },
+        {
+          "name": "Linguine con Gambas al Ajillo Sin Gluten",
+          "difficulty": "Media",
+          "time": "25 minutos",
+          "servings": 3,
+          "imagePrompt": "Delicate gluten-free linguine pasta tossed with plump, garlic-infused shrimp, bathed in a light olive oil and chili flake sauce. Garnished with chopped parsley and served on a rustic wooden platter."
+        }
+      ],
+      "imagePrompt": "A vibrant and appetizing display of various cooked gluten-free pasta dishes, showcasing different shapes and sauces, artfully arranged on a rustic table setting with fresh ingredients like tomatoes, garlic, and herbs in the background."
+    },
+    {
+      "n": 3,
+      "title": "La Magia de los Rellenos y Platos Horneaos",
+      "description": "Exploramos el mundo reconfortante de las pastas rellenas y las creaciones horneadas. Aprende a crear ravioles, canelones y lasañas que te transportarán directamente a Italia, ¡sin gluten!",
+      "recipes": [
+        {
+          "name": "Ravioles de Ricotta y Espinaca Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "1 hora 45 minutos",
+          "servings": 4,
+          "imagePrompt": "Beautifully formed gluten-free ravioli, filled with creamy ricotta and vibrant spinach, resting in a shallow pool of sage brown butter sauce. A few fresh sage leaves and a dusting of grated cheese complete the elegant presentation."
+        },
+        {
+          "name": "Canelones de Carne Rellenos Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "2 horas",
+          "servings": 6,
+          "imagePrompt": "A close-up of a baked dish of gluten-free cannelloni, stuffed with a rich meat filling and covered in béchamel and tomato sauce, topped with melted cheese. Golden brown and bubbling, it looks incredibly comforting."
+        },
+        {
+          "name": "Manicotti de Queso Cremoso Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "1 hora 30 minutos",
+          "servings": 5,
+          "imagePrompt": "A tempting presentation of baked gluten-free manicotti tubes filled with a smooth, cheesy mixture, smothered in marinara sauce and topped with melted mozzarella. Served in a rustic casserole dish."
+        },
+        {
+          "name": "Lasagna de Vegetales de Verano Sin Gluten",
+          "difficulty": "Media",
+          "time": "1 hora 15 minutos",
+          "servings": 6,
+          "imagePrompt": "A slice of vibrant gluten-free vegetable lasagna, showcasing layers of zucchini, eggplant, bell peppers, and melted cheese, baked until golden and bubbly. The colorful layers are clearly visible."
+        },
+        {
+          "name": "Agnolotti del Plin Rellenos de Pollo Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "2 horas",
+          "servings": 4,
+          "imagePrompt": "Delicate, small, pinched gluten-free agnolotti, filled with savory chicken, glistening in a light broth or butter sauce. The intricate pleating is clearly visible, highlighting the artisanal craftsmanship."
+        }
+      ],
+      "imagePrompt": "A culinary tableau showcasing various baked pasta dishes and stuffed pastas, like lasagna, cannelloni, and ravioli, fresh from the oven, with bubbling cheese and rich sauces. The scene evokes warmth and hearty indulgence."
+    },
+    {
+      "n": 4,
+      "title": "Sabores del Mar y la Tierra",
+      "description": "Viajamos por Italia a través de sus ingredientes. Estas recetas fusionan la frescura del mar y la riqueza de la tierra con nuestras pastas sin gluten, creando platos inolvidables.",
+      "recipes": [
+        {
+          "name": "Pasta al Pesto Genovés con Piñones Tostados Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "25 minutos",
+          "servings": 4,
+          "imagePrompt": "Bright green gluten-free pasta, likely fusilli or trofie, coated in a vibrant basil pesto, topped with toasted pine nuts and a drizzle of olive oil. Served in a rustic bowl, emphasizing freshness."
+        },
+        {
+          "name": "Calamar y Espaguetis en Tinta Negra Sin Gluten",
+          "difficulty": "Media",
+          "time": "40 minutos",
+          "servings": 3,
+          "imagePrompt": "Dramatic gluten-free spaghetti coated in a glossy, jet-black squid ink sauce, interspersed with tender pieces of calamari and a scattering of chili flakes. Served on a dark plate to enhance the color contrast."
+        },
+        {
+          "name": "Fusilli con Salchicha Italiana y Brócoli Rabe Sin Gluten",
+          "difficulty": "Media",
+          "time": "35 minutos",
+          "servings": 4,
+          "imagePrompt": "Hearty gluten-free fusilli pasta tossed with savory crumbled Italian sausage and slightly bitter broccoli rabe, coated in a light garlic and olive oil sauce. Garnished with red pepper flakes."
+        },
+        {
+          "name": "Paccheri con Mariscos Mediterráneos Sin Gluten",
+          "difficulty": "Media",
+          "time": "45 minutos",
+          "servings": 4,
+          "imagePrompt": "Large, tube-shaped gluten-free paccheri pasta swimming in a rich tomato-based sauce teeming with mussels, clams, shrimp, and calamari. Garnished with fresh parsley and a lemon wedge."
+        },
+        {
+          "name": "Orecchiette con Tomates Secos y Calabacín Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "30 minutos",
+          "servings": 3,
+          "imagePrompt": "Chewy gluten-free orecchiette pasta, studded with sweet sun-dried tomatoes and tender slices of zucchini, tossed in a light garlic and herb sauce. Presented in a terracotta bowl."
+        }
+      ],
+      "imagePrompt": "A vibrant and flavorful assortment of cooked gluten-free pasta dishes, highlighting fresh seafood and earthy vegetables, set against a Mediterranean-inspired backdrop with olive branches and sun-drenched colors."
+    },
+    {
+      "n": 5,
+      "title": "Innovaciones y Sabores Audaces",
+      "description": "Nos atrevemos con combinaciones de sabores menos convencionales y técnicas innovadoras para crear experiencias de pasta sin gluten que desafían lo esperado, manteniendo siempre la autenticidad italiana.",
+      "recipes": [
+        {
+          "name": "Pasta Negra con Salsa Cremosa de Aguacate y Lima Sin Gluten",
+          "difficulty": "Media",
+          "time": "30 minutos",
+          "servings": 3,
+          "imagePrompt": "Striking black gluten-free pasta, possibly made with activated charcoal, coated in a luscious, vibrant green avocado and lime cream sauce. Garnished with microgreens and a sprinkle of chili flakes for visual contrast."
+        },
+        {
+          "name": "Tagliatelle con Pato Confitado y Reducción de Balsámico Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "1 hora",
+          "servings": 4,
+          "imagePrompt": "Elegant gluten-free tagliatelle pasta, tossed with tender shredded duck confit and drizzled with a rich balsamic glaze. Served on a dark, sophisticated plate, highlighting the depth of flavor."
+        },
+        {
+          "name": "Farfalle con Calabaza Asada y Salvia Crujiente Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "40 minutos",
+          "servings": 4,
+          "imagePrompt": "Golden gluten-free farfalle pasta mixed with cubes of sweet roasted butternut squash, tossed in a light sage brown butter sauce, topped with crispy fried sage leaves. A warm and comforting autumn dish."
+        },
+        {
+          "name": "Conchiglie Rellenas de Remolacha y Cabra Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "1 hora 30 minutos",
+          "servings": 5,
+          "imagePrompt": "Beautifully formed gluten-free conchiglie pasta shells filled with a vibrant pink mixture of roasted beet and creamy goat cheese, baked until tender. Drizzled with a light vinaigrette."
+        },
+        {
+          "name": "Pappardelle con Champiñones Silvestres y Trufa Negra Sin Gluten",
+          "difficulty": "Media",
+          "time": "35 minutos",
+          "servings": 4,
+          "imagePrompt": "Wide ribbons of gluten-free pappardelle pasta, generously coated in a rich, earthy sauce made with a medley of wild mushrooms and shavings of black truffle. Garnished with fresh thyme."
+        }
+      ],
+      "imagePrompt": "A visually striking and imaginative spread of unique gluten-free pasta creations, featuring bold colors, unusual ingredients, and artistic plating, suggesting a modern and adventurous approach to Italian cuisine."
+    }
+  ]
+}

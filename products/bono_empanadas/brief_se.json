@@ -1,0 +1,16 @@
+{
+  "title": "EMPANADAS KONST FRÅN HELA VÄRLDEN",
+  "subtitle": "Glutenfria degar och fyllningar inspirerade av globala smaker",
+  "tipo": "recetario_bono",
+  "theme": "recetario",
+  "language": "Swedish",
+  "author": "Anna Andersson",
+  "audience": "Amantes de la comida internacional que quieren explorar empanadas de distintas culturas sin gluten.",
+  "tone": "Viajero, cultural, lleno de historia y sabor. Cada receta cuenta una historia.",
+  "target": {
+    "pages": 55,
+    "wordCount": 18000,
+    "recipes": 30
+  },
+  "imageStyle": "professional food photography, warm bakery lighting, rustic wooden table, flour dust, artisan style, shallow depth of field, no text, no letters, no words"
+}

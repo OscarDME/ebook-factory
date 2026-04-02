@@ -1,0 +1,178 @@
+{
+  "bookTitle": "El Arte de las Empanadas del Mundo",
+  "subtitle": "Masas sin gluten y rellenos inspirados en sabores globales",
+  "chapters": [
+    {
+      "n": 1,
+      "title": "Orígenes y Sabores de América Latina",
+      "description": "Viajemos a través de las rutas de la empanada, descubriendo sus raíces en la cocina latinoamericana con ingredientes que cuentan historias de tradición y pasión.",
+      "recipes": [
+        {
+          "name": "Empanadas Argentinas de Carne Clásicas (Sin Gluten)",
+          "difficulty": "Fácil",
+          "time": "45 minutos",
+          "servings": 12,
+          "imagePrompt": "Food photography of golden-brown, baked Argentine beef empanadas with a rustic pastry crust, artfully arranged on a wooden board, with a small dish of chimichurri sauce on the side."
+        },
+        {
+          "name": "Empanadas Chilenas de Pino (Sin Gluten)",
+          "difficulty": "Media",
+          "time": "60 minutos",
+          "servings": 12,
+          "imagePrompt": "Food photography of plump Chilean pino empanadas, baked to perfection, showcasing their signature juicy filling overflowing slightly from the crimped edges, presented on a traditional clay plate."
+        },
+        {
+          "name": "Empanadas Colombianas de Pollo y Papa (Sin Gluten)",
+          "difficulty": "Fácil",
+          "time": "40 minutos",
+          "servings": 10,
+          "imagePrompt": "Food photography of crispy, fried Colombian chicken and potato empanadas, glistening with oil, arranged in a woven basket with a side of ají picante."
+        },
+        {
+          "name": "Empanadas Salteñas Bolivianas (Sin Gluten)",
+          "difficulty": "Avanzada",
+          "time": "75 minutos",
+          "servings": 15,
+          "imagePrompt": "Food photography of iconic Bolivian Salteñas, steaming hot and oozing their rich, savory broth and tender filling, served upright on a white plate."
+        },
+        {
+          "name": "Empanadas de Humita Ecuatoriana (Sin Gluten)",
+          "difficulty": "Media",
+          "time": "50 minutos",
+          "servings": 8,
+          "imagePrompt": "Food photography of sweet and savory Ecuadorian corn humita empanadas, their wrappers slightly open to reveal the vibrant yellow filling, arranged on a banana leaf."
+        }
+      ],
+      "imagePrompt": "Vibrant overhead shot of a rustic table laden with various South American empanadas, showcasing their diverse shapes and fillings, with colorful spices and fresh herbs scattered around. Focus on the rich textures and appetizing appearance of traditional Latin American cuisine."
+    },
+    {
+      "n": 2,
+      "title": "Delicias Mediterráneas y de Oriente Medio",
+      "description": "Exploramos los aromas del Mediterráneo y la riqueza de Oriente Medio, donde las empanadas se transforman con especias exóticas y rellenos vegetarianos vibrantes.",
+      "recipes": [
+        {
+          "name": "Empanadas Griegas de Espinaca y Feta (Spanakopita-inspired, Sin Gluten)",
+          "difficulty": "Media",
+          "time": "55 minutos",
+          "servings": 12,
+          "imagePrompt": "Food photography of flaky, golden-brown Greek spinach and feta empanadas, sprinkled with sesame seeds, arranged on a marble surface with a scattering of fresh dill."
+        },
+        {
+          "name": "Empanadas Marroquíes de Cordero y Almendras (Sin Gluten)",
+          "difficulty": "Avanzada",
+          "time": "70 minutos",
+          "servings": 10,
+          "imagePrompt": "Food photography of beautifully decorated Moroccan lamb and almond empanadas, dusted with powdered sugar and cinnamon, presented on a ornate Moroccan platter."
+        },
+        {
+          "name": "Empanadas de Lentejas y Verduras del Líbano (Sin Gluten)",
+          "difficulty": "Fácil",
+          "time": "40 minutos",
+          "servings": 10,
+          "imagePrompt": "Food photography of hearty, oven-baked Lebanese lentil and vegetable empanadas, their pastry showing a rustic texture, served on a traditional ceramic plate with a dollop of tahini sauce."
+        },
+        {
+          "name": "Empanadas de Atún y Aceitunas de la Costa Mediterránea (Sin Gluten)",
+          "difficulty": "Fácil",
+          "time": "35 minutos",
+          "servings": 12,
+          "imagePrompt": "Food photography of Mediterranean tuna and olive empanadas, their filling peeking out slightly, glistening from a light brush of olive oil, on a rustic wooden board."
+        }
+      ],
+      "imagePrompt": "Elegant overhead shot of a spread of Mediterranean and Middle Eastern empanadas, featuring vibrant colors from fresh herbs and spices, arranged on a dark, textured background. The image evokes warmth and exotic flavors."
+    },
+    {
+      "n": 3,
+      "title": "Joyas de Asia y el Pacífico",
+      "description": "Un viaje culinario a través de Asia y el Pacífico, donde la fusión de sabores agridulces, umami y aromáticos da vida a empanadas únicas y memorables.",
+      "recipes": [
+        {
+          "name": "Empanadas de Curry Rojo Tailandés con Pollo (Sin Gluten)",
+          "difficulty": "Media",
+          "time": "50 minutos",
+          "servings": 12,
+          "imagePrompt": "Food photography of vibrant Thai red curry chicken empanadas, their pastry a light golden hue, arranged with fresh cilantro and chili slices, on a dark slate."
+        },
+        {
+          "name": "Empanadas de Cerdo Estilo Chino (Char Siu, Sin Gluten)",
+          "difficulty": "Avanzada",
+          "time": "65 minutos",
+          "servings": 10,
+          "imagePrompt": "Food photography of glazed Chinese BBQ pork (Char Siu) empanadas, their filling rich and glossy, served on bamboo steamers with a side of soy dipping sauce."
+        },
+        {
+          "name": "Empanadas de Pescado y Jengibre estilo Japonés (Sin Gluten)",
+          "difficulty": "Media",
+          "time": "45 minutos",
+          "servings": 10,
+          "imagePrompt": "Food photography of delicate Japanese-style fish and ginger empanadas, their pastry thin and crisp, garnished with finely shredded nori and a hint of wasabi."
+        },
+        {
+          "name": "Empanadas de Camarones y Coco de Malasia (Sin Gluten)",
+          "difficulty": "Fácil",
+          "time": "40 minutos",
+          "servings": 12,
+          "imagePrompt": "Food photography of tropical Malaysian shrimp and coconut empanadas, their golden crust slightly puffed, arranged with lime wedges and a sprinkle of toasted coconut flakes."
+        },
+        {
+          "name": "Empanadas de Pollo Satay con Mantequilla de Maní (Sin Gluten)",
+          "difficulty": "Media",
+          "time": "55 minutos",
+          "servings": 10,
+          "imagePrompt": "Food photography of Indonesian chicken satay empanadas, served with a rich peanut dipping sauce, garnished with chopped peanuts and fresh cucumber slices."
+        }
+      ],
+      "imagePrompt": "Dynamic overhead view of an Asian-inspired empanada spread, featuring bold colors, glistening sauces, and aromatic garnishes. The scene should evoke a sense of exotic flavors and culinary adventure, possibly with chopsticks and traditional Asian elements."
+    },
+    {
+      "n": 4,
+      "title": "Aventuras Dulces y Sabores de Europa",
+      "description": "Nos adentramos en el mundo de las empanadas dulces y exploramos las versiones europeas, desde las cremosas hasta las frutales, reinventadas sin gluten.",
+      "recipes": [
+        {
+          "name": "Empanadas de Manzana y Canela al estilo Europeo (Sin Gluten)",
+          "difficulty": "Fácil",
+          "time": "40 minutos",
+          "servings": 10,
+          "imagePrompt": "Food photography of classic European-style apple and cinnamon empanadas, dusted with powdered sugar, with a warm, inviting glow, served with a scoop of vanilla bean ice cream."
+        },
+        {
+          "name": "Empanadas de Crema Pastelera y Frutas del Bosque (Sin Gluten)",
+          "difficulty": "Media",
+          "time": "50 minutos",
+          "servings": 12,
+          "imagePrompt": "Food photography of delicate sweet empanadas filled with smooth custard and colorful forest berries, artfully arranged on a white plate, drizzled with a light glaze."
+        },
+        {
+          "name": "Empanadas de Chocolate y Naranja (Sin Gluten)",
+          "difficulty": "Fácil",
+          "time": "35 minutos",
+          "servings": 15,
+          "imagePrompt": "Food photography of rich, dark chocolate and orange empanadas, their pastry slightly crisp, with a melted chocolate drizzle and candied orange peel garnish."
+        },
+        {
+          "name": "Empanadas de Ricotta y Limón Siciliano (Sin Gluten)",
+          "difficulty": "Media",
+          "time": "45 minutos",
+          "servings": 10,
+          "imagePrompt": "Food photography of elegant Italian ricotta and Sicilian lemon empanadas, dusted with confectioners' sugar, their filling a pale yellow, on a rustic Italian ceramic dish."
+        },
+        {
+          "name": "Empanadas de Membrillo y Queso (Sin Gluten)",
+          "difficulty": "Fácil",
+          "time": "40 minutos",
+          "servings": 12,
+          "imagePrompt": "Food photography of traditional quince paste and cheese empanadas, their golden crust slightly cracked, revealing the sweet and savory filling, on a simple linen cloth."
+        },
+        {
+          "name": "Empanadas de Pera y Jengibre Especiado (Sin Gluten)",
+          "difficulty": "Media",
+          "time": "50 minutos",
+          "servings": 8,
+          "imagePrompt": "Food photography of warmly spiced pear and ginger empanadas, their filling slightly visible through a decorative pastry cut, on a dark, moody background."
+        }
+      ],
+      "imagePrompt": "A whimsical and elegant spread of sweet and European-inspired empanadas, showcasing a variety of delicate pastries, vibrant fruit fillings, and rich chocolate. The setting should feel sophisticated yet inviting, with elements like lace or antique serving ware."
+    }
+  ]
+}

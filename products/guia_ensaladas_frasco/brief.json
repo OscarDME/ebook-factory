@@ -1,0 +1,30 @@
+{
+  "title": "Guía de Ensaladas en Frasco",
+  "subtitle": "La Técnica Exacta para Armar Ensaladas en Mason Jars para Llevar al Trabajo",
+  "author": "",
+  "language": "Español",
+  "theme": "recetario",
+  "tipo": "guia",
+  "tocTitle": "Índice",
+  "target": {
+    "chapters": 6,
+    "wordCount": 15000
+  },
+  "audience": "Personas que llevan comida al trabajo y quieren opciones saludables y prácticas",
+  "tone": "Práctico, paso a paso, entusiasta",
+  "ui": {
+    "prepTime": "Tiempo de preparación",
+    "servings": "Porciones",
+    "protein": "Proteína",
+    "ingredients": "Ingredientes",
+    "instructions": "Instrucciones",
+    "nutrition": "Información Nutricional",
+    "kcal": "kcal",
+    "protein_label": "Proteína",
+    "carbs": "Carbohidratos",
+    "fat": "Grasa",
+    "minutes": "min",
+    "step": "Paso",
+    "tags": "Etiquetas"
+  }
+}

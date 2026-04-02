@@ -1,0 +1,30 @@
+{
+  "title": "Lista de Compras Fitness Inteligente",
+  "subtitle": "Qué Comprar en el Supermercado para Comer Sano, Ahorrar Dinero y No Desperdiciar",
+  "author": "",
+  "language": "Español",
+  "theme": "recetario",
+  "tipo": "guia",
+  "tocTitle": "Índice",
+  "target": {
+    "chapters": 5,
+    "wordCount": 12000
+  },
+  "audience": "Personas fitness con presupuesto limitado",
+  "tone": "Práctico, directo, con listas y tablas",
+  "ui": {
+    "prepTime": "Tiempo de preparación",
+    "servings": "Porciones",
+    "protein": "Proteína",
+    "ingredients": "Ingredientes",
+    "instructions": "Instrucciones",
+    "nutrition": "Información Nutricional",
+    "kcal": "kcal",
+    "protein_label": "Proteína",
+    "carbs": "Carbohidratos",
+    "fat": "Grasa",
+    "minutes": "min",
+    "step": "Paso",
+    "tags": "Etiquetas"
+  }
+}

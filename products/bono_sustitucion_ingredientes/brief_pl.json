@@ -1,0 +1,16 @@
+{
+  "title": "PRZEWODNIK PO ZAMIANIE SKŁADNIKÓW",
+  "subtitle": "Zamieniaj składniki i naprawiaj każdy przepis bez zgadywania",
+  "tipo": "guia",
+  "theme": "recetario",
+  "language": "Polish",
+  "author": "Anna Kowalska",
+  "audience": "Cualquier persona que cocina sin gluten y necesita saber cómo adaptar recetas tradicionales.",
+  "tone": "Claro, técnico pero accesible. Manual de referencia rápida.",
+  "target": {
+    "pages": 40,
+    "wordCount": 12000,
+    "chapters": 6
+  },
+  "imageStyle": "flat illustration, kitchen ingredients, clean modern, warm colors, light background, no text, no letters"
+}

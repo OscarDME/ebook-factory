@@ -1,0 +1,193 @@
+{
+  "bookTitle": "BIZCOCHOS SALUDABLES",
+  "subtitle": "Bizcochos húmedos y tiernos, perfectos para el desayuno o la merienda",
+  "chapters": [
+    {
+      "n": 1,
+      "title": "Bizcochos Clásicos Sin Culpa",
+      "description": "Reinterpretamos los bizcochos de toda la vida con ingredientes saludables y sin gluten, manteniendo su sabor casero inconfundible. Ideales para empezar el día con energía.",
+      "recipes": [
+        {
+          "name": "Bizcocho de Limón Esponjoso",
+          "difficulty": "Fácil",
+          "time": "50 minutos",
+          "servings": 8,
+          "imagePrompt": "Food photography of a moist and fluffy lemon bundt cake dusted with powdered sugar, on a rustic wooden board."
+        },
+        {
+          "name": "Bizcocho de Zanahoria y Nueces",
+          "difficulty": "Media",
+          "time": "60 minutos",
+          "servings": 10,
+          "imagePrompt": "Food photography of a slice of carrot and walnut cake, showing its moist texture and visible walnut pieces, with a drizzle of cream cheese frosting."
+        },
+        {
+          "name": "Bizcocho Marmolado de Cacao y Vainilla",
+          "difficulty": "Fácil",
+          "time": "55 minutos",
+          "servings": 9,
+          "imagePrompt": "Food photography of a sliced marble cake, revealing swirls of dark chocolate and vanilla, on a clean white plate."
+        },
+        {
+          "name": "Bizcocho de Manzana y Canela",
+          "difficulty": "Fácil",
+          "time": "50 minutos",
+          "servings": 8,
+          "imagePrompt": "Food photography of a golden brown apple and cinnamon loaf cake, with visible apple slices on top, served with a steaming cup of tea."
+        }
+      ],
+      "imagePrompt": "Food photography of a selection of home-baked gluten-free cakes, showcasing different flavors and textures, on a cozy kitchen counter."
+    },
+    {
+      "n": 2,
+      "title": "Delicias Frutales para Alegrar la Tarde",
+      "description": "Explora bizcochos llenos de color y sabor con frutas frescas y de temporada. Perfectos para acompañar tu café o té de la tarde.",
+      "recipes": [
+        {
+          "name": "Bizcocho de Arándanos y Almendras",
+          "difficulty": "Fácil",
+          "time": "50 minutos",
+          "servings": 8,
+          "imagePrompt": "Food photography of a vibrant blueberry and almond loaf cake, with plump blueberries visible throughout, on a pastel blue background."
+        },
+        {
+          "name": "Bizcocho de Plátano y Chocolate Negro",
+          "difficulty": "Fácil",
+          "time": "60 minutos",
+          "servings": 10,
+          "imagePrompt": "Food photography of a rich banana and dark chocolate chip cake, with melted chocolate chips and a dense crumb, sliced and ready to eat."
+        },
+        {
+          "name": "Bizcocho de Naranja Sanguina y Jengibre",
+          "difficulty": "Media",
+          "time": "55 minutos",
+          "servings": 9,
+          "imagePrompt": "Food photography of a blood orange and ginger cake, with a glossy orange glaze and candied ginger on top, in natural light."
+        },
+        {
+          "name": "Bizcocho de Fresa y Yogur",
+          "difficulty": "Fácil",
+          "time": "50 minutos",
+          "servings": 8,
+          "imagePrompt": "Food photography of a light pink strawberry and yogurt cake, with fresh strawberry slices on top, on a white doily."
+        }
+      ],
+      "imagePrompt": "Food photography of various fresh fruit cakes, bursting with color and natural sweetness, arranged on a light wooden table."
+    },
+    {
+      "n": 3,
+      "title": "Innovaciones con Sabores Intensos",
+      "description": "Sorpréndete con combinaciones audaces y sabores profundos. Estos bizcochos son perfectos para los más aventureros y para ocasiones especiales.",
+      "recipes": [
+        {
+          "name": "Bizcocho de Matcha y Chocolate Blanco",
+          "difficulty": "Media",
+          "time": "65 minutos",
+          "servings": 9,
+          "imagePrompt": "Food photography of a green matcha and white chocolate swirl cake, with a delicate dusting of matcha powder, on a minimalist black plate."
+        },
+        {
+          "name": "Bizcocho de Café y Caramelo Salado",
+          "difficulty": "Avanzada",
+          "time": "70 minutos",
+          "servings": 10,
+          "imagePrompt": "Food photography of a decadent coffee cake with salted caramel drizzle and toasted pecans, on a rustic metal stand."
+        },
+        {
+          "name": "Bizcocho de Almendras y Cardamomo",
+          "difficulty": "Media",
+          "time": "60 minutos",
+          "servings": 8,
+          "imagePrompt": "Food photography of an almond and cardamom spiced cake, with a light dusting of powdered sugar and whole almonds, on a textured linen cloth."
+        },
+        {
+          "name": "Bizcocho de Cúrcuma y Coco",
+          "difficulty": "Fácil",
+          "time": "55 minutos",
+          "servings": 9,
+          "imagePrompt": "Food photography of a vibrant golden turmeric and coconut cake, with toasted coconut flakes on top, on a bamboo plate."
+        }
+      ],
+      "imagePrompt": "Food photography of creative and modern gluten-free cakes, featuring exotic flavors and sophisticated presentations, on a dark, moody background."
+    },
+    {
+      "n": 4,
+      "title": "Pequeños Placeres Individuales",
+      "description": "Bizcochos en porciones individuales, perfectos para llevar o para darse un gusto sin excesos. Fáciles de compartir (¡o no!).",
+      "recipes": [
+        {
+          "name": "Muffins de Arándanos y Limón",
+          "difficulty": "Fácil",
+          "time": "30 minutos",
+          "servings": 12,
+          "imagePrompt": "Food photography of a dozen fluffy blueberry and lemon muffins, perfectly domed and golden, in colorful paper liners."
+        },
+        {
+          "name": "Mini Bizcochos de Chocolate y Frambuesa",
+          "difficulty": "Fácil",
+          "time": "35 minutos",
+          "servings": 12,
+          "imagePrompt": "Food photography of mini chocolate and raspberry cakes, with a rich chocolate glaze and a fresh raspberry on top, arranged on a white platter."
+        },
+        {
+          "name": "Bizcochitos de Avena y Miel",
+          "difficulty": "Fácil",
+          "time": "30 minutos",
+          "servings": 10,
+          "imagePrompt": "Food photography of small oatmeal and honey cakes, showing a slightly chewy texture and a golden brown crust, on a rustic wooden cutting board."
+        },
+        {
+          "name": "Magdalenas de Plátano y Canela",
+          "difficulty": "Fácil",
+          "time": "35 minutos",
+          "servings": 12,
+          "imagePrompt": "Food photography of moist banana and cinnamon muffins, with a sprinkle of cinnamon sugar on top, in a muffin tin."
+        }
+      ],
+      "imagePrompt": "Food photography of an assortment of small, individual gluten-free cakes and muffins, presented in a charming and inviting way."
+    },
+    {
+      "n": 5,
+      "title": "Bizcochos para Celebrar (Sin Gluten)",
+      "description": "Opciones especiales para cumpleaños, fiestas o cualquier momento que merezca una celebración. Deliciosos y aptos para todos.",
+      "recipes": [
+        {
+          "name": "Bizcocho de Chocolate Blanco y Frutos Rojos",
+          "difficulty": "Avanzada",
+          "time": "90 minutos",
+          "servings": 12,
+          "imagePrompt": "Food photography of a stunning gluten-free white chocolate and mixed berry layer cake, decorated with fresh berries and edible flowers."
+        },
+        {
+          "name": "Bizcocho de Coco y Lima con Glaseado",
+          "difficulty": "Media",
+          "time": "70 minutos",
+          "servings": 10,
+          "imagePrompt": "Food photography of a tropical coconut and lime cake with a smooth, creamy lime glaze, garnished with coconut flakes and lime zest."
+        },
+        {
+          "name": "Tarta Tatin de Manzana Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "80 minutos",
+          "servings": 8,
+          "imagePrompt": "Food photography of a golden brown gluten-free apple Tarte Tatin, showing caramelized apples and a crisp crust, served warm with a dollop of cream."
+        },
+        {
+          "name": "Bizcocho de Zanahoria con Crema de Queso Vegana",
+          "difficulty": "Media",
+          "time": "75 minutos",
+          "servings": 10,
+          "imagePrompt": "Food photography of a moist vegan carrot cake with fluffy vegan cream cheese frosting, decorated with chopped walnuts and a sprig of mint."
+        },
+        {
+          "name": "Pastel de Almendras y Limón Merengado",
+          "difficulty": "Avanzada",
+          "time": "85 minutos",
+          "servings": 10,
+          "imagePrompt": "Food photography of a light almond and lemon cake topped with toasted meringue peaks, on a decorative cake stand."
+        }
+      ],
+      "imagePrompt": "Food photography of elegant and festive gluten-free cakes, perfect for special occasions, adorned with decorations and presented beautifully."
+    }
+  ]
+}

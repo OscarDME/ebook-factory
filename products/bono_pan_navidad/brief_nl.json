@@ -1,0 +1,16 @@
+{
+  "title": "ITALIAANS KERSTBROOD",
+  "subtitle": "Traditioneel feestelijk brood — licht, smaakvol en glutenvrij",
+  "tipo": "recetario_bono",
+  "theme": "recetario",
+  "language": "Dutch",
+  "author": "Sophie van Dijk",
+  "audience": "Familias que celebran las fiestas y quieren hacer panettone, stollen y pan dulce sin gluten.",
+  "tone": "Festivo, nostálgico, con toque italiano. Recetas que transmiten tradición.",
+  "target": {
+    "pages": 45,
+    "wordCount": 14000,
+    "recipes": 20
+  },
+  "imageStyle": "professional food photography, christmas bakery, warm golden lighting, festive, rustic table, no text"
+}

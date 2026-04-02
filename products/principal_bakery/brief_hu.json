@@ -1,0 +1,17 @@
+{
+  "title": "AZ ÉN EGÉSZSÉGES PÉKSÉGEM",
+  "subtitle": "Több mint 500 gluténmentes recept kenyérhez, pizzához, tésztához és péksüteményekhez",
+  "tipo": "recetario",
+  "theme": "recetario",
+  "language": "Hungarian",
+  "author": "Nagy Anna",
+  "audience": "Personas con celiaquía, sensibilidad al gluten o familias que buscan alternativas saludables sin sacrificar el sabor del pan, la pizza y la repostería tradicional.",
+  "tone": "Cálido, maternal, inspirador y práctico. Como una chef que te guía con amor y experiencia.",
+  "target": {
+    "pages": 280,
+    "wordCount": 100000,
+    "chapters": 20,
+    "recipesPerChapter": 25
+  },
+  "imageStyle": "professional food photography, warm bakery lighting, rustic wooden table, flour dust, artisan style, shallow depth of field, no text, no letters, no words"
+}

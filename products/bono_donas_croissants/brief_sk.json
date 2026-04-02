@@ -1,0 +1,16 @@
+{
+  "title": "BEZLEPKOVÉ ŠIŠKY A CROISSANTY",
+  "subtitle": "Jemné cesta, chrumkavé vrstvy a výsledky ako z pekárne",
+  "tipo": "recetario_bono",
+  "theme": "recetario",
+  "language": "Slovak",
+  "author": "Martina Nováková",
+  "audience": "Personas que extrañan la bollería clásica y quieren replicarla sin gluten con resultados profesionales.",
+  "tone": "Técnico con calidez. Paso a paso detallado para lograr texturas perfectas.",
+  "target": {
+    "pages": 55,
+    "wordCount": 18000,
+    "recipes": 25
+  },
+  "imageStyle": "professional food photography, warm bakery lighting, rustic wooden table, flour dust, artisan style, shallow depth of field, no text, no letters, no words"
+}

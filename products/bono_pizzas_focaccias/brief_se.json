@@ -1,0 +1,16 @@
+{
+  "title": "GLUTENFRIA PIZZOR OCH FOCACCIA",
+  "subtitle": "Krispiga degar, luftiga focaccia och felsäkra recept",
+  "tipo": "recetario_bono",
+  "theme": "recetario",
+  "language": "Swedish",
+  "author": "Anna Andersson",
+  "audience": "Amantes de la pizza que no pueden comer gluten y quieren masas crujientes y esponjosas en casa.",
+  "tone": "Entusiasta, detallado, con tips de pizzería profesional.",
+  "target": {
+    "pages": 60,
+    "wordCount": 20000,
+    "recipes": 30
+  },
+  "imageStyle": "professional food photography, warm bakery lighting, rustic wooden table, flour dust, artisan style, shallow depth of field, no text, no letters, no words"
+}

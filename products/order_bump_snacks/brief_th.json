@@ -1,0 +1,16 @@
+{
+  "title": "คู่มือของว่างเพื่อสุขภาพ",
+  "subtitle": "100 ของว่างรวดเร็วเพื่อรักษาพลังงานโดยไม่ทำลายผลลัพธ์ของคุณ",
+  "tipo": "bono_texto",
+  "theme": "horizontal",
+  "language": "Thai",
+  "author": "Somchai Sae-Lee",
+  "audience": "Personas que entrenan en casa y buscan opciones de alimentación rápidas y saludables para entre comidas.",
+  "tone": "Práctico, directo, motivador y fácil de aplicar",
+  "imageStyle": "minimal flat illustration, food photography style, fresh ingredients, clean modern, light background, no text",
+  "target": {
+    "pages": 40,
+    "wordCount": 10000,
+    "chapters": 4
+  }
+}

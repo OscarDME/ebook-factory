@@ -1,0 +1,15 @@
+{
+  "title": "BEMÄSTRA DIGITALA DISTRAKTIONER",
+  "subtitle": "Återta ditt fokus och sluta slösa timmar i det digitala bruset",
+  "tipo": "bono",
+  "theme": "moderno",
+  "language": "Swedish",
+  "author": "Erik Lindberg",
+  "audience": "Personas que se distraen constantemente con el celular y las redes sociales mientras intentan ser productivos.",
+  "tone": "Directo, práctico, sin relleno. Cada página debe aportar valor accionable.",
+  "target": {
+    "pages": 100,
+    "wordCount": 30000,
+    "chapters": 8
+  }
+}

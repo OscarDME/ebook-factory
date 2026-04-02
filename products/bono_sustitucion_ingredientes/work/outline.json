@@ -1,0 +1,72 @@
+{
+  "bookTitle": "GUÍA DE SUSTITUCIÓN DE INGREDIENTES",
+  "subtitle": "Cambia ingredientes y arregla cualquier receta sin adivinar",
+  "chapters": [
+    {
+      "n": 1,
+      "title": "Introducción a la Cocina Sin Gluten y la Sustitución",
+      "goal": "Comprender los fundamentos de la cocina sin gluten y la importancia de la sustitución de ingredientes para adaptar recetas.",
+      "sections": [
+        "¿Por qué cocinar sin gluten?",
+        "Principios de la sustitución de ingredientes",
+        "Desafíos comunes en la cocina sin gluten"
+      ],
+      "imagePrompt": "A diagram showing the core components of gluten and why it needs to be replaced in baking, with icons representing wheat, barley, and rye being crossed out."
+    },
+    {
+      "n": 2,
+      "title": "Sustitución de Harinas Base",
+      "goal": "Aprender a reemplazar harinas de trigo por alternativas sin gluten en diversas preparaciones.",
+      "sections": [
+        "Harinas de arroz (blanco, integral, dulce)",
+        "Harinas de legumbres (garbanzo, lenteja)",
+        "Mezclas de harinas sin gluten comerciales y caseras"
+      ],
+      "imagePrompt": "A collage of different gluten-free flours like rice flour, almond flour, and tapioca starch, with labels indicating their typical uses in baking."
+    },
+    {
+      "n": 3,
+      "title": "Espesantes y Aglutinantes Sin Gluten",
+      "goal": "Identificar y utilizar correctamente los espesantes sin gluten para lograr la textura deseada en salsas, sopas y postres.",
+      "sections": [
+        "Almidones (maicena, fécula de patata, arrurruz)",
+        "Gomas (xantana, guar)",
+        "Otras opciones como el psyllium husk"
+      ],
+      "imagePrompt": "A visual comparison of different gluten-free thickeners being added to liquids, showing the resulting viscosity differences, with arrows indicating 'use sparingly' for gums."
+    },
+    {
+      "n": 4,
+      "title": "Levaduras y Agentes Leudantes Alternativos",
+      "goal": "Dominar la sustitución de levadura química y de panadería para obtener productos horneados esponjosos sin gluten.",
+      "sections": [
+        "Levadura química sin gluten y bicarbonato de sodio",
+        "Agentes leudantes naturales (masa madre sin gluten)",
+        "Factores que afectan la leudación en ausencia de gluten"
+      ],
+      "imagePrompt": "A side-by-side comparison of baked goods made with traditional yeast versus gluten-free leavening agents, highlighting texture differences and rise, with a focus on visual appeal."
+    },
+    {
+      "n": 5,
+      "title": "Sustitución de Grasas y Lácteos",
+      "goal": "Adaptar recetas que requieren grasas (mantequilla, aceites) y lácteos (leche, crema, queso) con opciones sin gluten.",
+      "sections": [
+        "Aceites vegetales y grasas sólidas alternativas",
+        "Leches vegetales (almendra, coco, soja, avena)",
+        "Productos lácteos fermentados y quesos veganos"
+      ],
+      "imagePrompt": "An infographic illustrating various dairy-free milk alternatives and solid fats, with icons showing their best applications in baking, cooking, and sauces."
+    },
+    {
+      "n": 6,
+      "title": "Sustitución de Huevos y Otros Ingredientes",
+      "goal": "Encontrar alternativas viables a los huevos y otros ingredientes clave para completar la adaptación de recetas sin gluten.",
+      "sections": [
+        "Sustitutos de huevo para ligar y humedecer",
+        "Sustitución de edulcorantes y saborizantes",
+        "Consejos finales y resolución de problemas"
+      ],
+      "imagePrompt": "A chart showcasing different egg replacers (e.g., flax egg, banana, applesauce) and their corresponding binding and moisture-adding properties in recipes, with visual examples."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "ПЛАНЕР ЗА ЗДРАВОСЛОВНИ ХРАНЕНИЯ",
+  "subtitle": "Планирай седмицата си, спести време и бъди последователен от първия ден",
+  "tipo": "planner",
+  "theme": "recetario",
+  "language": "Bulgarian",
+  "author": "Elena Petrova",
+  "audience": "Personas que necesitan organizar su semana de comidas sin gluten de forma práctica.",
+  "tone": "Organizado, motivador, minimalista. Herramienta práctica.",
+  "target": {
+    "pages": 35,
+    "wordCount": 10000,
+    "chapters": 4
+  },
+  "imageStyle": "flat illustration, kitchen ingredients, clean modern, warm colors, light background, no text, no letters"
+}

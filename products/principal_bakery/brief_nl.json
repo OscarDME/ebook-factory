@@ -1,0 +1,17 @@
+{
+  "title": "MIJN GEZONDE BAKKERIJ",
+  "subtitle": "Meer dan 500 glutenvrije recepten voor brood, pizza, pasta en gebak",
+  "tipo": "recetario",
+  "theme": "recetario",
+  "language": "Dutch",
+  "author": "Sophie van Dijk",
+  "audience": "Personas con celiaquía, sensibilidad al gluten o familias que buscan alternativas saludables sin sacrificar el sabor del pan, la pizza y la repostería tradicional.",
+  "tone": "Cálido, maternal, inspirador y práctico. Como una chef que te guía con amor y experiencia.",
+  "target": {
+    "pages": 280,
+    "wordCount": 100000,
+    "chapters": 20,
+    "recipesPerChapter": 25
+  },
+  "imageStyle": "professional food photography, warm bakery lighting, rustic wooden table, flour dust, artisan style, shallow depth of field, no text, no letters, no words"
+}

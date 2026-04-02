@@ -1,0 +1,2716 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ghid de Gustări Sănătoase și Economice</title>
+  <style>
+/* ========================================= */
+/* RECETARIO v3 — EDITORIAL COOKBOOK         */
+/* Pro design, compact, 1 recipe per page    */
+/* ========================================= */
+
+@page { margin: 1.4cm 1.6cm; }
+
+:root{
+  --ink: #1c1917;
+  --ink-soft: #292524;
+  --muted: #78716c;
+  --light: #a8a29e;
+  --line: rgba(28, 25, 23, 0.08);
+  --bg-warm: #faf9f7;
+  --bg-recipe: #fefdfb;
+
+  /* Acentos cálidos de cocina */
+  --accent: #c2410c;
+  --accent-light: #ea580c;
+  --accent-bg: rgba(194, 65, 12, 0.05);
+  --accent-bg2: rgba(194, 65, 12, 0.03);
+  --gold: #a16207;
+  --gold-light: #ca8a04;
+
+  --radius: 10px;
+  --radius-sm: 6px;
+  --shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+
+/* ========================================= */
+/* BASE                                      */
+/* ========================================= */
+
+body{
+  font-family: "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: var(--ink);
+  background: white;
+  -webkit-font-smoothing: antialiased;
+}
+
+.book{
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.pagebreak{
+  break-before: page;
+  page-break-before: always;
+}
+
+/* ========================================= */
+/* PORTADA                                   */
+/* ========================================= */
+
+h1.cover-title,
+h1:first-of-type{
+  font-family: "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 52px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  margin: 120px 0 12px 0;
+  color: var(--ink);
+  text-align: center;
+}
+
+/* Sin barra decorativa en portada */
+h1.cover-title::before,
+h1:first-of-type::before{
+  display: none;
+}
+
+h2.cover-subtitle,
+h2:first-of-type{
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--muted);
+  margin: 0 0 30px 0;
+  letter-spacing: 0.03em;
+  line-height: 1.5;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+h2.cover-subtitle::after,
+h2:first-of-type::after{
+  content: "";
+  display: block;
+  width: 60px;
+  height: 2px;
+  margin: 24px auto 0 auto;
+  background: var(--accent);
+}
+
+p.cover-author{
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--light);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-align: center;
+  margin-top: 40px;
+}
+
+/* ========================================= */
+/* TOC                                       */
+/* ========================================= */
+
+.toc{
+  padding-top: 20px;
+}
+
+.toc h1{
+  font-family: "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 28px;
+  letter-spacing: -0.01em;
+  border: none;
+}
+
+.toc h1::before{ display: none; }
+.toc h1::after{
+  content: "";
+  display: block;
+  width: 40px;
+  height: 2px;
+  margin: 12px auto 0 auto;
+  background: var(--accent);
+}
+
+.toc-list{
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* Bloques (H1) en TOC */
+.toc-item-h1{
+  padding: 10px 0 3px 0;
+  border-bottom: none;
+  margin-top: 6px;
+}
+
+.toc-item-h1 a{
+  font-family: "Palatino Linotype", Palatino, Georgia, serif;
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  display: block;
+}
+
+/* Secciones (H2) en TOC — indentadas */
+.toc-item-h2{
+  padding: 2px 0 2px 20px;
+  border-bottom: 1px dotted rgba(28, 25, 23, 0.12);
+}
+
+.toc-item-h2 a{
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 10.5px;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  display: block;
+}
+
+.toc-item-h1 a:hover,
+.toc-item-h2 a:hover{
+  color: var(--accent);
+}
+
+/* ========================================= */
+/* BLOQUES (H1) — Páginas título             */
+/* ========================================= */
+
+h1{
+  font-family: "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-align: center;
+  margin: 240px 0 0 0;
+  line-height: 1.1;
+  color: var(--ink);
+}
+
+h1::before{
+  content: "✦";
+  display: block;
+  font-size: 18px;
+  color: var(--accent);
+  margin-bottom: 16px;
+  letter-spacing: 0.3em;
+}
+
+/* ========================================= */
+/* SECCIONES (H2) — Páginas título           */
+/* ========================================= */
+
+h2{
+  font-family: "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 24px;
+  font-weight: 700;
+  text-align: center;
+  margin: 260px 0 0 0;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  color: var(--ink-soft);
+}
+
+h2::after{
+  content: "";
+  display: block;
+  width: 40px;
+  height: 1.5px;
+  margin: 12px auto 0 auto;
+  background: var(--accent);
+  opacity: 0.7;
+}
+
+/* ========================================= */
+/* RECETAS (H3) — Nombre                     */
+/* ========================================= */
+
+h3{
+  font-family: "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 17px;
+  font-weight: 700;
+  margin: 0 0 6px 0;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  color: var(--ink);
+  text-align: center;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--line);
+}
+
+h1, h2, h3{
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+/* ========================================= */
+/* TEXTO                                     */
+/* ========================================= */
+
+p{
+  margin: 0 0 5px 0;
+  color: var(--ink);
+  orphans: 3;
+  widows: 3;
+  font-size: 11px;
+}
+
+strong{
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-weight: 650;
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+em{
+  color: var(--light);
+  font-style: normal;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 9.5px;
+  letter-spacing: 0.02em;
+}
+
+a{ color: var(--accent); text-decoration: none; }
+
+/* ========================================= */
+/* SEPARADORES                               */
+/* ========================================= */
+
+hr{
+  border: none;
+  height: 0;
+  margin: 0;
+}
+
+/* ========================================= */
+/* IMÁGENES DE RECETAS                       */
+/* ========================================= */
+
+img{
+  max-width: 100%;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+img[src*="recipe_"],
+img[src*="data:image"]{
+  width: 55%;
+  max-height: 150px;
+  object-fit: contain;
+  border-radius: var(--radius);
+  margin: 2px auto 6px auto;
+  display: block;
+}
+
+img[src*="banner"]{
+  width: 55%;
+  max-height: 150px;
+  object-fit: contain;
+  border-radius: var(--radius);
+  margin: 2px auto 6px auto;
+  display: block;
+}
+
+/* ========================================= */
+/* LISTAS — Ingredientes e instrucciones     */
+/* ========================================= */
+
+ul, ol{
+  margin: 0 0 5px 14px;
+  padding: 0;
+}
+
+li{
+  margin: 1px 0;
+  line-height: 1.4;
+  font-size: 10.5px;
+}
+
+/* Ingredientes */
+ul li::marker{
+  content: "· ";
+  color: var(--accent);
+  font-weight: 700;
+}
+
+/* Instrucciones */
+ol li::marker{
+  color: var(--accent);
+  font-weight: 700;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+}
+
+/* ========================================= */
+/* BLOCKQUOTES — Info nutricional            */
+/* ========================================= */
+
+blockquote{
+  background: var(--accent-bg);
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 4px 10px;
+  margin: 4px 0;
+  font-size: 9.5px;
+  text-align: center;
+}
+
+blockquote p{
+  margin: 0;
+  font-style: normal;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--ink-soft);
+  font-size: 9.5px;
+}
+
+/* ========================================= */
+/* MEJORAS DE IMPRESIÓN                      */
+/* ========================================= */
+
+img, blockquote{
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+/* ========================================= */
+/* TABLAS                                    */
+/* ========================================= */
+
+table{
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+  font-size: 10.5px;
+  page-break-inside: avoid;
+}
+
+table thead tr{
+  background: var(--accent);
+  color: white;
+}
+
+table th{
+  padding: 6px 10px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 9.5px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+table td{
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--line);
+}
+
+table tbody tr:nth-of-type(even){
+  background: var(--accent-bg2);
+}
+</style>
+</head>
+<body>
+
+<div class="book">
+  <h1 id="sec_1_ghid_de_gust_ri_s_n_toase_i_economice" class="cover-title">Ghid de Gustări Sănătoase și Economice</h1>
+<h2 id="sec_2_re_ete_rapide_pentru_a_evita_m_ncarea_nes_n_toas_i_a_r_m_ne_n_form" class="cover-subtitle">Rețete Rapide pentru a Evita Mâncarea Nesănătoasă și a Rămâne în Formă</h2>
+
+<div class="pagebreak"></div>
+
+  <div class="toc">
+    <h1>Cuprins</h1>
+    <div class="toc-list">
+      
+          <div class="toc-item">
+            <a href="#sec_3_gust_ri_dulci_sub_1_dolar">Gustări dulci sub 1 dolar</a>
+          </div>
+        
+          <div class="toc-item">
+            <a href="#sec_4_gust_ri_nocturne_f_r_vinov_ie">Gustări Nocturne Fără Vinovăție</a>
+          </div>
+        
+          <div class="toc-item">
+            <a href="#sec_5_gust_ri_rapide_pre_antrenament">Gustări Rapide Pre-Antrenament</a>
+          </div>
+        
+          <div class="toc-item">
+            <a href="#sec_6_gust_ri_proteice_pentru_birou">Gustări Proteice pentru Birou</a>
+          </div>
+        
+          <div class="toc-item">
+            <a href="#sec_7_gust_ri_s_rate_sub_1">Gustări Sărate Sub $1</a>
+          </div>
+        
+    </div>
+  </div>
+
+<div class="pagebreak"></div>
+
+
+
+
+
+<div class="pagebreak"></div>
+
+
+
+
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_3_gust_ri_dulci_sub_1_dolar">Gustări dulci sub 1 dolar</h1>
+
+<div class="pagebreak"></div>
+
+
+<h3>Mere Coapte cu Scorțișoară și Miere</h3>
+<p>⏱ 10 min  ·  🍽 4 Porții  ·  💪 1g</p>
+<p class="cover-author"><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 mere mici</td>
+</tr>
+<tr>
+<td>2 linguri miere</td>
+</tr>
+<tr>
+<td>1 linguriță scorțișoară măcinată</td>
+</tr>
+<tr>
+<td>1/4 linguriță nucșoară</td>
+</tr>
+<tr>
+<td>2 linguri apă</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălzește cuptorul la 180°C.</li>
+<li>Spală merele și scoate-le cotorul, lăsând baza intactă.</li>
+<li>Așază merele într-o tavă de copt.</li>
+<li>Amestecă mierea, scorțișoara și nucșoara într-un bol mic.</li>
+<li>Umple golul fiecărui măr cu amestecul de miere.</li>
+<li>Toarnă apa în baza tăvii de copt.</li>
+<li>Coace timp de 30-40 de minute, sau până când merele sunt moi.</li>
+<li>Servește cald.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 120 kcal · Proteine: 0.5g · Carbohidrați: 30g · Grăsimi: 0.3g</p>
+</blockquote>
+<p><em>dulce, fructe, copt, economic</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>iaurt grecesc cu fructe de pădure și migdale</h3>
+<p>⏱ 5 min · 🍽 1 Porții · 💪 15g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană de iaurt grecesc simplu, neîndulcit</td>
+</tr>
+<tr>
+<td>1/2 cană de fructe de pădure mixte (căpșuni, afine, zmeură)</td>
+</tr>
+<tr>
+<td>1 lingură de migdale feliate</td>
+</tr>
+<tr>
+<td>1 linguriță de semințe de chia</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, pune iaurtul grecesc.</li>
+<li>Adaugă fructele de pădure mixte deasupra iaurtului.</li>
+<li>Presară migdalele feliate peste fructele de pădure.</li>
+<li>Termină presărând semințele de chia.</li>
+<li>Servește imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 180 kcal · Proteine: 15g · Carbohidrați: 18g · Grăsimi: 6g</p>
+</blockquote>
+<p><em>proteine, fructe, mic dejun, gustare</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Rulouri cu Curmale și Unt de Arahide</h3>
+<p>⏱ 7 min  ·  🍽 4 Porții  ·  💪 3g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>8 curmale mari Medjool</td>
+</tr>
+<tr>
+<td>4 linguri unt de arahide natural</td>
+</tr>
+<tr>
+<td>2 linguri cocos ras (opțional)</td>
+</tr>
+<tr>
+<td>1 lingură fulgi de cacao (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Taie curmalele pe jumătate pe lungime și scoate sâmburele.</li>
+<li>Umple fiecare jumătate de curmală cu aproximativ 1 lingură de unt de arahide.</li>
+<li>Închide fiecare curmală pentru a forma un rulou.</li>
+<li>Dacă folosești cocos ras sau fulgi de cacao, rulează rulourile prin ele pentru a le acoperi.</li>
+<li>Pune-le la frigider pentru cel puțin 5 minute, pentru a se întări puțin.</li>
+<li>Servește.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 150 kcal · Proteine: 3g · Carbohidrați: 25g · Grăsimi: 5g</p>
+</blockquote>
+<p><em>dulce, energizant, vegan, fără gluten</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Chips de Plátano Horneados</h3>
+<p>⏱ 10 min  ·  🍽 2 Porciones  ·  💪 1g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 banane verzi tari</td>
+</tr>
+<tr>
+<td>1 lingură ulei de cocos topit</td>
+</tr>
+<tr>
+<td>Un praf de sare de mare</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălziți cuptorul la 150°C și acoperiți o tavă de copt cu hârtie de copt.</li>
+<li>Curățați bananele și tăiați-le felii foarte subțiri (aproximativ 1-2 mm grosime).</li>
+<li>Într-un bol, amestecați feliile de banană cu uleiul de cocos topit și sarea.</li>
+<li>Aranjați feliile de banană într-un singur strat pe tava pregătită.</li>
+<li>Coaceți timp de 30-45 de minute, întorcând feliile la jumătatea timpului, până devin aurii și crocante.</li>
+<li>Lăsați-le să se răcească complet pe tavă; vor deveni mai crocante pe măsură ce se răcesc.</li>
+<li>Serviți.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 130 kcal · Proteine: 1g · Carbohidrați: 25g · Grăsimi: 3g</p>
+</blockquote>
+<p><em>crocant, fruct, vegan, fără gluten</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Floricele de Porumb de Casă cu Drojdie Nutrițională</h3>
+<p>⏱ 5 min  ·  🍽 3 Porții  ·  💪 3g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1/2 cană de boabe de porumb pentru floricele</td>
+</tr>
+<tr>
+<td>1 lingură de ulei vegetal (cocos, floarea-soarelui)</td>
+</tr>
+<tr>
+<td>2 linguri de drojdie nutrițională</td>
+</tr>
+<tr>
+<td>1/2 linguriță de pudră de usturoi</td>
+</tr>
+<tr>
+<td>1/4 linguriță de pudră de ceapă</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Încălzește uleiul într-o oală mare la foc mediu-spre-mare.</li>
+<li>Adaugă boabele de porumb și acoperă oala.</li>
+<li>Agită oala ocazional până când boabele încep să pocnească.</li>
+<li>Odată ce pocniturile scad (la aproximativ 2-3 secunde distanță), ia oala de pe foc.</li>
+<li>Într-un bol mic, amestecă drojdia nutrițională, pudra de usturoi, pudra de ceapă și sarea.</li>
+<li>Toarnă floricelele de porumb fierbinți într-un bol mare.</li>
+<li>Presară amestecul de drojdie nutrițională peste floricele și agită bine pentru a acoperi.</li>
+<li>Servește imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 140 kcal · Proteine: 3g · Carbohidrați: 20g · Grăsimi: 5g</p>
+</blockquote>
+<p><em>sărat, vegan, fibre, rapid</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Mini Muffins de Ovăz și Banane</h3>
+<p>⏱ 15 min  ·  🍽 12 Porții  ·  💪 2g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 banană coaptă, pasată</td>
+</tr>
+<tr>
+<td>1 ou mare</td>
+</tr>
+<tr>
+<td>1/4 cană lapte (vegetal sau de vacă)</td>
+</tr>
+<tr>
+<td>1/4 cană fulgi de ovăz</td>
+</tr>
+<tr>
+<td>1/4 cană făină integrală</td>
+</tr>
+<tr>
+<td>1 linguriță praf de copt</td>
+</tr>
+<tr>
+<td>1/2 linguriță scorțișoară pudră</td>
+</tr>
+<tr>
+<td>Un praf de sare</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălzește cuptorul la 180°C și unge sau tapetează o tavă de mini muffins.</li>
+<li>Într-un bol de mărime medie, amestecă banana pasată, oul și laptele până se combină bine.</li>
+<li>Într-un alt bol, combină ovăzul, făina integrală, praful de copt, scorțișoara și sarea.</li>
+<li>Adaugă ingredientele uscate peste ingredientele umede și amestecă doar până se combină (nu amesteca excesiv).</li>
+<li>Umple fiecare alveolă a tăvii de mini muffins până la aproximativ două treimi din capacitate.</li>
+<li>Coace timp de 12-15 minute, sau până când o scobitoare introdusă în centru iese curată.</li>
+<li>Lasă să se răcească în tavă timp de câteva minute înainte de a le transfera pe un grătar pentru a se răci complet.</li>
+<li>Servește.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 80 kcal · Proteine: 2g · Carbohidrați: 13g · Grăsimi: 2g</p>
+</blockquote>
+<p><em>dulce, mic dejun, copt, fibre</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Paharulețe cu Chia, Mango și Cocos</h3>
+<p>⏱ 10 min · 🍽 2 Porții · 💪 5g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1/4 cană de semințe de chia</td>
+</tr>
+<tr>
+<td>1 cană de lapte de cocos (din conservă sau cutie)</td>
+</tr>
+<tr>
+<td>1 lingură de sirop de arțar sau miere</td>
+</tr>
+<tr>
+<td>1/2 cană de mango tăiat cubulețe</td>
+</tr>
+<tr>
+<td>2 linguri de cocos ras neîndulcit</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, amestecă semințele de chia, laptele de cocos și siropul de arțar sau mierea.</li>
+<li>Amestecă bine și lasă să stea timp de 5 minute. Apoi, amestecă din nou pentru a evita formarea cocoloașelor.</li>
+<li>Acoperă bolul și dă la frigider pentru cel puțin 4 ore sau peste noapte, până se îngroașă.</li>
+<li>Împarte amestecul de chia în două pahare sau recipiente mici.</li>
+<li>Acoperă fiecare pahar cu mango tăiat cubulețe.</li>
+<li>Presară cocosul ras deasupra.</li>
+<li>Servește rece.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 200 kcal · Proteine: 5g · Carbohidrați: 25g · Grăsimi: 9g</p>
+</blockquote>
+<p><em>vegan, fără gluten, desert, fructe</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Hummus de casă cu bastoane de legume</h3>
+<p>⏱ 15 min · 🍽 4 porții · 💪 4g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 conservă (400g) de năut fiert, scurs și clătit</td>
+</tr>
+<tr>
+<td>2 linguri de tahini (pastă de susan)</td>
+</tr>
+<tr>
+<td>2 linguri de suc proaspăt de lămâie</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi mic</td>
+</tr>
+<tr>
+<td>2-3 linguri de apă rece</td>
+</tr>
+<tr>
+<td>Un praf de chimen</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Legume pentru înmuiat (morcovi, castraveți, țelină, ardei)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune năutul, tahini, sucul de lămâie, usturoiul și chimenul într-un robot de bucătărie.</li>
+<li>Procesează până când amestecul este gros și parțial zdrobit.</li>
+<li>Cu robotul pornit, adaugă treptat apa rece, câte 1 lingură odată, până când obții consistența dorită a hummusului.</li>
+<li>Gustă și ajustează sarea și lămâia după necesități.</li>
+<li>Transferă hummusul într-un bol de servire.</li>
+<li>Poți stropi puțin ulei de măsline deasupra (opțional).</li>
+<li>Servește cu bastoane de legume proaspete pentru înmuiat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații nutriționale:</strong> 150 kcal · Proteine: 4g · Carbohidrați: 15g · Grăsimi: 7g</p>
+</blockquote>
+<p><em>sărat, vegan, aperitiv, proteină</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Edamame Sauté cu Usturoi și Ardei Iute</h3>
+<p>⏱ 8 min  ·  🍽 2 Porții  ·  💪 10g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană de edamame congelat, decongelat</td>
+</tr>
+<tr>
+<td>1 lingură de ulei de susan</td>
+</tr>
+<tr>
+<td>2 căței de usturoi tocați mărunt</td>
+</tr>
+<tr>
+<td>1/2 linguriță de fulgi de ardei iute roșu (sau după gust)</td>
+</tr>
+<tr>
+<td>1 linguriță de sos de soia cu conținut scăzut de sodiu</td>
+</tr>
+<tr>
+<td>Semințe de susan prăjite pentru garnitură (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Încălzește uleiul de susan într-un wok sau o tigaie mare la foc mediu-mare.</li>
+<li>Adaugă usturoiul tocat și fulgii de ardei iute roșu; călește timp de 30 de secunde până devin aromate (nu le lăsa să se ardă).</li>
+<li>Adaugă edamame decongelat în tigaie.</li>
+<li>Călește timp de 3-5 minute, amestecând constant, până când edamame este fierbinte și ușor rumenit.</li>
+<li>Încorporează sosul de soia și amestecă pentru a acoperi bine edamame.</li>
+<li>Gătește încă 1 minut.</li>
+<li>Servește fierbinte, garnisit cu semințe de susan prăjite, dacă dorești.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 160 kcal · Proteine: 10g · Carbohidrați: 12g · Grăsimi: 8g</p>
+</blockquote>
+<p><em>sărat, vegan, proteine, asiatic</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Biluțe Energetice de Ovăz și Unt de Arahide</h3>
+<p>⏱ 10 min  ·  🍽 10 Porții  ·  💪 3g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană fulgi de ovăz</td>
+</tr>
+<tr>
+<td>1/2 cană unt de arahide natural</td>
+</tr>
+<tr>
+<td>1/3 cană miere sau sirop de arțar</td>
+</tr>
+<tr>
+<td>1/4 cană fulgi de ciocolată neagră (opțional)</td>
+</tr>
+<tr>
+<td>1 lingură semințe de in măcinate</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol de mărime medie, combină fulgii de ovăz, untul de arahide, mierea sau siropul de arțar, fulgii de ciocolată (dacă îi folosești) și semințele de in măcinate.</li>
+<li>Amestecă bine până când toate ingredientele sunt complet combinate și formează o masă lipicioasă.</li>
+<li>Dacă amestecul este prea uscat, adaugă puțin unt de arahide sau miere în plus. Dacă este prea lipicios, adaugă puțin ovăz în plus.</li>
+<li>Pune amestecul la frigider timp de aproximativ 15 minute pentru a fi mai ușor de manevrat.</li>
+<li>Cu mâinile, formează biluțe mici (de mărimea unei bile sau puțin mai mari).</li>
+<li>Așază biluțele într-un recipient căptușit cu hârtie de copt.</li>
+<li>Pune la frigider timp de cel puțin 30 de minute pentru a se întări.</li>
+<li>Servește reci sau păstrează-le la frigider.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 100 kcal · Proteine: 3g · Carbohidrați: 12g · Grăsimi: 4g</p>
+</blockquote>
+<p><em>energetic, dulce, fără coacere, vegan</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_4_gust_ri_nocturne_f_r_vinov_ie">Gustări Nocturne Fără Vinovăție</h1>
+
+<div class="pagebreak"></div>
+
+
+<h3>Bețe de Castravete cu Hummus de Sfeclă Roșie</h3>
+<p>⏱ 10 min  ·  🍽 2 Porții  ·  💪 5g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 castravete mare</td>
+</tr>
+<tr>
+<td>1 conservă (400g) de năut, scurs</td>
+</tr>
+<tr>
+<td>1 sfeclă roșie gătită (aproximativ 50g)</td>
+</tr>
+<tr>
+<td>2 linguri de tahini</td>
+</tr>
+<tr>
+<td>1 lămâie, suc</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper negru după gust</td>
+</tr>
+<tr>
+<td>Pătrunjel proaspăt tocat (pentru decorare)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Spală castravetele și taie-l în bețe groase.</li>
+<li>Într-un robot de bucătărie, combină năutul, sfecla roșie, tahini, sucul de lămâie și usturoiul.</li>
+<li>Procesează până obții o textură fină și cremoasă, adăugând o lingură de apă dacă este necesar pentru a ajusta consistența.</li>
+<li>Asezonează cu sare și piper negru după gust.</li>
+<li>Servește hummusul de sfeclă roșie într-un bol mic.</li>
+<li>Așază bețele de castravete în jurul hummusului.</li>
+<li>Decorează cu pătrunjel proaspăt tocat.</li>
+<li>Bucură-te de această gustare răcoritoare.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 250 kcal · Proteine: 5g · Carbohidrați: 35g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>vegan, fără gluten, vegetarian, cu puține calorii</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Iaurt Grecesc cu Fructe de Pădure și Granola de Casă</h3>
+<p>⏱ 15 min · 🍽 1 Porții · 💪 15g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană iaurt grecesc natural, neîndulcit</td>
+</tr>
+<tr>
+<td>1/2 cană fructe de pădure amestecate (căpșuni, afine, zmeură)</td>
+</tr>
+<tr>
+<td>1/4 cană granola de casă (ovăz, fructe uscate, semințe)</td>
+</tr>
+<tr>
+<td>1 lingură miere sau sirop de arțar (opțional)</td>
+</tr>
+<tr>
+<td>Mentă proaspătă pentru decorare</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, puneți iaurtul grecesc.</li>
+<li>Acoperiți iaurtul cu fructele de pădure amestecate.</li>
+<li>Presărați granola de casă deasupra.</li>
+<li>Dacă doriți, stropiți cu puțină miere sau sirop de arțar.</li>
+<li>Decorați cu o frunză de mentă proaspătă.</li>
+<li>Serviți imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 320 kcal · Proteine: 15g · Carbohidrați: 40g · Grăsimi: 12g</p>
+</blockquote>
+<p><em>mic dejun, bogat în proteine, dulce sănătos, rapid</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Rulouri de Tortilla Integral cu Avocado și Curcan</h3>
+<p>⏱ 10 min  ·  🍽 2 Porții  ·  💪 12g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 tortillas integrale</td>
+</tr>
+<tr>
+<td>1/2 avocado copt, feliat</td>
+</tr>
+<tr>
+<td>4 felii subțiri de piept de curcan</td>
+</tr>
+<tr>
+<td>Un pumn de spanac baby</td>
+</tr>
+<tr>
+<td>1 lingură de iaurt natural</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Ungeți fiecare tortilla integrală cu un strat subțire de iaurt natural.</li>
+<li>Puneți un strat de spanac baby peste iaurt.</li>
+<li>Distribuiți feliile de piept de curcan peste spanac.</li>
+<li>Adăugați feliile de avocado.</li>
+<li>Asezonați cu sare și piper după gust.</li>
+<li>Rulați strâns fiecare tortilla.</li>
+<li>Tăiați rulourile în jumătate pe diagonală.</li>
+<li>Serviți ca o gustare ușoară și sățioasă.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 280 kcal · Proteine: 12g · Carbohidrați: 25g · Grăsimi: 15g</p>
+</blockquote>
+<p><em>sărat, proteine, fibre, ușor</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Edamame la Abur cu Sare de Mare și Ardei iute</h3>
+<p>⏱ 5 min  ·  🍽 1 Porții  ·  💪 10g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană edamame congelat, în păstaie</td>
+</tr>
+<tr>
+<td>1/4 linguriță fulgi de ardei iute uscat (opțional)</td>
+</tr>
+<tr>
+<td>Sare de mare grunjoasă după gust</td>
+</tr>
+<tr>
+<td>1 linguriță ulei de susan prăjit (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Fierbeți edamame-ul congelat conform instrucțiunilor de pe pachet (de obicei prin fierbere sau la abur timp de câteva minute).</li>
+<li>Scurgeți bine edamame-ul.</li>
+<li>Dacă îl folosiți, stropiți cu ulei de susan prăjit.</li>
+<li>Presărați generos cu sare de mare grunjoasă.</li>
+<li>Adăugați fulgii de ardei iute uscat pentru o notă picantă.</li>
+<li>Serviți fierbinte și bucurați-vă de boabele din interiorul păstăilor.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 150 kcal · Proteine: 10g · Carbohidrați: 10g · Grăsimi: 7g</p>
+</blockquote>
+<p><em>vegan, proteină vegetală, gustare, fără gluten</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Măr Copt cu Scorțișoară și Nuci</h3>
+<p>⏱ 30 min  ·  🍽 1 Porție  ·  💪 3g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 măr mare (tip Fuji sau Gala)</td>
+</tr>
+<tr>
+<td>1 linguriță scorțișoară pudră</td>
+</tr>
+<tr>
+<td>1 lingură nuci tocate</td>
+</tr>
+<tr>
+<td>1 linguriță stafide (opțional)</td>
+</tr>
+<tr>
+<td>Un praf de nucșoară</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălziți cuptorul la 180°C (350°F).</li>
+<li>Spălați mărul și scoateți-i cotorul, fără a tăia complet baza.</li>
+<li>Într-un bol mic, amestecați scorțișoara, nucile tocate, stafidele (dacă le folosiți) și nucșoara.</li>
+<li>Umpleți spațiul gol al mărului cu amestecul de nuci.</li>
+<li>Puneți mărul într-o mică formă de copt.</li>
+<li>Coaceți timp de 25-30 de minute, sau până când mărul este fraged.</li>
+<li>Serviți cald, simplu sau cu o lingură de iaurt.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 200 kcal · Proteine: 3g · Carbohidrați: 35g · Grăsimi: 7g</p>
+</blockquote>
+<p><em>desert sănătos, fructe, cu conținut scăzut de grăsimi, dulceață naturală</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Hummus de Dovleac cu Bastoane de Legume</h3>
+<p>⏱ 15 min  ·  🍽 2 Porții  ·  💪 6g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 conservă (400g) de năut, scurs</td>
+</tr>
+<tr>
+<td>1/2 cană de piure de dovleac (fără zahăr)</td>
+</tr>
+<tr>
+<td>2 linguri de tahini</td>
+</tr>
+<tr>
+<td>1 lingură de suc de lămâie</td>
+</tr>
+<tr>
+<td>1/2 linguriță de chimen măcinat</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Morcovi, țelină, ardei tăiați bastoane pentru servire</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un robot de bucătărie, combinați năutul, piureul de dovleac, tahini, sucul de lămâie și chimenul.</li>
+<li>Procesați până obțineți o textură fină și omogenă.</li>
+<li>Adăugați o lingură de apă dacă amestecul este prea gros.</li>
+<li>Asezonați cu sare după gust.</li>
+<li>Serviți hummusul într-un bol.</li>
+<li>Acompaniați cu bastoane de morcov, țelină și ardei.</li>
+<li>Bucurați-vă de această gustare cremoasă și plină de aromă.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 280 kcal · Proteine: 6g · Carbohidrați: 40g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>vegan, fără gluten, vegetarian, bogat în fibre</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Tostade din Pâine Integrală cu Brânză Cottage și Roșii Cherry</h3>
+<p>⏱ 8 min  ·  🍽 1 Porții  ·  💪 10g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 felii de pâine integrală</td>
+</tr>
+<tr>
+<td>1/2 cană brânză cottage degresată</td>
+</tr>
+<tr>
+<td>10-12 roșii cherry, tăiate în jumătăți</td>
+</tr>
+<tr>
+<td>1 linguriță ulei de măsline extra virgin</td>
+</tr>
+<tr>
+<td>Oregano uscat după gust</td>
+</tr>
+<tr>
+<td>Sare și piper negru după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Prăjiți feliile de pâine integrală până devin aurii.</li>
+<li>Întindeți un strat generos de brânză cottage pe fiecare toast.</li>
+<li>Distribuiți roșiile cherry tăiate peste brânza cottage.</li>
+<li>Stropiți cu ulei de măsline extra virgin.</li>
+<li>Presărați cu oregano uscat, sare și piper negru.</li>
+<li>Serviți imediat ca o gustare nutritivă.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 220 kcal · Proteine: 10g · Carbohidrați: 20g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>proteine, rapid, sărat, cu puține calorii</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Chips de Kale la Cuptor cu Boia</h3>
+<p>⏱ 20 min · 🍽 2 Porții · 💪 4g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 legătură mare de kale (varză creață)</td>
+</tr>
+<tr>
+<td>1 lingură de ulei de măsline</td>
+</tr>
+<tr>
+<td>1/2 linguriță de boia dulce</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălziți cuptorul la 150°C (300°F).</li>
+<li>Spălați și uscați foarte bine frunzele de kale.</li>
+<li>Îndepărtați codițele groase și rupeți frunzele în bucăți de mărimea unei mușcături.</li>
+<li>Într-un bol, amestecați kale cu uleiul de măsline, boiaua și sarea.</li>
+<li>Distribuiți frunzele de kale într-un singur strat pe o tavă de copt tapetată cu hârtie de copt.</li>
+<li>Coaceți timp de 15-20 de minute, sau până când marginile devin crocante.</li>
+<li>Supravegheați cu atenție pentru a nu se arde.</li>
+<li>Lăsați să se răcească ușor înainte de servire.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 120 kcal · Proteine: 4g · Carbohidrați: 15g · Grăsimi: 6g</p>
+</blockquote>
+<p><em>vegan, fără gluten, vegetarian, gustare crocantă</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Pahare cu fructe și curcuma și ghimbir</h3>
+<p>⏱ 10 min  ·  🍽 2 Porții  ·  💪 2g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 mango copt, tăiat cubulețe</td>
+</tr>
+<tr>
+<td>1 portocală, feliată fără coajă</td>
+</tr>
+<tr>
+<td>1 kiwi, tăiat cubulețe</td>
+</tr>
+<tr>
+<td>1/2 linguriță de curcuma pudră</td>
+</tr>
+<tr>
+<td>1/4 linguriță de ghimbir proaspăt ras</td>
+</tr>
+<tr>
+<td>Frunze de mentă pentru decor</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>În două pahare sau cupe mici, alternați straturi de mango, portocală și kiwi.</li>
+<li>Într-un bol mic, amestecați curcuma și ghimbirul ras.</li>
+<li>Presărați amestecul de curcuma și ghimbir peste fructele din pahare.</li>
+<li>Lăsați să stea câteva minute pentru ca aromele să se amestece.</li>
+<li>Decorați cu frunze de mentă proaspătă.</li>
+<li>Serviți ca desert ușor sau o gustare răcoritoare.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații nutriționale:</strong> 180 kcal · Proteine: 2g · Carbohidrați: 45g · Grăsimi: 1g</p>
+</blockquote>
+<p><em>vegan, fructe proaspete, antiinflamator, dulce natural</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Mini Tortillas de Porumb cu Fasole Neagră și Pico de Gallo</h3>
+<p>⏱ 15 min  ·  🍽 2 Porții  ·  💪 8g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>6 mini tortillas de porumb</td>
+</tr>
+<tr>
+<td>1/2 cană fasole neagră fiartă, clătită</td>
+</tr>
+<tr>
+<td>1/4 cană roșii tocate</td>
+</tr>
+<tr>
+<td>1/4 cană ceapă roșie tocată</td>
+</tr>
+<tr>
+<td>1/4 cană coriandru proaspăt tocat</td>
+</tr>
+<tr>
+<td>1 ardei jalapeño mic, fără semințe și tocat (opțional)</td>
+</tr>
+<tr>
+<td>1 lingură suc de lămâie</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Încălziți mini tortillas de porumb într-o tigaie uscată sau la microunde până devin moi.</li>
+<li>Pentru pico de gallo, amestecați roșiile, ceapa roșie, coriandrul și jalapeño (dacă este folosit) într-un bol.</li>
+<li>Adăugați sucul de lămâie și sarea în pico de gallo, amestecați bine.</li>
+<li>Încălziți ușor fasolea neagră într-o tigaie sau la microunde.</li>
+<li>Puneți o lingură de fasole neagră pe fiecare mini tortilla.</li>
+<li>Acoperiți cu o lingură generoasă de pico de gallo.</li>
+<li>Serviți mini tortillas ca o gustare ușoară și plină de arome.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 200 kcal · Proteine: 8g · Carbohidrați: 30g · Grăsimi: 5g</p>
+</blockquote>
+<p><em>vegan, fără gluten, mexican, ușor</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_5_gust_ri_rapide_pre_antrenament">Gustări Rapide Pre-Antrenament</h1>
+
+<div class="pagebreak"></div>
+
+
+<h3>Smoothie Energetic de Banană și Ovăz</h3>
+<p>⏱ 5 min  ·  🍽 1 Porții  ·  💪 15g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 banană coaptă</td>
+</tr>
+<tr>
+<td>1/2 cană ovăz crud</td>
+</tr>
+<tr>
+<td>1 cană lapte de migdale</td>
+</tr>
+<tr>
+<td>1 lingură unt de arahide</td>
+</tr>
+<tr>
+<td>1 linguriță miere (opțional)</td>
+</tr>
+<tr>
+<td>Cuburi de gheață</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune toate ingredientele într-un blender.</li>
+<li>Amestecă până obții o consistență fină și cremoasă.</li>
+<li>Dacă este prea gros, adaugă puțin mai mult lapte de migdale.</li>
+<li>Servește imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 350 kcal · Proteine: 15g · Carbohidrați: 50g · Grăsimi: 12g</p>
+</blockquote>
+<p><em>smoothie, pre-antrenament, rapid, sănătos</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Tostade Integrale cu Avocado și Ou</h3>
+<p>⏱ 10 min · 🍽 1 Porții · 💪 20g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 felii de pâine integrală</td>
+</tr>
+<tr>
+<td>1/2 avocado copt</td>
+</tr>
+<tr>
+<td>1 ou fiert (tare sau poșat)</td>
+</tr>
+<tr>
+<td>Un praf de fulgi de chili</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper negru după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Prăjește feliile de pâine integrală până devin aurii.</li>
+<li>Zdrobește avocado într-un bol mic.</li>
+<li>Întinde avocado zdrobit pe tostade.</li>
+<li>Așază oul fiert deasupra fiecărei tostade.</li>
+<li>Condimentează cu sare, piper și fulgi de chili.</li>
+<li>Servește imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 300 kcal · Proteine: 20g · Carbohidrați: 25g · Grăsimi: 15g</p>
+</blockquote>
+<p><em>tostade, avocado, ou, pre-antrenament</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Biluțe Energetice din Curmale și Migdale</h3>
+<p>⏱ 15 min · 🍽 10 Porții · 💪 5g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană curmale fără sâmburi</td>
+</tr>
+<tr>
+<td>1/2 cană migdale crude</td>
+</tr>
+<tr>
+<td>1/4 cană ovăz crud</td>
+</tr>
+<tr>
+<td>2 linguri semințe de chia</td>
+</tr>
+<tr>
+<td>1 lingură cocos ras neîndulcit</td>
+</tr>
+<tr>
+<td>1 lingură cacao pudră neîndulcită</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune curmalele într-un bol cu apă fierbinte timp de 5 minute pentru a le înmuia.</li>
+<li>Scurge curmalele și pune-le într-un robot de bucătărie.</li>
+<li>Adaugă migdalele, ovăzul, semințele de chia, cocosul ras și pudra de cacao.</li>
+<li>Procesează până când amestecul se leagă.</li>
+<li>Cu mâinile, formează biluțe mici.</li>
+<li>Dă la frigider timp de cel puțin 30 de minute înainte de servire.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 120 kcal · Proteine: 5g · Carbohidrați: 20g · Grăsimi: 4g</p>
+</blockquote>
+<p><em>biluțe energetice, curmale, migdale, gustare sănătoasă</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Iaurt Grecesc cu Fructe și Granola de Casă</h3>
+<p>⏱ 7 min  ·  🍽 1 Porții  ·  💪 25g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană iaurt grecesc simplu, neîndulcit</td>
+</tr>
+<tr>
+<td>1/2 cană amestec de fructe de pădure (căpșuni, afine, zmeură)</td>
+</tr>
+<tr>
+<td>1/4 cană granola de casă (ovăz, nuci, miere)</td>
+</tr>
+<tr>
+<td>1 linguriță semințe de dovleac</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune iaurtul grecesc într-un bol.</li>
+<li>Acoperă cu amestecul de fructe de pădure.</li>
+<li>Presară granola de casă deasupra.</li>
+<li>Adaugă semințele de dovleac pentru o notă crocantă.</li>
+<li>Servește imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 300 kcal · Proteine: 25g · Carbohidrați: 30g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>iaurt, fructe, granola, mic dejun, gustare</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Bețe de Morcov și Castravete cu Hummus</h3>
+<p>⏱ 10 min  ·  🍽 2 Porții  ·  💪 8g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 morcovi medii</td>
+</tr>
+<tr>
+<td>1 castravete mediu</td>
+</tr>
+<tr>
+<td>1/2 cană de hummus</td>
+</tr>
+<tr>
+<td>Un vârf de cuțit de boia dulce</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Spală și curăță morcovii.</li>
+<li>Taie morcovii și castravetele în bastoane subțiri.</li>
+<li>Servește bastoanele de legume pe o farfurie.</li>
+<li>Acompaniiază cu hummusul pentru înmuiat.</li>
+<li>Presară puțină boia dulce peste hummus.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 150 kcal · Proteine: 8g · Carbohidrați: 15g · Grăsimi: 7g</p>
+</blockquote>
+<p><em>legume, hummus, gustare ușoară, pre-antrenament</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Brânză Cottage cu Ananas și Nuci</h3>
+<p>⏱ 3 min  ·  🍽 1 Porții  ·  💪 28g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană de brânză cottage cu conținut scăzut de grăsime</td>
+</tr>
+<tr>
+<td>1/2 cană de ananas tăiat cubulețe (proaspăt sau conservat în suc propriu)</td>
+</tr>
+<tr>
+<td>1/4 cană de nuci tocate</td>
+</tr>
+<tr>
+<td>Un vârf de cuțit de scorțișoară măcinată</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune brânza cottage într-un bol.</li>
+<li>Adaugă ananasul tăiat cubulețe.</li>
+<li>Presară nucile tocate deasupra.</li>
+<li>Presară un vârf de cuțit de scorțișoară pentru aromă.</li>
+<li>Amestecă ușor și servește.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 280 kcal · Proteine: 28g · Carbohidrați: 20g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>brânză cottage, proteine, gustare rapidă, fructe</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Un Pumn de Migdale și Stafide</h3>
+<p>⏱ 1 min · 🍽 1 Porții · 💪 6g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1/4 cană de migdale crude</td>
+</tr>
+<tr>
+<td>1/4 cană de stafide</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Măsurați migdalele crude.</li>
+<li>Măsurați stafidele.</li>
+<li>Amestecați migdalele și stafidele într-un bol mic sau direct în mână.</li>
+<li>Savurați ca o gustare energizantă și portabilă.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 200 kcal · Proteine: 6g · Carbohidrați: 25g · Grăsimi: 9g</p>
+</blockquote>
+<p><em>fructe uscate, stafide, gustare portabilă, energie</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Măr Felii cu Unt de Migdale</h3>
+<p>⏱ 5 min  ·  🍽 1 Porție  ·  💪 7g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 măr roșu sau verde</td>
+</tr>
+<tr>
+<td>2 linguri de unt de migdale</td>
+</tr>
+<tr>
+<td>Un praf de scorțișoară măcinată (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Spală bine mărul.</li>
+<li>Taie mărul felii sau sferturi, îndepărtând cotorul.</li>
+<li>Aranjează feliile de măr pe o farfurie.</li>
+<li>Pune untul de migdale într-un bol mic pentru înmuiat sau întinde-l direct pe felii.</li>
+<li>Presară scorțișoară dacă dorești.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 250 kcal · Proteine: 7g · Carbohidrați: 30g · Grăsimi: 14g</p>
+</blockquote>
+<p><em>măr, unt de migdale, gustare sănătoasă, fibre</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Mini Muffins cu Ovăz și Banane</h3>
+<p>⏱ 25 min  ·  🍽 12 Porții  ·  💪 4g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană făină de ovăz</td>
+</tr>
+<tr>
+<td>1/2 cană piure de banane</td>
+</tr>
+<tr>
+<td>1/4 cană lapte de migdale</td>
+</tr>
+<tr>
+<td>1/4 cană iaurt grecesc</td>
+</tr>
+<tr>
+<td>2 linguri miere sau sirop de arțar</td>
+</tr>
+<tr>
+<td>1 linguriță praf de copt</td>
+</tr>
+<tr>
+<td>1/2 linguriță scorțișoară măcinată</td>
+</tr>
+<tr>
+<td>1 ou</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălzește cuptorul la 180°C și pregătește o tavă de brioșe.</li>
+<li>Într-un bol mare, amestecă făina de ovăz, praful de copt și scorțișoara.</li>
+<li>Într-un alt bol, bate oul, piureul de banane, laptele de migdale, iaurtul grecesc și mierea.</li>
+<li>Toarnă ingredientele lichide peste cele uscate și amestecă până se combină.</li>
+<li>Umple formele de brioșe în proporție de 3/4.</li>
+<li>Coace timp de 18-20 de minute, sau până când o scobitoare introdusă în centru iese curată.</li>
+<li>Lasă să se răcească înainte de servire.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 100 kcal · Proteine: 4g · Carbohidrați: 18g · Grăsimi: 2g</p>
+</blockquote>
+<p><em>muffins, ovăz, banane, gustare de casă</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Edamame la Abur cu Sare de Mare</h3>
+<p>⏱ 8 min · 🍽 1 Porție · 💪 18g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană edamame congelat (în păstaie)</td>
+</tr>
+<tr>
+<td>1/2 linguriță sare de mare</td>
+</tr>
+<tr>
+<td>Un praf de fulgi de ardei iute (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Gătiți edamame congelat la abur conform instrucțiunilor de pe pachet, de obicei aproximativ 5-7 minute.</li>
+<li>Scurgeți bine edamame.</li>
+<li>Puneți-l într-un bol.</li>
+<li>Presărați generos cu sare de mare.</li>
+<li>Dacă doriți, adăugați un praf de fulgi de ardei iute pentru o notă picantă.</li>
+<li>Serviți cald.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 180 kcal · Proteine: 18g · Carbohidrați: 12g · Grăsimi: 8g</p>
+</blockquote>
+<p><em>edamame, proteine vegetale, gustare sărată, rapidă</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_6_gust_ri_proteice_pentru_birou">Gustări Proteice pentru Birou</h1>
+
+<div class="pagebreak"></div>
+
+
+<h3>Humus de năut rapid de casă</h3>
+<p>⏱ 10 min · 🍽 4 Porții · 💪 5g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 conservă (400g) de năut fiert, scurs și clătit</td>
+</tr>
+<tr>
+<td>2 linguri tahini</td>
+</tr>
+<tr>
+<td>2 linguri suc proaspăt de lămâie</td>
+</tr>
+<tr>
+<td>1 cățel mic de usturoi, tocat</td>
+</tr>
+<tr>
+<td>2-3 linguri apă rece</td>
+</tr>
+<tr>
+<td>1/4 linguriță chimen măcinat</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Boia dulce pentru decorare</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune năutul, tahini, suc de lămâie și usturoiul într-un robot de bucătărie.</li>
+<li>Procesează până obții o pastă groasă.</li>
+<li>Cu robotul pornit, adaugă apa rece, câte o lingură, până ajungi la consistența dorită.</li>
+<li>Adaugă chimenul și sarea. Procesează din nou pentru a combina.</li>
+<li>Gustă și ajustează sarea sau lămâia dacă este necesar.</li>
+<li>Servește într-un bol și presară cu boia dulce.</li>
+<li>Servește cu crudități sau lipie integrală.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 150 kcal · Proteine: 5g · Carbohidrați: 15g · Grăsimi: 7g</p>
+</blockquote>
+<p><em>vegan, fără gluten, rapid, bogat în proteine</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Iaurt Grecesc cu Fructe de Pădure și Migdale</h3>
+<p>⏱ 5 min  ·  🍽 1 Porții  ·  💪 20g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană (200g) de iaurt grecesc natural, neîndulcit</td>
+</tr>
+<tr>
+<td>1/2 cană de fructe de pădure mixte (căpșuni, afine, zmeură)</td>
+</tr>
+<tr>
+<td>1/4 cană de migdale feliate prăjite</td>
+</tr>
+<tr>
+<td>1 lingură de miere sau sirop de arțar (opțional)</td>
+</tr>
+<tr>
+<td>1 linguriță de semințe de chia</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, pune iaurtul grecesc.</li>
+<li>Adaugă fructele de pădure mixte peste iaurt.</li>
+<li>Presară migdalele feliate prăjite deasupra.</li>
+<li>Dacă dorești un plus de dulceață, stropește cu miere sau sirop de arțar.</li>
+<li>Finalizează cu o linguriță de semințe de chia pentru un plus de fibre și omega-3.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 280 kcal · Proteine: 20g · Carbohidrați: 25g · Grăsimi: 12g</p>
+</blockquote>
+<p><em>mic dejun, gustare, bogat în proteine, rapid</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Rulouri de curcan și brânză cu avocado</h3>
+<p>⏱ 8 min · 🍽 2 porții · 💪 18g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 felii de piept de curcan slab</td>
+</tr>
+<tr>
+<td>4 felii de brânză cu conținut scăzut de grăsime (cheddar sau elvețiană)</td>
+</tr>
+<tr>
+<td>1/2 avocado, tăiat felii subțiri</td>
+</tr>
+<tr>
+<td>Frunze de salată romană</td>
+</tr>
+<tr>
+<td>Muștar Dijon (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Întinde feliile de curcan pe o suprafață curată.</li>
+<li>Pune o felie de brânză peste fiecare felie de curcan.</li>
+<li>Adaugă câteva felii de avocado peste brânză.</li>
+<li>Dacă folosești, întinde un strat subțire de muștar Dijon peste avocado.</li>
+<li>Rulează feliile de curcan cu brânza și avocado pentru a forma rulouri.</li>
+<li>Servește pe frunze de salată romană pentru o notă proaspătă.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 220 kcal · Proteine: 18g · Carbohidrați: 8g · Grăsimi: 14g</p>
+</blockquote>
+<p><em>low-carb, fără gluten, gustare proteică</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Edamame Sote cu Usturoi și Ardei Iute</h3>
+<p>⏱ 15 min · 🍽 3 Porții · 💪 10g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 căni edamame congelat, fără coajă</td>
+</tr>
+<tr>
+<td>1 lingură ulei de susan</td>
+</tr>
+<tr>
+<td>2 căței de usturoi, tocați fin</td>
+</tr>
+<tr>
+<td>1/2 linguriță fulgi de ardei iute (sau după gust)</td>
+</tr>
+<tr>
+<td>1 lingură sos de soia cu conținut scăzut de sodiu</td>
+</tr>
+<tr>
+<td>Semințe de susan prăjite pentru garnitură</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Încălziți uleiul de susan într-un wok sau o tigaie mare la foc mediu-mare.</li>
+<li>Adăugați usturoiul tocat și fulgii de ardei iute. Sotați timp de 30 de secunde până devin aromate.</li>
+<li>Adăugați edamame congelat în tigaie.</li>
+<li>Sotați edamame timp de 5-7 minute, amestecând ocazional, până când este fraged, dar crocant.</li>
+<li>Turnați sosul de soia cu conținut scăzut de sodiu și amestecați bine pentru a acoperi edamame.</li>
+<li>Gătiți încă 1-2 minute.</li>
+<li>Serviți fierbinte, presărat cu semințe de susan prăjite.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 180 kcal · Proteine: 10g · Carbohidrați: 18g · Grăsimi: 8g</p>
+</blockquote>
+<p><em>vegan, vegan, rapid, legume</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Bile Energizante de Ovăz și Curmale</h3>
+<p>⏱ 15 min  ·  🍽 10 Porții  ·  💪 4g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană de curmale Medjool, fără sâmburi</td>
+</tr>
+<tr>
+<td>1/2 cană de fulgi de ovăz</td>
+</tr>
+<tr>
+<td>1/4 cană de unt de migdale</td>
+</tr>
+<tr>
+<td>2 linguri de semințe de chia</td>
+</tr>
+<tr>
+<td>1 lingură de pudră de cacao neîndulcită</td>
+</tr>
+<tr>
+<td>Opțional: 1/4 cană de nuci tocate</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Înmuiați curmalele în apă fierbinte timp de 10 minute pentru a le înmuia.</li>
+<li>Scurgeți curmalele și puneți-le într-un robot de bucătărie.</li>
+<li>Adăugați ovăzul, untul de migdale, semințele de chia și pudra de cacao.</li>
+<li>Procesați până când amestecul se aglomerează și este maleabil.</li>
+<li>Dacă folosiți, adăugați nucile tocate și procesați scurt.</li>
+<li>Cu mâinile ușor umezite, formați bile de aproximativ 2-3 cm în diametru.</li>
+<li>Puneți bilele într-un recipient etanș și lăsați la frigider timp de cel puțin 30 de minute înainte de servire.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 120 kcal · Proteine: 4g · Carbohidrați: 20g · Grăsimi: 5g</p>
+</blockquote>
+<p><em>vegan, fără gluten, gustare sănătoasă, energizantă</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Ouă Fierte Umplute cu Ton</h3>
+<p>⏱ 12 min  ·  🍽 3 Porții  ·  💪 15g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>6 ouă mari</td>
+</tr>
+<tr>
+<td>1 conservă mică (90g) de ton în suc propriu, scurs</td>
+</tr>
+<tr>
+<td>2 linguri de iaurt grecesc natural</td>
+</tr>
+<tr>
+<td>1 linguriță de muștar Dijon</td>
+</tr>
+<tr>
+<td>1 lingură de ceapă roșie tocată fin</td>
+</tr>
+<tr>
+<td>Sare și piper negru după gust</td>
+</tr>
+<tr>
+<td>Boia dulce pentru decor</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune ouăle într-o cratiță și acoperă-le cu apă rece.</li>
+<li>Adu apa la fierbere, apoi reduce focul și fierbe la foc mic timp de 9-10 minute pentru ouă tari.</li>
+<li>Scurge ouăle și scufundă-le în apă cu gheață pentru a opri gătirea.</li>
+<li>Curăță ouăle de coajă, taie-le pe jumătate pe lungime și scoate gălbenușurile.</li>
+<li>Într-un bol mic, zdrobește gălbenușurile cu o furculiță.</li>
+<li>Adaugă tonul scurs, iaurtul grecesc și muștarul Dijon peste gălbenușurile zdrobite. Amestecă bine.</li>
+<li>Încorporează ceapa roșie, sarea și piperul. Amestecă până la omogenizare.</li>
+<li>Umple jumătățile de albuș de ou cu amestecul de ton. Presară cu boia dulce.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 160 kcal · Proteine: 15g · Carbohidrați: 2g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>bogate în proteine, fără gluten, gustare ușoară</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Frigărui de Pui Marinate cu Lămâie și Ierburi</h3>
+<p>⏱ 20 min  ·  🍽 2 Porții  ·  💪 25g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 piepturi de pui mici, tăiate cuburi</td>
+</tr>
+<tr>
+<td>1/4 cană suc de lămâie</td>
+</tr>
+<tr>
+<td>2 linguri ulei de măsline</td>
+</tr>
+<tr>
+<td>1 linguriță oregano uscat</td>
+</tr>
+<tr>
+<td>1/2 linguriță cimbru uscat</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi tocat</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+<tr>
+<td>Frigărui de lemn (înmuiați)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol mediu, amestecați sucul de lămâie, uleiul de măsline, oregano, cimbrul, usturoiul tocat, sarea și piperul.</li>
+<li>Adăugați cuburile de pui în bol și amestecați pentru a le acoperi uniform cu marinada.</li>
+<li>Acoperiți bolul și dați la frigider pentru cel puțin 15 minute (sau până la 1 oră).</li>
+<li>Întindeți cuburile de pui marinate pe frigărui de lemn înmuiați.</li>
+<li>Încingeți un grătar sau o tigaie grill la foc mediu-spre-mare.</li>
+<li>Gătiți frigăruile timp de 8-10 minute, întorcându-le ocazional, până când puiul este gătit complet și rumenit.</li>
+<li>Serviți cald.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 230 kcal · Proteine: 25g · Carbohidrați: 5g · Grăsimi: 12g</p>
+</blockquote>
+<p><em>bogate în proteine, cu conținut scăzut de carbohidrați, ușor</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Floricele de Porumb de Casă cu Drojdie Nutrițională</h3>
+<p>⏱ 10 min · 🍽 4 Porții · 💪 3g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1/2 cană boabe de porumb pentru floricele</td>
+</tr>
+<tr>
+<td>1 lingură ulei de cocos sau vegetal</td>
+</tr>
+<tr>
+<td>1/4 cană drojdie nutrițională</td>
+</tr>
+<tr>
+<td>1/2 linguriță pudră de usturoi</td>
+</tr>
+<tr>
+<td>1/4 linguriță pudră de ceapă</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Încălziți uleiul într-o oală mare la foc mediu-spre-mare.</li>
+<li>Adăugați boabele de porumb și acoperiți oala.</li>
+<li>Agitați oala ușor în timp ce boabele pocnesc.</li>
+<li>Odată ce pocniturile încetinesc, luați oala de pe foc.</li>
+<li>Într-un bol mare, amestecați drojdia nutrițională, pudra de usturoi, pudra de ceapă și sarea.</li>
+<li>Turnați floricelele de porumb fierbinți în bolul cu amestecul de condimente.</li>
+<li>Amestecați bine pentru a acoperi uniform floricelele.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 100 kcal · Proteine: 3g · Carbohidrați: 18g · Grăsimi: 3g</p>
+</blockquote>
+<p><em>vegan, gustare ușoară, economic</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Salată de Quinoa cu Fasole Neagră și Porumb</h3>
+<p>⏱ 15 min  ·  🍽 4 Porții  ·  💪 8g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană quinoa fiartă</td>
+</tr>
+<tr>
+<td>1 conservă (400g) fasole neagră fiartă, scursă și clătită</td>
+</tr>
+<tr>
+<td>1 cană boabe de porumb (proaspăt sau congelat și decongelat)</td>
+</tr>
+<tr>
+<td>1/2 ardei roșu, tocat</td>
+</tr>
+<tr>
+<td>1/4 cană coriandru proaspăt tocat</td>
+</tr>
+<tr>
+<td>Sucul de la 1 lămâie</td>
+</tr>
+<tr>
+<td>2 linguri ulei de măsline</td>
+</tr>
+<tr>
+<td>1/2 linguriță chimion măcinat</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol mare, combinați quinoa fiartă, fasolea neagră, boabele de porumb și ardeiul roșu tocat.</li>
+<li>Adăugați coriandrul proaspăt tocat.</li>
+<li>Într-un bol mic, bateți sucul de lămâie, uleiul de măsline, chimionul, sarea și piperul pentru a face dressingul.</li>
+<li>Turnați dressingul peste salata de quinoa.</li>
+<li>Amestecați bine toate ingredientele pentru a vă asigura că sunt acoperite uniform.</li>
+<li>Lăsați salata să stea cel puțin 10 minute pentru ca aromele să se combine.</li>
+<li>Serviți rece sau la temperatura camerei.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 280 kcal · Proteine: 8g · Carbohidrați: 40g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>vegan, vegetarian, salată, bogat în proteine</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Smoothie Verde cu Spanac și Banane</h3>
+<p>⏱ 5 min · 🍽 1 Porție · 💪 10g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană spanac proaspăt</td>
+</tr>
+<tr>
+<td>1 banană coaptă, congelată cuburi</td>
+</tr>
+<tr>
+<td>1/2 cană lapte de migdale neîndulcit</td>
+</tr>
+<tr>
+<td>1 lingură pudră proteică din zer (sau vegetală)</td>
+</tr>
+<tr>
+<td>1 lingură semințe de in măcinate</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune spanacul proaspăt în baza blenderului.</li>
+<li>Adaugă bucățile de banană congelată peste spanac.</li>
+<li>Toarnă laptele de migdale neîndulcit.</li>
+<li>Adaugă lingura de pudră proteică.</li>
+<li>Încorporează semințele de in măcinate.</li>
+<li>Mixează la viteză mare până obții o consistență fină și cremoasă.</li>
+<li>Dacă este necesar, adaugă puțin lapte de migdale pentru a subția.</li>
+<li>Servește imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 250 kcal · Proteine: 10g · Carbohidrați: 35g · Grăsimi: 8g</p>
+</blockquote>
+<p><em>vegan, fără gluten, mic dejun, smoothie</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_7_gust_ri_s_rate_sub_1">Gustări Sărate Sub $1</h1>
+
+<div class="pagebreak"></div>
+
+
+<h3>Bețișoare de Morcov cu Hummus de Casă</h3>
+<p>⏱ 15 min  ·  🍽 2 Porții  ·  💪 5g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 morcovi mari</td>
+</tr>
+<tr>
+<td>1 conservă (400g) de năut fiert</td>
+</tr>
+<tr>
+<td>2 linguri de tahini</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi</td>
+</tr>
+<tr>
+<td>Suc de la 1/2 lămâie</td>
+</tr>
+<tr>
+<td>2 linguri de ulei de măsline</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Chimion după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Spală și curăță morcovii. Taie-i în bastoane groase.</li>
+<li>Scurge și clătește năutul.</li>
+<li>Într-un robot de bucătărie, combină năutul, tahini, usturoiul, sucul de lămâie, uleiul de măsline, sarea și chimionul.</li>
+<li>Procesează până obții o pastă fină. Dacă este prea gros, adaugă o lingură de apă.</li>
+<li>Servește hummusul într-un bol mic.</li>
+<li>Așază bețișoarele de morcov în jurul bolului de hummus.</li>
+<li>Bucură-te de această gustare sănătoasă și economică.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 250 kcal · Proteine: 8g · Carbohidrați: 30g · Grăsimi: 12g</p>
+</blockquote>
+<p><em>vegan, fără gluten, dip, legume</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Tostadas cu Avocado și Semințe</h3>
+<p>⏱ 5 min · 🍽 1 Porție · 💪 4g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 felii de pâine integrală</td>
+</tr>
+<tr>
+<td>1/2 avocado copt</td>
+</tr>
+<tr>
+<td>1 lingură de semințe de chia</td>
+</tr>
+<tr>
+<td>1 lingură de semințe de susan</td>
+</tr>
+<tr>
+<td>Un praf de fulgi de chilli (opțional)</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper negru după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Prăjește feliile de pâine integrală până devin aurii.</li>
+<li>Zdrobește avocado într-un bol mic cu o furculiță.</li>
+<li>Condimentează avocado zdrobit cu sare și piper.</li>
+<li>Întinde avocado pe feliile de pâine prăjită.</li>
+<li>Presară semințele de chia și susan peste avocado.</li>
+<li>Dacă dorești, adaugă un praf de fulgi de chilli.</li>
+<li>Servește imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 220 kcal · Proteine: 6g · Carbohidrați: 25g · Grăsimi: 13g</p>
+</blockquote>
+<p><em>vegan, mic dejun, rapid, grăsimi sănătoase</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Chips de Kale Crocante la Cuptor</h3>
+<p>⏱ 20 min  ·  🍽 2 Porții  ·  💪 3g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 legătură mare de kale (varză creață)</td>
+</tr>
+<tr>
+<td>1 lingură ulei de măsline</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper negru după gust</td>
+</tr>
+<tr>
+<td>Praf de usturoi după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălzește cuptorul la 150°C (300°F).</li>
+<li>Spală și usucă foarte bine frunzele de kale.</li>
+<li>Îndepărtează codițele groase ale kale.</li>
+<li>Într-un bol mare, masează frunzele de kale cu uleiul de măsline până sunt ușor acoperite.</li>
+<li>Presară sare, piper și praf de usturoi după gust.</li>
+<li>Așază frunzele de kale într-un singur strat pe o tavă de copt tapetată cu hârtie de copt.</li>
+<li>Coace timp de 15-20 de minute, sau până când marginile devin crocante, dar nu arse. Supraveghează atent deoarece se ard repede.</li>
+<li>Lasă să se răcească înainte de servire.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 100 kcal · Proteine: 4g · Carbohidrați: 12g · Grăsimi: 5g</p>
+</blockquote>
+<p><em>vegan, fără gluten, copt, legume</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Rulouri de Castravete cu Cremă de Brânză și Mărar</h3>
+<p>⏱ 10 min  ·  🍽 2 Porții  ·  💪 6g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 castravete mare</td>
+</tr>
+<tr>
+<td>50g cremă de brânză degresată</td>
+</tr>
+<tr>
+<td>1 linguriță de mărar proaspăt tocat</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper negru după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Spală castravetele și taie-l felii foarte subțiri pe lungime, folosind o mandolină dacă este posibil.</li>
+<li>Într-un bol mic, amestecă crema de brânză cu mărarul tocat, sarea și piperul.</li>
+<li>Unge fiecare felie de castravete cu un strat subțire de amestec de cremă de brânză.</li>
+<li>Rulează cu grijă fiecare felie de castravete pentru a forma un rulou.</li>
+<li>Așază rulourile pe o farfurie.</li>
+<li>Servește imediat ca un aperitiv răcoritor.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 150 kcal · Proteine: 7g · Carbohidrați: 8g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>vegetarian, low-carb, răcoritor, aperitiv</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Edamame Sărat la Abur</h3>
+<p>⏱ 8 min  ·  🍽 1 Porție  ·  💪 10g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană (cu păstaie) de edamame congelat</td>
+</tr>
+<tr>
+<td>1 linguriță de sare de mare</td>
+</tr>
+<tr>
+<td>Apă pentru gătit la abur</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune edamame-ul congelat într-un coș de abur.</li>
+<li>Fierbe apă în oala de sub coșul de abur.</li>
+<li>Așază coșul de abur deasupra apei clocotite și acoperă.</li>
+<li>Gătește la abur timp de 5-7 minute, sau până când edamame-ul este fraged, dar încă crocant.</li>
+<li>Scoate edamame-ul din coșul de abur.</li>
+<li>Presară generos cu sare de mare.</li>
+<li>Servește cald și bucură-te de desfacerea păstăilor.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 120 kcal · Proteine: 11g · Carbohidrați: 10g · Grăsimi: 5g</p>
+</blockquote>
+<p><em>vegan, fără gluten, proteină, asiatic</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Frigărui cu Roșii Cherry și Brânză Mozzarella</h3>
+<p>⏱ 10 min  ·  🍽 4 Porții  ·  💪 3g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană de roșii cherry</td>
+</tr>
+<tr>
+<td>125g de bile de mozzarella proaspătă (bocconcini)</td>
+</tr>
+<tr>
+<td>Frunze de busuioc proaspăt</td>
+</tr>
+<tr>
+<td>1 lingură de ulei de măsline extra virgin</td>
+</tr>
+<tr>
+<td>Reducție de oțet balsamic (opțional)</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Spală roșiile cherry și frunzele de busuioc.</li>
+<li>Dacă bilele de mozzarella sunt mari, taie-le în jumătate.</li>
+<li>Înfige o scobitoare în fiecare roșie cherry.</li>
+<li>Adaugă o frunză de busuioc îndoită și o bilă de mozzarella pe fiecare scobitoare.</li>
+<li>Așază frigăruile pe o farfurie de servire.</li>
+<li>Stropește ușor cu ulei de măsline.</li>
+<li>Condimentează cu sare și piper după gust.</li>
+<li>Dacă dorești, stropește puțină reducere de oțet balsamic înainte de servire.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 90 kcal · Proteine: 5g · Carbohidrați: 4g · Grăsimi: 6g</p>
+</blockquote>
+<p><em>vegetarian, aperitiv, italian, proaspăt</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Bețe de țelină cu unt de arahide</h3>
+<p>⏱ 5 min · 🍽 1 Porții · 💪 7g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 tulpini mari de țelină</td>
+</tr>
+<tr>
+<td>2 linguri de unt de arahide natural</td>
+</tr>
+<tr>
+<td>Stafide sau bucățele de cacao pentru decorare (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Spală tulpinile de țelină.</li>
+<li>Taie capetele țelinei și îndepărtează fibrele mai tari dacă este necesar.</li>
+<li>Taie fiecare tulpină de țelină în bucăți de aproximativ 10 cm lungime.</li>
+<li>Umple canalul țelinei cu unt de arahide.</li>
+<li>Dacă dorești, decorează cu stafide sau bucățele de cacao.</li>
+<li>Servește imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 180 kcal · Proteine: 8g · Carbohidrați: 15g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>vegan, fără gluten, dulce și sărat, energizant</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Hummus Rapid cu Fasole Albă</h3>
+<p>⏱ 10 min  ·  🍽 2 Porții  ·  💪 6g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 conservă (400g) de fasole albă fiartă</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi</td>
+</tr>
+<tr>
+<td>1 lingură de ulei de măsline</td>
+</tr>
+<tr>
+<td>Zeama de la 1/2 lămâie</td>
+</tr>
+<tr>
+<td>Un vârf de cuțit de rozmarin uscat</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper negru după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Scurge și clătește fasolea albă.</li>
+<li>Într-un robot de bucătărie, combină fasolea, usturoiul, uleiul de măsline, zeama de lămâie, rozmarinul, sarea și piperul.</li>
+<li>Procesează până obții o textură cremoasă.</li>
+<li>Dacă amestecul este prea gros, adaugă o lingură de apă până ajungi la consistența dorită.</li>
+<li>Transferă hummusul într-un bol.</li>
+<li>Servește cu pâine pita, bastonașe de legume sau biscuiți integrali.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 180 kcal · Proteine: 7g · Carbohidrați: 20g · Grăsimi: 7g</p>
+</blockquote>
+<p><em>vegan, rapid, dip, proteine vegetale</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Ouă Fierte cu Boia Afumată</h3>
+<p>⏱ 15 min · 🍽 2 Porții · 💪 12g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 ouă mari</td>
+</tr>
+<tr>
+<td>1 linguriță de boia afumată</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper negru după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune ouăle într-o oală și acoperă-le cu apă rece.</li>
+<li>Adu apa la fierbere la foc mare.</li>
+<li>Odată ce fierbe, ia oala de pe foc, acoperă și lasă să stea timp de 10-12 minute.</li>
+<li>Scurge apa fierbinte și clătește ouăle cu apă rece pentru a opri gătirea.</li>
+<li>Curăță ouăle cu grijă.</li>
+<li>Taie ouăle în jumătate pe lungime.</li>
+<li>Așază jumătățile de ou pe o farfurie.</li>
+<li>Presară boia afumată, sare și piper după gust.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 160 kcal · Proteine: 13g · Carbohidrați: 2g · Grăsimi: 11g</p>
+</blockquote>
+<p><em>vegetarian, proteine, low-carb, gustare ușoară</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Biscuiți de Ovăz și Banane</h3>
+<p>⏱ 15 min  ·  🍽 10 Porții  ·  💪 2g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 banane coapte</td>
+</tr>
+<tr>
+<td>1 cană fulgi de ovăz</td>
+</tr>
+<tr>
+<td>1/4 linguriță scorțișoară pudră</td>
+</tr>
+<tr>
+<td>Un praf de nucșoară (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălzește cuptorul la 180°C (350°F).</li>
+<li>Într-un bol, zdrobește bananele coapte până obții un piure.</li>
+<li>Adaugă fulgii de ovăz și scorțișoara în piureul de banane.</li>
+<li>Amestecă bine până când toate ingredientele sunt combinate.</li>
+<li>Dacă dorești, adaugă un praf de nucșoară.</li>
+<li>Folosind o lingură, formează biscuiți mici pe o tavă de copt tapetată cu hârtie de copt.</li>
+<li>Coace timp de 12-15 minute, sau până când marginile sunt aurii.</li>
+<li>Lasă să se răcească complet înainte de a consuma.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 70 kcal · Proteine: 2g · Carbohidrați: 14g · Grăsime: 1g</p>
+</blockquote>
+<p><em>vegan, fără gluten, dulce, desert ușor</em></p>
+
+<div class="pagebreak"></div>
+
+
+</div>
+
+</body>
+</html>

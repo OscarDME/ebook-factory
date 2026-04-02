@@ -1,0 +1,16 @@
+{
+  "title": "PLANER ZDRAVIH OBROKA",
+  "subtitle": "Isplanirajte nedelju, uštedite vreme i budite dosledni od prvog dana",
+  "tipo": "planner",
+  "theme": "recetario",
+  "language": "Serbian",
+  "author": "Ana Jovanović",
+  "audience": "Personas que necesitan organizar su semana de comidas sin gluten de forma práctica.",
+  "tone": "Organizado, motivador, minimalista. Herramienta práctica.",
+  "target": {
+    "pages": 35,
+    "wordCount": 10000,
+    "chapters": 4
+  },
+  "imageStyle": "flat illustration, kitchen ingredients, clean modern, warm colors, light background, no text, no letters"
+}

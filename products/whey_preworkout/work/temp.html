@@ -1,0 +1,5033 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Rețete Pre și Post Antrenament</title>
+  <style>
+/* ========================================= */
+/* RECETARIO v3 — EDITORIAL COOKBOOK         */
+/* Pro design, compact, 1 recipe per page    */
+/* ========================================= */
+
+@page { margin: 1.4cm 1.6cm; }
+
+:root{
+  --ink: #1c1917;
+  --ink-soft: #292524;
+  --muted: #78716c;
+  --light: #a8a29e;
+  --line: rgba(28, 25, 23, 0.08);
+  --bg-warm: #faf9f7;
+  --bg-recipe: #fefdfb;
+
+  /* Acentos cálidos de cocina */
+  --accent: #c2410c;
+  --accent-light: #ea580c;
+  --accent-bg: rgba(194, 65, 12, 0.05);
+  --accent-bg2: rgba(194, 65, 12, 0.03);
+  --gold: #a16207;
+  --gold-light: #ca8a04;
+
+  --radius: 10px;
+  --radius-sm: 6px;
+  --shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+
+/* ========================================= */
+/* BASE                                      */
+/* ========================================= */
+
+body{
+  font-family: "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: var(--ink);
+  background: white;
+  -webkit-font-smoothing: antialiased;
+}
+
+.book{
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.pagebreak{
+  break-before: page;
+  page-break-before: always;
+}
+
+/* ========================================= */
+/* PORTADA                                   */
+/* ========================================= */
+
+h1.cover-title,
+h1:first-of-type{
+  font-family: "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 52px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  margin: 120px 0 12px 0;
+  color: var(--ink);
+  text-align: center;
+}
+
+/* Sin barra decorativa en portada */
+h1.cover-title::before,
+h1:first-of-type::before{
+  display: none;
+}
+
+h2.cover-subtitle,
+h2:first-of-type{
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--muted);
+  margin: 0 0 30px 0;
+  letter-spacing: 0.03em;
+  line-height: 1.5;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+h2.cover-subtitle::after,
+h2:first-of-type::after{
+  content: "";
+  display: block;
+  width: 60px;
+  height: 2px;
+  margin: 24px auto 0 auto;
+  background: var(--accent);
+}
+
+p.cover-author{
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--light);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-align: center;
+  margin-top: 40px;
+}
+
+/* ========================================= */
+/* TOC                                       */
+/* ========================================= */
+
+.toc{
+  padding-top: 20px;
+}
+
+.toc h1{
+  font-family: "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 28px;
+  letter-spacing: -0.01em;
+  border: none;
+}
+
+.toc h1::before{ display: none; }
+.toc h1::after{
+  content: "";
+  display: block;
+  width: 40px;
+  height: 2px;
+  margin: 12px auto 0 auto;
+  background: var(--accent);
+}
+
+.toc-list{
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* Bloques (H1) en TOC */
+.toc-item-h1{
+  padding: 10px 0 3px 0;
+  border-bottom: none;
+  margin-top: 6px;
+}
+
+.toc-item-h1 a{
+  font-family: "Palatino Linotype", Palatino, Georgia, serif;
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  display: block;
+}
+
+/* Secciones (H2) en TOC — indentadas */
+.toc-item-h2{
+  padding: 2px 0 2px 20px;
+  border-bottom: 1px dotted rgba(28, 25, 23, 0.12);
+}
+
+.toc-item-h2 a{
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 10.5px;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  display: block;
+}
+
+.toc-item-h1 a:hover,
+.toc-item-h2 a:hover{
+  color: var(--accent);
+}
+
+/* ========================================= */
+/* BLOQUES (H1) — Páginas título             */
+/* ========================================= */
+
+h1{
+  font-family: "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-align: center;
+  margin: 240px 0 0 0;
+  line-height: 1.1;
+  color: var(--ink);
+}
+
+h1::before{
+  content: "✦";
+  display: block;
+  font-size: 18px;
+  color: var(--accent);
+  margin-bottom: 16px;
+  letter-spacing: 0.3em;
+}
+
+/* ========================================= */
+/* SECCIONES (H2) — Páginas título           */
+/* ========================================= */
+
+h2{
+  font-family: "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 24px;
+  font-weight: 700;
+  text-align: center;
+  margin: 260px 0 0 0;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  color: var(--ink-soft);
+}
+
+h2::after{
+  content: "";
+  display: block;
+  width: 40px;
+  height: 1.5px;
+  margin: 12px auto 0 auto;
+  background: var(--accent);
+  opacity: 0.7;
+}
+
+/* ========================================= */
+/* RECETAS (H3) — Nombre                     */
+/* ========================================= */
+
+h3{
+  font-family: "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 17px;
+  font-weight: 700;
+  margin: 0 0 6px 0;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  color: var(--ink);
+  text-align: center;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--line);
+}
+
+h1, h2, h3{
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+/* ========================================= */
+/* TEXTO                                     */
+/* ========================================= */
+
+p{
+  margin: 0 0 5px 0;
+  color: var(--ink);
+  orphans: 3;
+  widows: 3;
+  font-size: 11px;
+}
+
+strong{
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-weight: 650;
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+em{
+  color: var(--light);
+  font-style: normal;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 9.5px;
+  letter-spacing: 0.02em;
+}
+
+a{ color: var(--accent); text-decoration: none; }
+
+/* ========================================= */
+/* SEPARADORES                               */
+/* ========================================= */
+
+hr{
+  border: none;
+  height: 0;
+  margin: 0;
+}
+
+/* ========================================= */
+/* IMÁGENES DE RECETAS                       */
+/* ========================================= */
+
+img{
+  max-width: 100%;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+img[src*="recipe_"],
+img[src*="data:image"]{
+  width: 55%;
+  max-height: 150px;
+  object-fit: contain;
+  border-radius: var(--radius);
+  margin: 2px auto 6px auto;
+  display: block;
+}
+
+img[src*="banner"]{
+  width: 55%;
+  max-height: 150px;
+  object-fit: contain;
+  border-radius: var(--radius);
+  margin: 2px auto 6px auto;
+  display: block;
+}
+
+/* ========================================= */
+/* LISTAS — Ingredientes e instrucciones     */
+/* ========================================= */
+
+ul, ol{
+  margin: 0 0 5px 14px;
+  padding: 0;
+}
+
+li{
+  margin: 1px 0;
+  line-height: 1.4;
+  font-size: 10.5px;
+}
+
+/* Ingredientes */
+ul li::marker{
+  content: "· ";
+  color: var(--accent);
+  font-weight: 700;
+}
+
+/* Instrucciones */
+ol li::marker{
+  color: var(--accent);
+  font-weight: 700;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+}
+
+/* ========================================= */
+/* BLOCKQUOTES — Info nutricional            */
+/* ========================================= */
+
+blockquote{
+  background: var(--accent-bg);
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 4px 10px;
+  margin: 4px 0;
+  font-size: 9.5px;
+  text-align: center;
+}
+
+blockquote p{
+  margin: 0;
+  font-style: normal;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--ink-soft);
+  font-size: 9.5px;
+}
+
+/* ========================================= */
+/* MEJORAS DE IMPRESIÓN                      */
+/* ========================================= */
+
+img, blockquote{
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+/* ========================================= */
+/* TABLAS                                    */
+/* ========================================= */
+
+table{
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+  font-size: 10.5px;
+  page-break-inside: avoid;
+}
+
+table thead tr{
+  background: var(--accent);
+  color: white;
+}
+
+table th{
+  padding: 6px 10px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 9.5px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+table td{
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--line);
+}
+
+table tbody tr:nth-of-type(even){
+  background: var(--accent-bg2);
+}
+</style>
+</head>
+<body>
+
+<div class="book">
+  <h1 id="sec_1_re_ete_pre_i_post_antrenament" class="cover-title">Rețete Pre și Post Antrenament</h1>
+<h2 id="sec_2_peste_100_de_re_ete_pentru_nainte_i_dup_sala_de_sport" class="cover-subtitle">Peste 100 de Rețete pentru Înainte și După Sala de Sport</h2>
+
+<div class="pagebreak"></div>
+
+  <div class="toc">
+    <h1>Cuprins</h1>
+    <div class="toc-list">
+      
+          <div class="toc-item">
+            <a href="#sec_3_smoothie_uri_post_antrenament">Smoothie-uri Post-Antrenament</a>
+          </div>
+        
+          <div class="toc-item">
+            <a href="#sec_4_cine_de_recuperare">Cine de Recuperare</a>
+          </div>
+        
+          <div class="toc-item">
+            <a href="#sec_5_m_nc_ruri_de_recuperare">Mâncăruri de Recuperare</a>
+          </div>
+        
+          <div class="toc-item">
+            <a href="#sec_6_recuperare_cu_zer">Recuperare cu zer</a>
+          </div>
+        
+          <div class="toc-item">
+            <a href="#sec_7_gust_ri_post_gimnastic">Gustări Post-Gimnastică</a>
+          </div>
+        
+          <div class="toc-item">
+            <a href="#sec_8_smoothie_uri_pre_antrenament">Smoothie-uri Pre-Antrenament</a>
+          </div>
+        
+          <div class="toc-item">
+            <a href="#sec_9_b_uturi_energizante_naturale">Băuturi Energizante Naturale</a>
+          </div>
+        
+          <div class="toc-item">
+            <a href="#sec_10_mese_cu_1_or_nainte">Mese cu 1 Oră Înainte</a>
+          </div>
+        
+          <div class="toc-item">
+            <a href="#sec_11_energie_rapid_cu_carbohidra_i">Energie Rapidă cu Carbohidrați</a>
+          </div>
+        
+          <div class="toc-item">
+            <a href="#sec_12_gust_ri_pre_antrenament">Gustări Pre-Antrenament</a>
+          </div>
+        
+    </div>
+  </div>
+
+<div class="pagebreak"></div>
+
+
+
+
+
+<div class="pagebreak"></div>
+
+
+
+
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_3_smoothie_uri_post_antrenament">Smoothie-uri Post-Antrenament</h1>
+
+<div class="pagebreak"></div>
+
+
+<h3>Smoothie Energetic de Banană și Cacao</h3>
+<p>⏱ 5 min  ·  🍽 1 Porție  ·  💪 25g</p>
+<p class="cover-author"><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 banană coaptă</td>
+</tr>
+<tr>
+<td>1 cană lapte de migdale neîndulcit</td>
+</tr>
+<tr>
+<td>2 linguri proteină din zer cu aromă de ciocolată</td>
+</tr>
+<tr>
+<td>1 lingură pudră de cacao neîndulcită</td>
+</tr>
+<tr>
+<td>1 linguriță semințe de chia</td>
+</tr>
+<tr>
+<td>5 cuburi de gheață</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune toate ingredientele într-un blender.</li>
+<li>Amestecă până obții o consistență fină și cremoasă.</li>
+<li>Dacă este prea gros, adaugă puțin mai mult lapte.</li>
+<li>Servește imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 350 kcal · Proteine: 25g · Carbohidrați: 45g · Grăsimi: 8g</p>
+</blockquote>
+<p><em>smoothie, post-antrenament, proteină, vegan</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Smoothie Verde Revitalizant</h3>
+<p>⏱ 7 min · 🍽 1 Porție · 💪 20g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană de spanac proaspăt</td>
+</tr>
+<tr>
+<td>1/2 avocado</td>
+</tr>
+<tr>
+<td>1 măr verde</td>
+</tr>
+<tr>
+<td>1/2 castravete</td>
+</tr>
+<tr>
+<td>1 lingură de proteină vegetală neutră</td>
+</tr>
+<tr>
+<td>1/2 cană de apă de cocos</td>
+</tr>
+<tr>
+<td>Suc de la jumătate de lămâie</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Spală și taie ingredientele dacă este necesar.</li>
+<li>Pune spanacul, avocado, mărul, castravetele și proteina în blender.</li>
+<li>Adaugă apa de cocos și sucul de lămâie.</li>
+<li>Amestecă până devine complet omogen.</li>
+<li>Servește rece.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 320 kcal · Proteine: 20g · Carbohidrați: 35g · Grăsimi: 15g</p>
+</blockquote>
+<p><em>smoothie, verde, sănătos, recuperare</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Smoothie de Fructe Roșii și iaurt Grecesc</h3>
+<p>⏱ 6 min  ·  🍽 1 Porție  ·  💪 30g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană de fructe roșii mixte (căpșuni, afine, zmeură)</td>
+</tr>
+<tr>
+<td>1/2 cană de iaurt grecesc natural degresat</td>
+</tr>
+<tr>
+<td>1/4 cană de lapte degresat</td>
+</tr>
+<tr>
+<td>1 lingură de semințe de in măcinate</td>
+</tr>
+<tr>
+<td>1 linguriță de miere (opțional)</td>
+</tr>
+<tr>
+<td>4 cuburi de gheață</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Combină fructele roșii, iaurtul grecesc și laptele în blender.</li>
+<li>Adaugă semințele de in măcinate și mierea, dacă o folosești.</li>
+<li>Adaugă cuburile de gheață.</li>
+<li>Amestecă până obții o textură fină.</li>
+<li>Toarnă într-un pahar și savurează imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 300 kcal · Proteine: 30g · Carbohidrați: 30g · Grăsimi: 5g</p>
+</blockquote>
+<p><em>smoothie, fructe roșii, proteine, iaurt</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Smoothie de Vanilie și Ovăz cu Proteine</h3>
+<p>⏱ 8 min · 🍽 1 Porții · 💪 28g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1/2 cană fulgi de ovăz cruzi</td>
+</tr>
+<tr>
+<td>1 cană lapte de migdale neîndulcit</td>
+</tr>
+<tr>
+<td>2 linguri proteine din zer aromă vanilie</td>
+</tr>
+<tr>
+<td>1 linguriță extract de vanilie</td>
+</tr>
+<tr>
+<td>1/4 linguriță scorțișoară pudră</td>
+</tr>
+<tr>
+<td>4 cuburi de gheață</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune ovăzul și laptele de migdale în blender.</li>
+<li>Lasă să stea timp de 5 minute pentru ca ovăzul să se înmoaie.</li>
+<li>Adaugă proteina de vanilie, extractul de vanilie și scorțișoara.</li>
+<li>Adaugă cuburile de gheață.</li>
+<li>Amestecă până obții o textură omogenă și cremoasă.</li>
+<li>Servește rece.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 380 kcal · Proteine: 28g · Carbohidrați: 40g · Grăsimi: 12g</p>
+</blockquote>
+<p><em>smoothie, ovăz, vanilie, proteine</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Smoothie Tropical de Mango și Cocos</h3>
+<p>⏱ 5 min · 🍽 1 Porții · 💪 18g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană de mango congelat tăiat cubulețe</td>
+</tr>
+<tr>
+<td>1/2 cană de lapte de cocos light</td>
+</tr>
+<tr>
+<td>1/4 cană de iaurt natural degresat</td>
+</tr>
+<tr>
+<td>1 lingură de proteină din zer neutră</td>
+</tr>
+<tr>
+<td>1/2 linguriță de ghimbir proaspăt ras</td>
+</tr>
+<tr>
+<td>1/4 cană de apă</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Combinați mango congelat, laptele de cocos și iaurtul în blender.</li>
+<li>Adăugați proteina și ghimbirul ras.</li>
+<li>Adăugați apa pentru a ajusta consistența.</li>
+<li>Amestecați până devine foarte fin și cremos.</li>
+<li>Serviți imediat pentru a vă bucura de prospețime.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 300 kcal · Proteine: 18g · Carbohidrați: 45g · Grăsimi: 7g</p>
+</blockquote>
+<p><em>smoothie, tropical, mango, cocos</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Smoothie cu Ciocolată și Unt de Arahide</h3>
+<p>⏱ 5 min · 🍽 1 Porție · 💪 32g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 banană congelată</td>
+</tr>
+<tr>
+<td>1 cană lapte de migdale neîndulcit</td>
+</tr>
+<tr>
+<td>2 linguri pudră proteică de ciocolată</td>
+</tr>
+<tr>
+<td>2 linguri unt de arahide natural</td>
+</tr>
+<tr>
+<td>1 lingură semințe de cânepă</td>
+</tr>
+<tr>
+<td>3 cuburi de gheață</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune banana congelată, laptele de migdale și proteina de ciocolată în blender.</li>
+<li>Adaugă untul de arahide și semințele de cânepă.</li>
+<li>Adaugă cuburile de gheață.</li>
+<li>Mixează până când amestecul este fin și omogen.</li>
+<li>Servește într-un pahar mare.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 450 kcal · Proteine: 32g · Carbohidrați: 40g · Grăsimi: 18g</p>
+</blockquote>
+<p><em>smoothie, ciocolată, arahide, proteine</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Smoothie cu Cafea Rece și Proteine</h3>
+<p>⏱ 6 min  ·  🍽 1 Porție  ·  💪 27g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană cafea rece (fără zahăr)</td>
+</tr>
+<tr>
+<td>1/2 cană lapte de migdale neîndulcit</td>
+</tr>
+<tr>
+<td>1 cupă pudră proteică din zer (vanilie sau cafea)</td>
+</tr>
+<tr>
+<td>1/4 cană iaurt grecesc simplu degresat</td>
+</tr>
+<tr>
+<td>1 linguriță extract de vanilie</td>
+</tr>
+<tr>
+<td>4 cuburi gheață</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>În blender, combinați cafeaua rece, laptele de migdale și proteina.</li>
+<li>Adăugați iaurtul grecesc și extractul de vanilie.</li>
+<li>Adăugați cuburile de gheață.</li>
+<li>Amestecați până devine spumos și bine combinat.</li>
+<li>Serviți imediat pentru o doză de energie post-antrenament.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 280 kcal · Proteine: 27g · Carbohidrați: 15g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>smoothie, cafea, proteine, energie</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Smoothie Cremosos de Păr și Ghimbir</h3>
+<p>⏱ 8 min  ·  🍽 1 Porții  ·  💪 22g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 pară coaptă, fără cotor și tăiată bucăți</td>
+</tr>
+<tr>
+<td>1/2 cană lapte de ovăz neîndulcit</td>
+</tr>
+<tr>
+<td>1 cupă de proteină din zer neutră</td>
+</tr>
+<tr>
+<td>1/4 cană iaurt natural degresat</td>
+</tr>
+<tr>
+<td>1 linguriță ghimbir proaspăt ras</td>
+</tr>
+<tr>
+<td>Un praf de nucșoară</td>
+</tr>
+<tr>
+<td>3 cuburi de gheață</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune para tăiată bucăți, laptele de ovăz și proteina în blender.</li>
+<li>Adaugă iaurtul, ghimbirul ras și nucșoara.</li>
+<li>Adaugă cuburile de gheață.</li>
+<li>Mixează până obții o textură fină și cremoasă.</li>
+<li>Servește rece pentru o aromă reconfortantă.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 330 kcal · Proteine: 22g · Carbohidrați: 42g · Grăsimi: 7g</p>
+</blockquote>
+<p><em>smoothie, pară, ghimbir, cremos</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Smoothie cu Spanac și Ananas cu Proteine</h3>
+<p>⏱ 5 min · 🍽 1 Porții · 💪 24g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană spanac proaspăt</td>
+</tr>
+<tr>
+<td>1 cană ananas congelat cuburi</td>
+</tr>
+<tr>
+<td>1/2 cană apă de cocos</td>
+</tr>
+<tr>
+<td>1 măsură pudră proteică din zer cu aromă de vanilie</td>
+</tr>
+<tr>
+<td>1/4 avocado</td>
+</tr>
+<tr>
+<td>4 cuburi gheață</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune spanacul și ananasul congelat în blender.</li>
+<li>Adaugă apa de cocos, proteina și avocado.</li>
+<li>Adaugă cuburile de gheață.</li>
+<li>Amestecă până devine complet fin și cremos.</li>
+<li>Servește imediat pentru o explozie de aromă tropicală și nutritivă.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 310 kcal · Proteine: 24g · Carbohidrați: 35g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>smoothie, spanac, ananas, proteine</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Smoothie de Afine și Migdale cu Proteine</h3>
+<p>⏱ 7 min  ·  🍽 1 Porții  ·  💪 26g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană afine (proaspete sau congelate)</td>
+</tr>
+<tr>
+<td>1/2 cană lapte de migdale neîndulcit</td>
+</tr>
+<tr>
+<td>1 cupă pudră proteică din zer neutră sau de vanilie</td>
+</tr>
+<tr>
+<td>2 linguri migdale crude</td>
+</tr>
+<tr>
+<td>1 linguriță extract de migdale (opțional)</td>
+</tr>
+<tr>
+<td>4 cuburi de gheață</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune afinele, laptele de migdale și proteina în blender.</li>
+<li>Adaugă migdalele crude și extractul de migdale dacă îl folosești.</li>
+<li>Adaugă cuburile de gheață.</li>
+<li>Amestecă până când compoziția este fină și fructele de pădure sunt zdrobite.</li>
+<li>Dacă preferi o textură mai fină, poți înmuia migdalele în prealabil.</li>
+<li>Servește rece.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 370 kcal · Proteine: 26g · Carbohidrați: 30g · Grăsimi: 18g</p>
+</blockquote>
+<p><em>smoothie, afine, migdale, proteine</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_4_cine_de_recuperare">Cine de Recuperare</h1>
+
+<div class="pagebreak"></div>
+
+
+<h3>Somon la Cuptor cu Sparanghel și Lămâie</h3>
+<p>⏱ 25 min  ·  🍽 2 Porții  ·  💪 45g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 fileuri de somon</td>
+</tr>
+<tr>
+<td>250g de sparanghel verde</td>
+</tr>
+<tr>
+<td>1 lămâie, feliată</td>
+</tr>
+<tr>
+<td>2 căței de usturoi tocați</td>
+</tr>
+<tr>
+<td>2 linguri de ulei de măsline extra virgin</td>
+</tr>
+<tr>
+<td>Sare și piper negru proaspăt măcinat după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălzește cuptorul la 200°C (400°F).</li>
+<li>Așază sparanghelul pe o tavă de copt, stropindu-l cu jumătate din uleiul de măsline, sare și piper.</li>
+<li>Așază fileurile de somon peste sparanghel.</li>
+<li>Acoperă somonul cu feliile de lămâie și usturoiul tocat.</li>
+<li>Stropește somonul cu uleiul de măsline rămas și asezonează cu sare și piper.</li>
+<li>Coace timp de 12-15 minute, sau până când somonul este gătit și se desface ușor cu furculița.</li>
+<li>Servește cald, decorat cu mai multe felii de lămâie, dacă dorești.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 450 kcal · Proteine: 45g · Carbohidrați: 10g · Grăsimi: 25g</p>
+</blockquote>
+<p><em>pește, legume, sănătos, cină</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Piept de Pui la Grătar cu Quinoa și Broccoli</h3>
+<p>⏱ 30 min  ·  🍽 1 Porții  ·  💪 50g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 piept de pui fără piele și os</td>
+</tr>
+<tr>
+<td>100g quinoa fiartă</td>
+</tr>
+<tr>
+<td>150g buchețele de broccoli la abur</td>
+</tr>
+<tr>
+<td>1 lingură de ulei de cocos</td>
+</tr>
+<tr>
+<td>Suc de la jumătate de lămâie</td>
+</tr>
+<tr>
+<td>Boia dulce și oregano după gust</td>
+</tr>
+<tr>
+<td>Sare și piper negru după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Condimentează pieptul de pui cu sare, piper, boia și oregano.</li>
+<li>Încinge uleiul de cocos într-o tigaie la foc mediu-mare.</li>
+<li>Gătește pieptul de pui timp de 6-8 minute pe fiecare parte, sau până când este bine gătit.</li>
+<li>Între timp, asigură-te că quinoa este caldă și broccoli la abur.</li>
+<li>Taie pieptul de pui în felii.</li>
+<li>Servește pieptul de pui împreună cu quinoa și broccoli.</li>
+<li>Stropește totul cu suc de lămâie.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 550 kcal · Proteine: 50g · Carbohidrați: 40g · Grăsimi: 20g</p>
+</blockquote>
+<p><em>pui, cereale, legume, cină rapidă</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Salată de Linte cu Legume Coapte și Brânză Feta</h3>
+<p>⏱ 40 min  ·  🍽 2 Porții  ·  💪 25g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>150g de linte fiartă</td>
+</tr>
+<tr>
+<td>1 dovlecel mediu, tăiat cubulețe</td>
+</tr>
+<tr>
+<td>1 ardei gras roșu, tăiat cubulețe</td>
+</tr>
+<tr>
+<td>1 ceapă roșie mică, tăiată felii</td>
+</tr>
+<tr>
+<td>2 linguri ulei de măsline</td>
+</tr>
+<tr>
+<td>50g brânză feta sfărâmată</td>
+</tr>
+<tr>
+<td>1 lingură oțet balsamic</td>
+</tr>
+<tr>
+<td>Pătrunjel proaspăt tocat pentru decor</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălzește cuptorul la 200°C (400°F).</li>
+<li>Într-o tavă de copt, amestecă dovlecelul, ardeiul gras roșu și ceapa roșie cu 1 lingură de ulei de măsline, sare și piper.</li>
+<li>Coace legumele timp de 20-25 de minute, sau până când sunt fragede și ușor rumenite.</li>
+<li>Într-un bol mare, combină lintea fiartă cu legumele coapte.</li>
+<li>Într-un bol mic, bate uleiul de măsline rămas cu oțetul balsamic, sare și piper pentru a face dressingul.</li>
+<li>Toarnă dressingul peste salata de linte și amestecă bine.</li>
+<li>Servește salata, presară brânza feta sfărâmată și decorează cu pătrunjel proaspăt.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 400 kcal · Proteine: 25g · Carbohidrați: 45g · Grăsimi: 15g</p>
+</blockquote>
+<p><em>vegetarian, leguminoase, salată, cină ușoară</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Cod al Pil Pil cu Garnitură de Cartofi Panadera</h3>
+<p>⏱ 45 min  ·  🍽 2 Porții  ·  💪 40g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 fileuri de cod dezerat (aproximativ 150g fiecare)</td>
+</tr>
+<tr>
+<td>4 căței de usturoi, feliați subțire</td>
+</tr>
+<tr>
+<td>2 ardei iuți (opțional)</td>
+</tr>
+<tr>
+<td>150ml ulei de măsline extravirgin</td>
+</tr>
+<tr>
+<td>2 cartofi medii, tăiați felii subțiri</td>
+</tr>
+<tr>
+<td>1 ceapă mică, tăiată julienne</td>
+</tr>
+<tr>
+<td>Pătrunjel proaspăt tocat</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Tăiați cartofii felii subțiri și așezați-i într-o tavă de copt. Adăugați ceapa julienne, sare și un strop de ulei. Coaceți la 180°C (350°F) timp de aproximativ 25 de minute, până devin moi.</li>
+<li>Într-o cratiță joasă, puneți uleiul de măsline la foc foarte mic.</li>
+<li>Adăugați usturoiul feliat și ardeii iuți (dacă îi folosiți). Gătiți fără să se rumenească prea tare.</li>
+<li>Scoateți usturoiul și ardeii iuți din ulei și rezervați-i.</li>
+<li>Adăugați fileurile de cod cu pielea în sus. Gătiți la foc foarte mic.</li>
+<li>Cu o lingură, emulsionați uleiul cu peștele, trecând uleiul din cratiță într-un bol și reintroducându-l, până când se îngroașă și se emulsionază.</li>
+<li>Serviți codul acoperit cu sosul pil pil, acompaniat de cartofii panadera și presărat cu pătrunjel tocat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 500 kcal · Proteine: 40g · Carbohidrați: 30g · Grăsimi: 25g</p>
+</blockquote>
+<p><em>pește, tradițional, cină, cartofi</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Tacos de Curcan cu Sos de Iaurt și Porumb</h3>
+<p>⏱ 20 min  ·  🍽 2 Porții  ·  💪 35g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>200g carne de curcan tocată</td>
+</tr>
+<tr>
+<td>4 lipii de porumb mici</td>
+</tr>
+<tr>
+<td>100g porumb dulce (proaspăt sau din conservă)</td>
+</tr>
+<tr>
+<td>1 iaurt grecesc simplu</td>
+</tr>
+<tr>
+<td>1/4 cană coriandru proaspăt tocat</td>
+</tr>
+<tr>
+<td>1/2 ceapă roșie tocată fin</td>
+</tr>
+<tr>
+<td>Zeama de la 1/2 lime</td>
+</tr>
+<tr>
+<td>Boia de ardei iute și chimion după gust</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Încălziți ușor lipiile de porumb într-o tigaie uscată.</li>
+<li>Într-o tigaie, gătiți carnea de curcan tocată cu sare, piper, boia de ardei iute și chimion până devine rumenă.</li>
+<li>În timp ce curcanul se gătește, într-un bol, amestecați iaurtul grecesc, coriandrul tocat, ceapa roșie tocată și zeama de lime. Asezonați cu sare.</li>
+<li>Adăugați porumbul dulce în tigaia cu curcanul și mai gătiți timp de un minut.</li>
+<li>Umpleți lipiile încălzite cu amestecul de curcan și porumb.</li>
+<li>Acoperiți fiecare taco cu o lingură de sos de iaurt.</li>
+<li>Serviți imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 420 kcal · Proteine: 35g · Carbohidrați: 35g · Grăsimi: 15g</p>
+</blockquote>
+<p><em>curcan, mexican, cină rapidă, fără gluten</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Curry Verde de Legume și Tofu cu Orez Basmati</h3>
+<p>⏱ 35 min · 🍽 3 Porții · 💪 20g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>200g tofu ferm, presat și tăiat cuburi</td>
+</tr>
+<tr>
+<td>1 conservă (400ml) lapte de cocos</td>
+</tr>
+<tr>
+<td>2 linguri pastă de curry verde</td>
+</tr>
+<tr>
+<td>1 dovlecel mediu, tăiat rondele</td>
+</tr>
+<tr>
+<td>1 ardei gras galben, tăiat fâșii</td>
+</tr>
+<tr>
+<td>100g mazăre</td>
+</tr>
+<tr>
+<td>1 lingură ulei vegetal</td>
+</tr>
+<tr>
+<td>150g orez basmati fiert</td>
+</tr>
+<tr>
+<td>Coriandru proaspăt pentru garnitură</td>
+</tr>
+<tr>
+<td>Zahăr și sare după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Încinge uleiul vegetal într-o oală mare sau wok la foc mediu.</li>
+<li>Adaugă pasta de curry verde și călește timp de 1-2 minute până devine parfumată.</li>
+<li>Toarnă laptele de cocos și amestecă bine pentru a dizolva pasta de curry.</li>
+<li>Adu la fierbere, apoi redu focul și adaugă tofu, dovlecelul și ardeiul gras galben.</li>
+<li>Fierbe la foc mic timp de 10-15 minute, sau până când legumele sunt fragede.</li>
+<li>Adaugă mazărea și mai fierbe timp de 2-3 minute.</li>
+<li>Asezonează cu zahăr și sare după gust.</li>
+<li>Servește curry-ul verde fierbinte peste orezul basmati și decorează cu coriandru proaspăt.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 480 kcal · Proteine: 20g · Carbohidrați: 50g · Grăsimi: 25g</p>
+</blockquote>
+<p><em>vegetarian, vegan, curry, cină</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Burger de Năut de Casă cu Chiflă Integrală</h3>
+<p>⏱ 25 min · 🍽 2 Porții · 💪 22g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>200g năut fiert, scurs și clătit</td>
+</tr>
+<tr>
+<td>1/4 ceapă roșie tocată mărunt</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi tocat</td>
+</tr>
+<tr>
+<td>2 linguri pesmet</td>
+</tr>
+<tr>
+<td>1 linguriță chimen măcinat</td>
+</tr>
+<tr>
+<td>1/2 linguriță boia afumată</td>
+</tr>
+<tr>
+<td>1 ou bătut (sau înlocuitor vegan)</td>
+</tr>
+<tr>
+<td>2 chifle integrale pentru burgeri</td>
+</tr>
+<tr>
+<td>Salată verde, roșii și avocado pentru servire</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, zdrobește năutul cu o furculiță sau un zdrobitor de cartofi până obții o textură rustică.</li>
+<li>Adaugă ceapa roșie tocată, usturoiul tocat, pesmetul, chimenul, boiaua afumată, oul bătut, sare și piper.</li>
+<li>Amestecă bine toate ingredientele până obții o compoziție omogenă.</li>
+<li>Împarte compoziția în două și formează două burgeri.</li>
+<li>Încinge puțin ulei într-o tigaie la foc mediu.</li>
+<li>Gătește burgerii de năut timp de 4-5 minute pe fiecare parte, până devin aurii și fermi.</li>
+<li>Prăjește ușor chiflele integrale.</li>
+<li>Asamblează burgerii cu salată verde, roșii, avocado și burgerii de năut. Servește imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 450 kcal · Proteine: 22g · Carbohidrați: 55g · Grăsimi: 18g</p>
+</blockquote>
+<p><em>vegetarian, vegan, burger, cină</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Ardei Umpluți cu Quinoa și Legume</h3>
+<p>⏱ 50 min  ·  🍽 4 Porții  ·  💪 15g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 ardei mari (roșii, galbeni sau portocalii)</td>
+</tr>
+<tr>
+<td>150g quinoa fiartă</td>
+</tr>
+<tr>
+<td>1 dovlecel mic tocat</td>
+</tr>
+<tr>
+<td>1 morcov ras</td>
+</tr>
+<tr>
+<td>1/2 ceapă tocată</td>
+</tr>
+<tr>
+<td>2 căței de usturoi tocați</td>
+</tr>
+<tr>
+<td>100g ciuperci tocate</td>
+</tr>
+<tr>
+<td>1 lingură ulei de măsline</td>
+</tr>
+<tr>
+<td>Oregano uscat și pătrunjel proaspăt tocat</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălzește cuptorul la 190°C (375°F).</li>
+<li>Taie partea superioară a ardeilor și scoate semințele și venele.</li>
+<li>Într-o tigaie, încălzește uleiul de măsline la foc mediu. Călește ceapa și usturoiul până devin transparente.</li>
+<li>Adaugă dovlecelul, morcovul și ciupercile. Gătește până când legumele sunt fragede.</li>
+<li>Într-un bol, amestecă quinoa fiartă cu legumele călite, oregano, pătrunjelul tocat, sare și piper.</li>
+<li>Umple ardeii cu amestecul de quinoa și legume.</li>
+<li>Așază ardeii umpluți într-o tavă de copt. Poți adăuga puțină apă pe fund pentru a se găti la abur.</li>
+<li>Coace timp de 30-40 de minute, sau până când ardeii sunt fragedi și umplutura fierbinte.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 350 kcal · Proteine: 15g · Carbohidrați: 50g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>vegetarian, vegan, legume, cină</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Omletă cu Spanac, Ciuperci și Roșii Cherry</h3>
+<p>⏱ 15 min  ·  🍽 1 Porții  ·  💪 20g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3 ouă mari</td>
+</tr>
+<tr>
+<td>50g spanac proaspăt</td>
+</tr>
+<tr>
+<td>50g ciuperci feliate</td>
+</tr>
+<tr>
+<td>1/4 cană roșii cherry, tăiate în jumătate</td>
+</tr>
+<tr>
+<td>1 linguriță ulei de măsline</td>
+</tr>
+<tr>
+<td>Sare și piper negru după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, bate ouăle cu sare și piper.</li>
+<li>Încinge uleiul de măsline într-o tigaie antiaderentă la foc mediu.</li>
+<li>Adaugă ciupercile și gătește-le până devin ușor aurii.</li>
+<li>Adaugă roșiile cherry și mai gătește timp de 1-2 minute.</li>
+<li>Adaugă spanacul și gătește-l până se înmoaie.</li>
+<li>Toarnă ouăle bătute peste legumele din tigaie.</li>
+<li>Gătește, amestecând ușor, până când ouăle sunt gătite după preferință.</li>
+<li>Servește fierbinte imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 300 kcal · Proteine: 20g · Carbohidrați: 10g · Grăsimi: 20g</p>
+</blockquote>
+<p><em>ouă, mic dejun, cină ușoară, rapid</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Fajitas de Vită cu Ardei și Ceapă</h3>
+<p>⏱ 25 min · 🍽 2 Porții · 💪 40g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>200g de file de vită tăiat în fâșii subțiri</td>
+</tr>
+<tr>
+<td>1 ceapă mare tăiată în fâșii</td>
+</tr>
+<tr>
+<td>1 ardei gras verde tăiat în fâșii</td>
+</tr>
+<tr>
+<td>1 ardei gras roșu tăiat în fâșii</td>
+</tr>
+<tr>
+<td>2 linguri de ulei vegetal</td>
+</tr>
+<tr>
+<td>1 plic de condiment pentru fajitas</td>
+</tr>
+<tr>
+<td>4 tortilla de grâu mici</td>
+</tr>
+<tr>
+<td>Smântână și guacamole pentru servit (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, amestecă fâșiile de vită cu condimentul pentru fajitas și 1 lingură de ulei vegetal. Lasă la marinat cel puțin 10 minute.</li>
+<li>Încinge 1 lingură de ulei vegetal într-o tigaie mare sau pe o plită la foc mediu-mare.</li>
+<li>Adaugă fâșiile de vită și gătește până devin aurii și gătite. Scoate carnea din tigaie și pune-o deoparte.</li>
+<li>În aceeași tigaie, adaugă fâșiile de ceapă și ardei. Gătește până devin moi, dar încă crocante.</li>
+<li>Adaugă din nou carnea de vită în tigaie peste legume și amestecă.</li>
+<li>Încălzește tortilla de grâu într-o tigaie uscată sau la cuptorul cu microunde.</li>
+<li>Servește amestecul de fajitas fierbinte, alături de tortilla și, opțional, cu smântână și guacamole.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 480 kcal · Proteine: 40g · Carbohidrați: 35g · Grăsimi: 20g</p>
+</blockquote>
+<p><em>vită, mexican, cină, rapid</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_5_m_nc_ruri_de_recuperare">Mâncăruri de Recuperare</h1>
+
+<div class="pagebreak"></div>
+
+
+<h3>Smoothie de Recuperare cu Fructe și Iaurt</h3>
+<p>⏱ 5 min  ·  🍽 1 Porție  ·  💪 25g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană de iaurt grecesc natural, neîndulcit</td>
+</tr>
+<tr>
+<td>1/2 cană de fructe de pădure (căpșuni, afine, zmeură)</td>
+</tr>
+<tr>
+<td>1/2 banană</td>
+</tr>
+<tr>
+<td>1 lingură de semințe de chia</td>
+</tr>
+<tr>
+<td>1/2 cană de lapte de migdale neîndulcit</td>
+</tr>
+<tr>
+<td>1 linguriță de miere (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune toate ingredientele într-un blender.</li>
+<li>Amestecă până obții o compoziție fină și omogenă.</li>
+<li>Dacă consistența este prea groasă, adaugă puțin mai mult lapte de migdale.</li>
+<li>Toarnă într-un pahar și consumă imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 320 kcal · Proteine: 25g · Carbohidrați: 45g · Grăsimi: 8g</p>
+</blockquote>
+<p><em>smoothie, recuperare, proteine, usor</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Omletă din Albușuri cu Spanac și Curcan</h3>
+<p>⏱ 10 min  ·  🍽 1 Porție  ·  💪 30g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 albușuri de ou</td>
+</tr>
+<tr>
+<td>1/2 cană spanac proaspăt tocat</td>
+</tr>
+<tr>
+<td>50g piept de curcan fiert și tocat</td>
+</tr>
+<tr>
+<td>1/4 ceapă roșie tocată mărunt</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+<tr>
+<td>Un strop de ulei de măsline</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, bate albușurile de ou cu sare și piper.</li>
+<li>Încinge un strop de ulei de măsline într-o tigaie antiaderentă la foc mediu.</li>
+<li>Călește ceapa roșie tocată până devine translucidă.</li>
+<li>Adaugă spanacul proaspăt și gătește până se înmoaie.</li>
+<li>Toarnă albușurile de ou bătute peste legume.</li>
+<li>Distribuie uniform curcanul tocat peste omletă.</li>
+<li>Gătește până când marginile sunt ferme și centrul este aproape închegat.</li>
+<li>Îndoaie omleta pe jumătate și servește fierbinte.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 280 kcal · Proteine: 30g · Carbohidrați: 10g · Grăsimi: 12g</p>
+</blockquote>
+<p><em>omletă, proteină, cu conținut scăzut de grăsimi, post-antrenament</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Pui la Placă cu Quinoa și Broccoli</h3>
+<p>⏱ 20 min  ·  🍽 1 Porții  ·  💪 40g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>150g piept de pui</td>
+</tr>
+<tr>
+<td>1/2 cană quinoa fiartă</td>
+</tr>
+<tr>
+<td>1 cană buchețele de broccoli la abur</td>
+</tr>
+<tr>
+<td>Zeama de la 1/2 lămâie</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi tocat</td>
+</tr>
+<tr>
+<td>Ierburi de Provence</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+<tr>
+<td>1 linguriță ulei de măsline</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Condimentează pieptul de pui cu sare, piper și ierburi de Provence.</li>
+<li>Încinge uleiul de măsline într-o tigaie la foc mediu-mare.</li>
+<li>Gătește pieptul de pui la placă până devine auriu pe ambele părți și gătit în interior.</li>
+<li>În timp ce se gătește puiul, încălzește quinoa fiartă.</li>
+<li>Gătește broccoli la abur până devine fraged, dar crocant.</li>
+<li>Stoarce zeama de lămâie peste puiul gătit și adaugă usturoiul tocat la final.</li>
+<li>Servește pieptul de pui alături de quinoa și broccoli.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 450 kcal · Proteine: 40g · Carbohidrați: 35g · Grăsimi: 15g</p>
+</blockquote>
+<p><em>pui, quinoa, legume, complet</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Salată de Năut și Ton cu Dressing de Lămâie</h3>
+<p>⏱ 15 min · 🍽 1 Porții · 💪 35g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 conservă (150g scurse) de ton în suc propriu</td>
+</tr>
+<tr>
+<td>1/2 cană de năut fiert</td>
+</tr>
+<tr>
+<td>1/4 ardei gras roșu tocat</td>
+</tr>
+<tr>
+<td>1/4 ceapă roșie tocată</td>
+</tr>
+<tr>
+<td>O mână de pătrunjel proaspăt tocat</td>
+</tr>
+<tr>
+<td>Dressing: 2 linguri de ulei de măsline extravirgin, zeama de la 1/2 lămâie, sare și piper</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Scurge tonul și fărâmițează-l într-un bol de mărime medie.</li>
+<li>Adaugă năutul fiert, ardeiul gras roșu tocat, ceapa roșie tocată și pătrunjelul proaspăt.</li>
+<li>Într-un recipient mic, pregătește dressingul amestecând uleiul de măsline, zeama de lămâie, sarea și piperul.</li>
+<li>Toarnă dressingul peste salată.</li>
+<li>Amestecă ușor toate ingredientele pentru a le integra bine.</li>
+<li>Lasă să stea câteva minute pentru ca aromele să se așeze înainte de servire.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 380 kcal · Proteine: 35g · Carbohidrați: 25g · Grăsimi: 18g</p>
+</blockquote>
+<p><em>salată, ton, proteină, rapid</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Somon la Cuptor cu Sparanghel și Cartof Dulce</h3>
+<p>⏱ 30 min · 🍽 1 Porții · 💪 38g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 fileu de somon (150g)</td>
+</tr>
+<tr>
+<td>1 cartof dulce mediu, tăiat cubulețe</td>
+</tr>
+<tr>
+<td>1 legătură de sparanghel, vârfuri tăiate</td>
+</tr>
+<tr>
+<td>1 lingură ulei de măsline</td>
+</tr>
+<tr>
+<td>Mărar uscat după gust</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălzește cuptorul la 200°C (400°F).</li>
+<li>Pe o tavă de copt, amestecă cubulețele de cartof dulce cu jumătate din uleiul de măsline, sare și piper.</li>
+<li>Coace cartofii dulci timp de 15 minute.</li>
+<li>Între timp, amestecă sparanghelul cu restul de ulei de măsline, sare și piper.</li>
+<li>Condimentează fileul de somon cu mărar, sare și piper.</li>
+<li>Adaugă sparanghelul în tava cu cartofii dulci și așază somonul în centru.</li>
+<li>Coace totul împreună pentru încă 12-15 minute, sau până când somonul este gătit și sparanghelul este fraged.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 480 kcal · Proteine: 38g · Carbohidrați: 30g · Grăsimi: 25g</p>
+</blockquote>
+<p><em>somon, omega3, legume, la cuptor</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Bol cu Orez Integral, Tofu Sote și Legume</h3>
+<p>⏱ 25 min  ·  🍽 1 Porție  ·  💪 28g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1/2 cană orez integral fiert</td>
+</tr>
+<tr>
+<td>100g tofu ferm, presat și tăiat cuburi</td>
+</tr>
+<tr>
+<td>1/2 cană broccoli, desfăcut în buchețele</td>
+</tr>
+<tr>
+<td>1/4 ardei galben, tăiat fâșii</td>
+</tr>
+<tr>
+<td>1 morcov mic, tăiat julienne</td>
+</tr>
+<tr>
+<td>2 linguri sos de soia cu conținut redus de sodiu</td>
+</tr>
+<tr>
+<td>1 linguriță ulei de susan</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi, tocat</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Încinge uleiul de susan într-un wok sau o tigaie mare la foc mediu-spre-mare.</li>
+<li>Sotează tofu până devine auriu pe toate părțile.</li>
+<li>Adaugă usturoiul tocat și călește încă 30 de secunde.</li>
+<li>Adaugă broccoli, ardeiul galben și morcovul.</li>
+<li>Sotează legumele până devin fragede, dar crocante.</li>
+<li>Încorporează sosul de soia și amestecă bine.</li>
+<li>Servește legumele și tofu sotate peste orezul integral fiert.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 420 kcal · Proteine: 28g · Carbohidrați: 45g · Grăsimi: 18g</p>
+</blockquote>
+<p><em>tofu, vegetarian, boluri, integral</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Terciopel de ovăz cu proteine și banane</h3>
+<p>⏱ 10 min  ·  🍽 1 Porții  ·  💪 30g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1/2 cană fulgi de ovăz</td>
+</tr>
+<tr>
+<td>1 cană apă sau lapte de migdale</td>
+</tr>
+<tr>
+<td>1 lingură pudră proteică (aromă de vanilie sau neutru)</td>
+</tr>
+<tr>
+<td>1/2 banană feliată</td>
+</tr>
+<tr>
+<td>1 lingură migdale feliate</td>
+</tr>
+<tr>
+<td>Scorțișoară după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-o oală mică, combinați fulgii de ovăz cu apa sau laptele de migdale.</li>
+<li>Gătiți la foc mediu, amestecând ocazional, până când ovăzul ajunge la consistența dorită.</li>
+<li>Luați de pe foc și adăugați pudra proteică. Amestecați energic până nu mai există cocoloașe.</li>
+<li>Turnați terciul într-un bol.</li>
+<li>Acoperiți cu felii de banană și migdale feliate.</li>
+<li>Presărați scorțișoară după gust.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații nutriționale:</strong> 350 kcal · Proteine: 30g · Carbohidrați: 40g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>ovăz, mic dejun, proteine, recuperare</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Piept de curcan umplut cu spanac și brânză ricotta</h3>
+<p>⏱ 25 min · 🍽 1 Porții · 💪 45g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 piept de curcan (aprox. 200g)</td>
+</tr>
+<tr>
+<td>1/4 cană brânză ricotta degresată</td>
+</tr>
+<tr>
+<td>1/2 cană spanac gătit și tocat</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi tocat</td>
+</tr>
+<tr>
+<td>Sare, piper și nucșoară după gust</td>
+</tr>
+<tr>
+<td>1 linguriță ulei de măsline</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Faceți o tăietură adâncă de-a lungul pieptului de curcan pentru a crea un buzunar.</li>
+<li>Într-un bol, amestecați brânza ricotta, spanacul gătit și tocat, usturoiul, sarea, piperul și nucșoara.</li>
+<li>Umpleți buzunarul din pieptul de curcan cu amestecul de ricotta și spanac.</li>
+<li>Închideți buzunarul cu scobitori, dacă este necesar.</li>
+<li>Încălziți uleiul de măsline într-o tigaie la foc mediu.</li>
+<li>Rumeniți pieptul de curcan pe ambele părți.</li>
+<li>Terminați de gătit la cuptorul preîncălzit la 180°C (350°F) timp de aproximativ 15-20 de minute, sau până când este complet gătit.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 380 kcal · Proteine: 45g · Carbohidrați: 8g · Grăsimi: 18g</p>
+</blockquote>
+<p><em>curcan, proteine, umplutură, degresat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Iaurt Grecesc cu Nuci și Miere</h3>
+<p>⏱ 5 min · 🍽 1 Porții · 💪 20g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană iaurt grecesc natural neîndulcit</td>
+</tr>
+<tr>
+<td>2 linguri nuci tocate</td>
+</tr>
+<tr>
+<td>1 lingură miere</td>
+</tr>
+<tr>
+<td>1/4 cană fructe de pădure (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune iaurtul grecesc într-un bol.</li>
+<li>Adaugă nucile tocate.</li>
+<li>Stropește cu miere.</li>
+<li>Dacă dorești, adaugă fructele de pădure pentru o notă suplimentară de prospețime.</li>
+<li>Amestecă ușor și servește.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 280 kcal · Proteine: 20g · Carbohidrați: 20g · Grăsimi: 14g</p>
+</blockquote>
+<p><em>iaurt, proteine, rapid, gustare</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Supă Proteică de Linte</h3>
+<p>⏱ 40 min · 🍽 2 Porții · 💪 22g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană de linte uscată</td>
+</tr>
+<tr>
+<td>4 căni de supă de legume cu conținut scăzut de sodiu</td>
+</tr>
+<tr>
+<td>1 morcov tocat</td>
+</tr>
+<tr>
+<td>1 tulpină de țelină tocată</td>
+</tr>
+<tr>
+<td>1/2 ceapă tocată</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi tocat</td>
+</tr>
+<tr>
+<td>1 linguriță de chimion măcinat</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+<tr>
+<td>1 lingură de ulei de măsline</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Clătește bine lintea.</li>
+<li>Încălzește uleiul de măsline într-o oală mare la foc mediu.</li>
+<li>Călește ceapa, morcovul și țelina până devin moi.</li>
+<li>Adaugă usturoiul tocat și chimionul, gătește încă 1 minut.</li>
+<li>Adaugă lintea și supa de legume.</li>
+<li>Adu la fierbere, apoi redu focul și fierbe la foc mic timp de 30-35 de minute, sau până când lintea este moale.</li>
+<li>Condimentează cu sare și piper după gust.</li>
+<li>Servește fierbinte.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 350 kcal · Proteină: 22g · Carbohidrați: 50g · Grăsimi: 8g</p>
+</blockquote>
+<p><em>supă, linte, vegetarian, fibre</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_6_recuperare_cu_zer">Recuperare cu zer</h1>
+
+<div class="pagebreak"></div>
+
+
+<h3>Smoothie de Recuperare cu Fructe de Pădure și Chia</h3>
+<p>⏱ 5 min  ·  🍽 1 Porție  ·  💪 35g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cupă (aprox. 30g) de pudră proteică din zer (vanilie sau neutră)</td>
+</tr>
+<tr>
+<td>1 cană de fructe de pădure congelate (căpșuni, afine, zmeură)</td>
+</tr>
+<tr>
+<td>1 lingură de semințe de chia</td>
+</tr>
+<tr>
+<td>1/2 cană de lapte de migdale neîndulcit</td>
+</tr>
+<tr>
+<td>1/4 cană de iaurt grecesc natural neîndulcit</td>
+</tr>
+<tr>
+<td>Opțional: 1 linguriță de miere sau îndulcitor după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Adăugați toate ingredientele într-un blender.</li>
+<li>Mixați până obțineți o consistență fină și omogenă.</li>
+<li>Dacă amestecul este prea gros, adăugați puțin mai mult lapte de migdale.</li>
+<li>Turnați într-un pahar și consumați imediat.</li>
+<li>Ajustați dulceața, dacă doriți.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 350 kcal · Proteine: 35g · Carbohidrați: 30g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>post-antrenament, recuperare, zer, smoothie, fructe de pădure, chia</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Bol de Ovăz Proteic cu Banană și Nuci</h3>
+<p>⏱ 10 min · 🍽 1 Porții · 💪 30g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1/2 cană fulgi de ovăz</td>
+</tr>
+<tr>
+<td>1 cană apă sau lapte (vegetal sau de vacă)</td>
+</tr>
+<tr>
+<td>1/2 măsură (aprox. 15g) de proteină din zer (aromă neutră sau vanilie)</td>
+</tr>
+<tr>
+<td>1/2 banană feliată</td>
+</tr>
+<tr>
+<td>1 lingură nuci tocate</td>
+</tr>
+<tr>
+<td>1 linguriță scorțișoară pudră</td>
+</tr>
+<tr>
+<td>Opțional: un strop de sirop de arțar</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Fierbe ovăzul cu apă sau lapte până devine moale.</li>
+<li>Ia de pe foc și adaugă proteina din zer, amestecând bine pentru a evita cocoloașele.</li>
+<li>Toarnă ovăzul într-un bol.</li>
+<li>Decorează cu felii de banană, nuci tocate și scorțișoară.</li>
+<li>Adaugă un strop de sirop de arțar dacă dorești.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 420 kcal · Proteine: 30g · Carbohidrați: 45g · Grăsimi: 15g</p>
+</blockquote>
+<p><em>post-antrenament, recuperare, zer, ovăz, proteic, mic dejun</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Iaurt Înghețat Proteic de Mango și Cocos</h3>
+<p>⏱ 10 min · 🍽 1 Porții · 💪 28g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană iaurt grecesc natural, neîndulcit</td>
+</tr>
+<tr>
+<td>1/2 măsură (aprox. 15g) pudră proteică din zer (vanilie sau mango)</td>
+</tr>
+<tr>
+<td>1/2 cană mango congelat cuburi</td>
+</tr>
+<tr>
+<td>1 lingură cocos ras neîndulcit</td>
+</tr>
+<tr>
+<td>1 linguriță extract de vanilie</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, amestecați iaurtul grecesc cu pudra proteică până se combină bine.</li>
+<li>Adăugați mango congelat și cocosul ras.</li>
+<li>Încorporați extractul de vanilie.</li>
+<li>Amestecați totul până obțineți o textură cremoasă, asemănătoare iaurtului înghețat.</li>
+<li>Serviți imediat sau congelați pentru câteva minute pentru o consistență mai fermă.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 380 kcal · Proteine: 28g · Carbohidrați: 35g · Grăsimi: 14g</p>
+</blockquote>
+<p><em>după antrenament, recuperare, zer, iaurt, înghețat, mango, cocos</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Tostade Integrale cu Avocado și Ouă Amestecate Proteice</h3>
+<p>⏱ 15 min  ·  🍽 1 Porții  ·  💪 25g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 felii de pâine integrală</td>
+</tr>
+<tr>
+<td>1/2 avocado copt</td>
+</tr>
+<tr>
+<td>2 ouă</td>
+</tr>
+<tr>
+<td>1/4 cupă (aprox. 8g) de proteină din zer (neutră)</td>
+</tr>
+<tr>
+<td>Un praf de sare și piper negru</td>
+</tr>
+<tr>
+<td>Opțional: fulgi de ardei iute</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Prăjiți feliile de pâine integrală.</li>
+<li>Într-un bol mic, bateți ouăle cu proteina din zer, sare și piper.</li>
+<li>Gătiți ouăle amestecate într-o tigaie antiaderentă la foc mediu, până sunt gătite.</li>
+<li>Întindeți avocado zdrobit pe feliile de pâine prăjită.</li>
+<li>Așezați ouăle amestecate deasupra avocado-ului.</li>
+<li>Presărați cu fulgi de ardei iute, dacă doriți.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 400 kcal · Proteine: 25g · Carbohidrați: 30g · Grăsimi: 20g</p>
+</blockquote>
+<p><em>post-antrenament, recuperare, zer, toast, avocado, ou</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Budincă de Chia cu Proteine și Cacao</h3>
+<p>⏱ 5 min  ·  🍽 1 Porții  ·  💪 25g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3 linguri de semințe de chia</td>
+</tr>
+<tr>
+<td>1 cană de lapte de cocos (sau vegetal)</td>
+</tr>
+<tr>
+<td>1 măsură (aprox. 30g) de pudră proteică din zer (ciocolată sau neutră)</td>
+</tr>
+<tr>
+<td>1 lingură de pudră de cacao neîndulcită</td>
+</tr>
+<tr>
+<td>1 linguriță de miere sau îndulcitor după gust</td>
+</tr>
+<tr>
+<td>Opțional: fructe de pădure proaspete pentru decorare</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un borcan sau un bol, amestecați semințele de chia, laptele de cocos, pudra proteică din zer și pudra de cacao.</li>
+<li>Adăugați mierea sau îndulcitorul și amestecați bine până nu mai există cocoloașe.</li>
+<li>Acoperiți borcanul și lăsați la frigider pentru cel puțin 2 ore, sau de preferință peste noapte, până se îngroașă.</li>
+<li>Înainte de servire, amestecați pentru a asigura consistența.</li>
+<li>Decorați cu fructe de pădure proaspete, dacă doriți.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 360 kcal · Proteine: 25g · Carbohidrați: 30g · Grăsimi: 18g</p>
+</blockquote>
+<p><em>post-antrenament, recuperare, zer, budincă, chia, cacao</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Mini Muffins Proteici cu Afine și Lămâie</h3>
+<p>⏱ 20 min  ·  🍽 6 Porții  ·  💪 10g per muffin</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană făină de migdale</td>
+</tr>
+<tr>
+<td>1/2 cupă (aprox. 15g) pudră proteică din zer (vanilie sau lămâie)</td>
+</tr>
+<tr>
+<td>1 linguriță praf de copt</td>
+</tr>
+<tr>
+<td>Coajă rasă de la 1 lămâie</td>
+</tr>
+<tr>
+<td>1/4 cană afine proaspete sau congelate</td>
+</tr>
+<tr>
+<td>2 ouă</td>
+</tr>
+<tr>
+<td>1/4 cană iaurt grecesc natural</td>
+</tr>
+<tr>
+<td>2 linguri ulei de cocos topit</td>
+</tr>
+<tr>
+<td>Opțional: 1 lingură miere</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălzește cuptorul la 180°C și pregătește o tavă de mini muffins cu hârtiuțe.</li>
+<li>Într-un bol, amestecă făina de migdale, pudra proteică din zer, praful de copt și coaja rasă de lămâie.</li>
+<li>Într-un alt bol, bate ouăle, iaurtul grecesc, uleiul de cocos și mierea (dacă o folosești).</li>
+<li>Încorporează ingredientele umede peste cele uscate și amestecă până la omogenizare.</li>
+<li>Adaugă afinele și amestecă ușor.</li>
+<li>Împarte aluatul în formele de mini muffins.</li>
+<li>Coace timp de 15-18 minute, sau până când o scobitoare introdusă în centru iese curată.</li>
+<li>Lasă să se răcească înainte de a le scoate din forme.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 150 kcal · Proteine: 10g · Carbohidrați: 12g · Grăsimi: 7g</p>
+</blockquote>
+<p><em>post-antrenament, recuperare, zer, muffins, proteic, afine, lămâie</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Smoothie Verde Energizant cu Spanac și Ananas</h3>
+<p>⏱ 5 min  ·  🍽 1 Porții  ·  💪 32g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 măsură (aprox. 30g) de proteină din zer (vanilie sau neutră)</td>
+</tr>
+<tr>
+<td>1 cană de spanac proaspăt</td>
+</tr>
+<tr>
+<td>1/2 cană de ananas congelat</td>
+</tr>
+<tr>
+<td>1/4 castravete mic</td>
+</tr>
+<tr>
+<td>1/2 cană de apă de cocos</td>
+</tr>
+<tr>
+<td>Suc de la 1/4 lime</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Adaugă toate ingredientele într-un blender.</li>
+<li>Mixați până obțineți o consistență fină, fără cocoloașe.</li>
+<li>Dacă textura este prea groasă, adăugați puțină apă de cocos suplimentară.</li>
+<li>Turnați într-un pahar și savurați imediat pentru o recuperare revigorantă.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 300 kcal · Proteine: 32g · Carbohidrați: 25g · Grăsimi: 8g</p>
+</blockquote>
+<p><em>după-antrenament, recuperare, zer, smoothie, verde, spanac, ananas</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Clătite Proteice cu Banană și Scorțișoară</h3>
+<p>⏱ 15 min · 🍽 1 Porții · 💪 30g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 banană coaptă</td>
+</tr>
+<tr>
+<td>2 ouă</td>
+</tr>
+<tr>
+<td>1/2 măsură (aprox. 15g) de pudră proteică din zer (vanilie sau scorțișoară)</td>
+</tr>
+<tr>
+<td>1/2 linguriță scorțișoară măcinată</td>
+</tr>
+<tr>
+<td>1/4 linguriță praf de copt</td>
+</tr>
+<tr>
+<td>Opțional: ulei de cocos pentru gătit</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, zdrobiți banana până obțineți un piure.</li>
+<li>Adăugați ouăle, pudra proteică din zer, scorțișoara și praful de copt. Bateți până când toate ingredientele sunt bine combinate.</li>
+<li>Încălziți o tigaie antiaderentă ușor unsă cu ulei de cocos la foc mediu.</li>
+<li>Turnați porții din aluat în tigaie pentru a forma clătitele.</li>
+<li>Gătiți timp de 2-3 minute pe fiecare parte, sau până devin aurii.</li>
+<li>Serviți calde, simple sau cu toppingurile preferate (fructe, iaurt).</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 380 kcal · Proteine: 30g · Carbohidrați: 40g · Grăsimi: 12g</p>
+</blockquote>
+<p><em>post-antrenament, recuperare, zer, clătite, proteice, banană, scorțișoară</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Cremă de Recuperare cu Ciocolată și Unt de Arahide</h3>
+<p>⏱ 5 min · 🍽 1 Porție · 💪 35g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 măsură (aprox. 30g) de proteină din zer (ciocolată sau vanilie)</td>
+</tr>
+<tr>
+<td>1 cană de lapte de migdale neîndulcit</td>
+</tr>
+<tr>
+<td>2 linguri de unt de arahide natural (neîndulcit)</td>
+</tr>
+<tr>
+<td>1 lingură de pudră de cacao neîndulcită</td>
+</tr>
+<tr>
+<td>1/2 linguriță extract de vanilie</td>
+</tr>
+<tr>
+<td>Opțional: gheață pentru o textură mai rece</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Combinați toate ingredientele într-un blender.</li>
+<li>Mixați la viteză mare până obțineți o cremă fină și omogenă.</li>
+<li>Dacă doriți o consistență mai groasă, adăugați mai mult unt de arahide sau gheață.</li>
+<li>Turnați într-un pahar și consumați imediat.</li>
+<li>Bucurați-vă de acest smoothie delicios și hrănitor post-antrenament.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 400 kcal · Proteine: 35g · Carbohidrați: 20g · Grăsimi: 20g</p>
+</blockquote>
+<p><em>post-antrenament, recuperare, zer, cremă, ciocolată, arahide</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Bol de Fructe Tropicale cu Proteine de Vanilie</h3>
+<p>⏱ 10 min · 🍽 1 Porții · 💪 28g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană amestec de fructe tropicale congelate (mango, ananas, papaya)</td>
+</tr>
+<tr>
+<td>1/2 cană iaurt grecesc natural, neîndulcit</td>
+</tr>
+<tr>
+<td>1/2 cupă (aprox. 15g) pudră proteică din zer (vanilie)</td>
+</tr>
+<tr>
+<td>1/4 cană lapte de cocos</td>
+</tr>
+<tr>
+<td>1 lingură fulgi de cocos prăjit (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, amestecați fructele tropicale congelate cu iaurtul grecesc, pudra proteică și laptele de cocos.</li>
+<li>Zdrobește cu o furculiță sau un zdrobitor de cartofi până obțineți o consistență similară cu sorbetul sau înghețata.</li>
+<li>Dacă amestecul este prea tare, lăsați-l să stea la temperatura camerei câteva minute sau adăugați puțin mai mult lapte de cocos.</li>
+<li>Serviți imediat într-un bol.</li>
+<li>Presărați cu fulgi de cocos prăjit dacă doriți.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 350 kcal · Proteine: 28g · Carbohidrați: 40g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>post-antrenament, recuperare, zer, bol, fructe, tropical, vanilie</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_7_gust_ri_post_gimnastic">Gustări Post-Gimnastică</h1>
+
+<div class="pagebreak"></div>
+
+
+<h3>Smoothie Proteic cu Ciocolată și Banană</h3>
+<p>⏱ 5 min · 🍽 1 Porții · 💪 25g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 banană coaptă</td>
+</tr>
+<tr>
+<td>200 ml lapte de migdale neîndulcit</td>
+</tr>
+<tr>
+<td>1 lingură cacao pudră neîndulcită</td>
+</tr>
+<tr>
+<td>1 cupă (aprox. 25g) proteină din zer cu aromă de vanilie</td>
+</tr>
+<tr>
+<td>5 cuburi de gheață</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Curățați și tăiați banana în bucăți.</li>
+<li>Puneți banana, laptele de migdale, pudra de cacao și pudra proteică într-un blender.</li>
+<li>Adăugați cuburile de gheață.</li>
+<li>Mixați până obțineți o consistență fină și cremoasă.</li>
+<li>Serviți imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 350 kcal · Proteine: 25g · Carbohidrați: 40g · Grăsimi: 8g</p>
+</blockquote>
+<p><em>smoothie, proteină, post-antrenament, ciocolată, banană</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Iaurt Grecesc cu Fructe de Pădure și Nuci</h3>
+<p>⏱ 3 min  ·  🍽 1 Porții  ·  💪 20g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>150g iaurt grecesc natural degresat</td>
+</tr>
+<tr>
+<td>50g fructe de pădure mixte (căpșuni, afine, zmeură)</td>
+</tr>
+<tr>
+<td>15g nuci tocate</td>
+</tr>
+<tr>
+<td>1 linguriță semințe de chia</td>
+</tr>
+<tr>
+<td>Un vârf de cuțit de scorțișoară</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune iaurtul grecesc într-un bol.</li>
+<li>Adaugă fructele de pădure mixte peste iaurt.</li>
+<li>Presară nucile tocate deasupra.</li>
+<li>Adaugă semințele de chia.</li>
+<li>Finalizează cu un vârf de cuțit de scorțișoară.</li>
+<li>Amestecă ușor dacă dorești sau savurează în straturi.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 220 kcal · Proteine: 20g · Carbohidrați: 15g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>iaurt, proteine, post-antrenament, fructe de pădure, sănătos</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Clătite din Ovăz și Albușuri cu Unt de Migdale</h3>
+<p>⏱ 15 min  ·  🍽 2 Porții  ·  💪 30g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1/2 cană fulgi de ovăz</td>
+</tr>
+<tr>
+<td>4 albușuri de ou</td>
+</tr>
+<tr>
+<td>1/4 cană lapte degresat</td>
+</tr>
+<tr>
+<td>1 linguriță praf de copt</td>
+</tr>
+<tr>
+<td>Un praf de sare</td>
+</tr>
+<tr>
+<td>Unt de migdale (pentru uns)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un blender, combinați fulgii de ovăz, albușurile de ou, laptele degresat, praful de copt și sarea.</li>
+<li>Mixați până obțineți un aluat omogen și fără cocoloașe.</li>
+<li>Încălziți o tigaie antiaderentă la foc mediu.</li>
+<li>Turnați porții mici de aluat pentru a forma clătitele.</li>
+<li>Gătiți câte 2-3 minute pe fiecare parte, sau până devin aurii.</li>
+<li>Serviți clătitele calde cu o lingură de unt de migdale.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 400 kcal · Proteine: 30g · Carbohidrați: 35g · Grăsimi: 18g</p>
+</blockquote>
+<p><em>clătite, ovăz, proteine, post-antrenament, mic dejun-post-antrenament</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Rulouri de Curcan și Avocado</h3>
+<p>⏱ 8 min  ·  🍽 1 Porție  ·  💪 22g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 felii de piept de curcan slab</td>
+</tr>
+<tr>
+<td>1/4 avocado, feliat</td>
+</tr>
+<tr>
+<td>2 frunze de salată</td>
+</tr>
+<tr>
+<td>1 linguriță muștar Dijon</td>
+</tr>
+<tr>
+<td>Piper negru după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Așezați feliile de curcan pe o suprafață curată.</li>
+<li>Ungeți ușor fiecare felie cu muștar Dijon.</li>
+<li>Distribuiți feliile de avocado peste curcan.</li>
+<li>Puneți o frunză de salată peste avocado.</li>
+<li>Rulați cu grijă fiecare felie de curcan pentru a forma rulourile.</li>
+<li>Condimentați cu piper negru după gust.</li>
+<li>Serviți imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 200 kcal · Proteine: 22g · Carbohidrați: 6g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>curcan, proteine, post-antrenament, ușor, sănătos</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Hummus de Casă cu Legume Crocante</h3>
+<p>⏱ 10 min  ·  🍽 2 Porții  ·  💪 15g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 conservă (400g) de năut fiert, scurs și clătit</td>
+</tr>
+<tr>
+<td>2 linguri tahini</td>
+</tr>
+<tr>
+<td>2 linguri suc proaspăt de lămâie</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi, tocat</td>
+</tr>
+<tr>
+<td>2-3 linguri apă rece</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Morcovi, castraveți și ardei (pentru înmuiat)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un robot de bucătărie, combinați năutul, tahini, sucul de lămâie și usturoiul.</li>
+<li>Procesați până devine fin.</li>
+<li>Adăugați apa rece, câte o lingură, până la obținerea consistenței dorite.</li>
+<li>Condimentați cu sare după gust.</li>
+<li>Transferați hummusul într-un bol.</li>
+<li>Serviți cu morcovi, castraveți și ardei tăiați bastonașe pentru înmuiat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 300 kcal · Proteine: 15g · Carbohidrați: 35g · Grăsimi: 12g</p>
+</blockquote>
+<p><em>hummus, legume, post-antrenament, vegan, proteine-vegetale</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Salată de Quinoa și Pui cu Dressing de Lămâie</h3>
+<p>⏱ 20 min  ·  🍽 2 Porții  ·  💪 35g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>100g de quinoa fiartă</td>
+</tr>
+<tr>
+<td>100g de piept de pui fiert și mărunțit</td>
+</tr>
+<tr>
+<td>50g de spanac proaspăt</td>
+</tr>
+<tr>
+<td>25g de roșii cherry, tăiate în jumătate</td>
+</tr>
+<tr>
+<td>10g de coriandru proaspăt tocat</td>
+</tr>
+<tr>
+<td>Pentru dressing: 2 linguri de ulei de măsline, 1 lingură de suc de lămâie, sare și piper</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol mare, combinați quinoa fiartă, puiul mărunțit, spanacul proaspăt și roșiile cherry.</li>
+<li>Adăugați coriandrul proaspăt tocat.</li>
+<li>Într-un recipient mic, amestecați uleiul de măsline, sucul de lămâie, sarea și piperul pentru a face dressingul.</li>
+<li>Turnați dressingul peste salată.</li>
+<li>Amestecați ușor pentru a combina toate ingredientele.</li>
+<li>Serviți rece.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 450 kcal · Proteine: 35g · Carbohidrați: 30g · Grăsimi: 20g</p>
+</blockquote>
+<p><em>quinoa, pui, post-antrenament, salată, proteine</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Ouă Scrob cu Spanac și Brânză Feta</h3>
+<p>⏱ 7 min  ·  🍽 1 Porție  ·  💪 20g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 ouă mari</td>
+</tr>
+<tr>
+<td>50g spanac proaspăt</td>
+</tr>
+<tr>
+<td>25g brânză feta sfărâmată</td>
+</tr>
+<tr>
+<td>1 linguriță ulei de măsline</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, bate ouăle cu sare și piper.</li>
+<li>Încinge uleiul de măsline într-o tigaie antiaderentă la foc mediu.</li>
+<li>Adaugă spanacul și sotează-l până se înmoaie.</li>
+<li>Toarnă ouăle bătute peste spanac.</li>
+<li>Gătește, amestecând ușor, până când ouăle sunt aproape gătite.</li>
+<li>Presară brânza feta sfărâmată deasupra.</li>
+<li>Gătește încă 1 minut, până când brânza este ușor topită.</li>
+<li>Servește cald.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 250 kcal · Proteine: 20g · Carbohidrați: 5g · Grăsimi: 17g</p>
+</blockquote>
+<p><em>ouă, proteine, post-antrenament, mic dejun târziu, legume</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Budincă de Chia cu Mango și Cocos</h3>
+<p>⏱ 5 min · 🍽 1 Porții · 💪 10g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3 linguri de semințe de chia</td>
+</tr>
+<tr>
+<td>200 ml lapte de cocos</td>
+</tr>
+<tr>
+<td>1 lingură de miere sau sirop de arțar</td>
+</tr>
+<tr>
+<td>50g mango tăiat cubulețe</td>
+</tr>
+<tr>
+<td>Fulgi de cocos (pentru decor)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un borcan sau bol, combinați semințele de chia, laptele de cocos și îndulcitorul.</li>
+<li>Amestecați bine și lăsați să stea timp de 5 minute, apoi amestecați din nou pentru a evita cocoloașele.</li>
+<li>Acoperiți și refrigerati timp de cel puțin 2 ore, sau până se îngroașă.</li>
+<li>Odată ce budinca este groasă, împărțiți-o într-un pahar sau bol.</li>
+<li>Acoperiți cu mango tăiat cubulețe.</li>
+<li>Presărați fulgi de cocos deasupra pentru decor.</li>
+<li>Serviți rece.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 300 kcal · Proteine: 10g · Carbohidrați: 30g · Grăsimi: 16g</p>
+</blockquote>
+<p><em>budincă de chia, post-antrenament, vegan, fructe, ușor</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Tostă Integrală cu Avocado și Somon Afumat</h3>
+<p>⏱ 6 min  ·  🍽 1 Porție  ·  💪 25g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 felie de pâine integrală</td>
+</tr>
+<tr>
+<td>1/2 avocado, zdrobit</td>
+</tr>
+<tr>
+<td>50g somon afumat</td>
+</tr>
+<tr>
+<td>Câteva picături de suc de lămâie</td>
+</tr>
+<tr>
+<td>Mărar proaspăt tocat (opțional)</td>
+</tr>
+<tr>
+<td>Piper negru</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Prăjiți felia de pâine integrală până devine aurie și crocantă.</li>
+<li>Întindeți avocado zdrobit pe toast.</li>
+<li>Așezați feliile de somon afumat peste avocado.</li>
+<li>Stropiți cu câteva picături de suc de lămâie.</li>
+<li>Presărați cu mărar proaspăt tocat (dacă se folosește) și piper negru.</li>
+<li>Serviți imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 320 kcal · Proteine: 25g · Carbohidrați: 20g · Grăsimi: 18g</p>
+</blockquote>
+<p><em>somon, avocado, post-antrenament, toast, omega-3</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Bol de Ovăz peste Noapte cu Măr și Scorțișoară</h3>
+<p>⏱ 5 min  ·  🍽 1 Porții  ·  💪 12g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1/2 cană fulgi de ovăz</td>
+</tr>
+<tr>
+<td>1 cană lapte de migdale</td>
+</tr>
+<tr>
+<td>1/2 măr ras</td>
+</tr>
+<tr>
+<td>1 linguriță semințe de chia</td>
+</tr>
+<tr>
+<td>1/2 linguriță scorțișoară pudră</td>
+</tr>
+<tr>
+<td>1 linguriță sirop de arțar (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un borcan sau recipient, combinați fulgii de ovăz, laptele de migdale, mărul ras, semințele de chia și scorțișoara.</li>
+<li>Amestecați bine.</li>
+<li>Dacă folosiți, adăugați siropul de arțar și amestecați din nou.</li>
+<li>Acoperiți recipientul și lăsați la frigider peste noapte.</li>
+<li>Dimineața, amestecați conținutul.</li>
+<li>Serviți rece, puteți adăuga puțină scorțișoară în plus sau bucățele de măr proaspăt, dacă doriți.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 300 kcal · Proteine: 12g · Carbohidrați: 45g · Grăsimi: 9g</p>
+</blockquote>
+<p><em>ovăz, post-antrenament, mic dejun pregătit, vegan, fibre</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_8_smoothie_uri_pre_antrenament">Smoothie-uri Pre-Antrenament</h1>
+
+<div class="pagebreak"></div>
+
+
+<h3>Smoothie Energizant cu Fructe de Pădure și Ovăz</h3>
+<p>⏱ 5 min  ·  🍽 1 Porție  ·  💪 15g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană fructe de pădure (proaspete sau congelate)</td>
+</tr>
+<tr>
+<td>1/2 banană coaptă</td>
+</tr>
+<tr>
+<td>1/4 cană fulgi de ovăz instant</td>
+</tr>
+<tr>
+<td>1 lingură semințe de chia</td>
+</tr>
+<tr>
+<td>1 cană lapte de migdale neîndulcit</td>
+</tr>
+<tr>
+<td>1 linguriță miere (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune toate ingredientele într-un blender.</li>
+<li>Mixează până obții o compoziție fină și omogenă.</li>
+<li>Dacă amestecul este prea gros, adaugă puțin mai mult lapte de migdale.</li>
+<li>Servește imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 350 kcal · Proteine: 15g · Carbohidrați: 55g · Grăsimi: 8g</p>
+</blockquote>
+<p><em>smoothie, pre-antrenament, fructe de pădure, ovăz, vegan</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Shot de Ghimbir și Curcuma Puternic</h3>
+<p>⏱ 3 min  ·  🍽 1 Porție  ·  💪 1g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 bucată de ghimbir proaspăt (aproximativ 2 cm)</td>
+</tr>
+<tr>
+<td>1/2 linguriță de curcuma pudră</td>
+</tr>
+<tr>
+<td>1/4 linguriță de piper negru măcinat</td>
+</tr>
+<tr>
+<td>Sucul de la 1/2 lămâie</td>
+</tr>
+<tr>
+<td>1/4 cană de apă filtrată</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Curăță ghimbirul proaspăt.</li>
+<li>Pune ghimbirul curățat într-un pahar mic.</li>
+<li>Adaugă curcuma pudră, piperul negru și sucul de lămâie.</li>
+<li>Toarnă apa filtrată.</li>
+<li>Amestecă bine și bea dintr-o singură înghițitură.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 40 kcal · Proteine: 1g · Carbohidrați: 8g · Grăsimi: 0.5g</p>
+</blockquote>
+<p><em>shot, pre-antrenament, energie, ghimbir, curcuma</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Băutură Răcoritoare de Pepene Verde și Mentă</h3>
+<p>⏱ 7 min · 🍽 2 Porții · 💪 3g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 căni de pepene verde, fără sâmburi, tăiat cuburi</td>
+</tr>
+<tr>
+<td>10 frunze de mentă proaspătă</td>
+</tr>
+<tr>
+<td>Sucul de la 1/2 lime</td>
+</tr>
+<tr>
+<td>1 cană apă de cocos</td>
+</tr>
+<tr>
+<td>Gheață după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune pepenele verde și frunzele de mentă într-un blender.</li>
+<li>Adaugă sucul de lime și apa de cocos.</li>
+<li>Mixează până când amestecul devine fin.</li>
+<li>Strecoară amestecul pentru a îndepărta bucățile de mentă, dacă preferi.</li>
+<li>Servește în pahare cu gheață și decorează cu o frunză de mentă.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 120 kcal · Proteine: 3g · Carbohidrați: 28g · Grăsimi: 1g</p>
+</blockquote>
+<p><em>băutură, pre-antrenament, hidratare, pepene verde, mentă</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Smoothie Verde Revigorant cu Spanac și Măr</h3>
+<p>⏱ 6 min · 🍽 1 Porții · 💪 12g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană de spanac proaspăt</td>
+</tr>
+<tr>
+<td>1 măr verde, fără cotor și tăiat</td>
+</tr>
+<tr>
+<td>1/2 castravete, tăiat</td>
+</tr>
+<tr>
+<td>1/4 avocado</td>
+</tr>
+<tr>
+<td>1 lingură de pudră proteică (vanilie sau neutră)</td>
+</tr>
+<tr>
+<td>1 cană de apă rece</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune spanacul, mărul, castravetele și avocado în blender.</li>
+<li>Adaugă pudra proteică și apa rece.</li>
+<li>Amestecă până obții o consistență fină și cremoasă.</li>
+<li>Dacă dorești o consistență mai lichidă, adaugă puțină apă suplimentară.</li>
+<li>Servește imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 420 kcal · Proteine: 12g · Carbohidrați: 40g · Grăsimi: 25g</p>
+</blockquote>
+<p><em>smoothie, pre-antrenament, verde, spanac, proteine</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Tostadă cu Avocado și Ou, cu Semințe</h3>
+<p>⏱ 10 min  ·  🍽 1 Porții  ·  💪 18g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 felii de pâine integrală prăjită</td>
+</tr>
+<tr>
+<td>1/2 avocado copt</td>
+</tr>
+<tr>
+<td>1 ou fiert (tare sau moale)</td>
+</tr>
+<tr>
+<td>1 linguriță de semințe de susan</td>
+</tr>
+<tr>
+<td>Un praf de fulgi de ardei iute (opțional)</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Prăjește feliile de pâine integrală până devin aurii.</li>
+<li>Zdrobește avocado cu o furculiță și asezonează cu sare și piper.</li>
+<li>Întinde avocado zdrobit pe feliile de pâine prăjită.</li>
+<li>Taie oul fiert felii și așază-le peste avocado.</li>
+<li>Presară semințele de susan și fulgii de ardei iute (dacă îi folosești).</li>
+<li>Servește imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 400 kcal · Proteine: 18g · Carbohidrați: 35g · Grăsimi: 22g</p>
+</blockquote>
+<p><em>mic dejun, pre-antrenament, sărat, avocado, ou</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Iaurt Grecesc cu Fructe și Granola</h3>
+<p>⏱ 5 min · 🍽 1 Porții · 💪 25g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană de iaurt grecesc simplu, neîndulcit</td>
+</tr>
+<tr>
+<td>1/2 cană de fructe de pădure mixte (căpșuni, afine, zmeură)</td>
+</tr>
+<tr>
+<td>1/4 cană de granola cu conținut scăzut de zahăr</td>
+</tr>
+<tr>
+<td>1 linguriță de miere sau sirop de arțar (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune iaurtul grecesc într-un bol.</li>
+<li>Adaugă fructele de pădure mixte peste iaurt.</li>
+<li>Presară granola peste fructe.</li>
+<li>Dacă dorești o notă dulce, stropește cu miere sau sirop de arțar.</li>
+<li>Servește imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 380 kcal · Proteine: 25g · Carbohidrați: 38g · Grăsimi: 15g</p>
+</blockquote>
+<p><em>mic dejun, pre-antrenament, proteină, iaurt, fructe</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Bol de Quinoa cu Legume și Pui</h3>
+<p>⏱ 20 min · 🍽 2 Porții · 💪 35g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană de quinoa fiartă</td>
+</tr>
+<tr>
+<td>1 piept de pui la grătar sau fiert, sfâșiat</td>
+</tr>
+<tr>
+<td>1/2 cană de broccoli la aburi</td>
+</tr>
+<tr>
+<td>1/2 cană de ardei roșu tăiat cubulețe</td>
+</tr>
+<tr>
+<td>1/4 cană de porumb</td>
+</tr>
+<tr>
+<td>2 linguri de dressing cu lămâie și ierburi</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol mare, combină quinoa fiartă și puiul sfâșiat.</li>
+<li>Adaugă broccoli la aburi și ardeii roșii tăiați cubulețe.</li>
+<li>Încorporează porumbul.</li>
+<li>Toarnă dressingul cu lămâie și ierburi peste ingrediente.</li>
+<li>Amestecă totul ușor până se combină bine.</li>
+<li>Servește imediat sau refrigerază pentru mai târziu.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 480 kcal · Proteine: 35g · Carbohidrați: 45g · Grăsimi: 18g</p>
+</blockquote>
+<p><em>masă, pre-antrenament, proteine, quinoa, legume</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Energie Rapidă din Curmale și Unt de Migdale</h3>
+<p>⏱ 5 min · 🍽 2 Porții · 💪 8g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>6 curmale Medjool, fără sâmburi</td>
+</tr>
+<tr>
+<td>2 linguri unt de migdale natural</td>
+</tr>
+<tr>
+<td>1 lingură fulgi de cocos neîndulciți</td>
+</tr>
+<tr>
+<td>1 lingură semințe de cânepă</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Dacă curmalele sunt puțin uscate, înmuiați-le în apă caldă timp de 5 minute și apoi scurgeți-le.</li>
+<li>Puneți curmalele și untul de migdale într-un robot de bucătărie.</li>
+<li>Procesați până se formează o pastă lipicioasă.</li>
+<li>Adăugați fulgii de cocos și semințele de cânepă și pulsați de câteva ori pentru a le încorpora.</li>
+<li>Formați biluțe din amestec.</li>
+<li>Refrigerați timp de cel puțin 10 minute înainte de a consuma.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 320 kcal · Proteine: 8g · Carbohidrați: 45g · Grăsimi: 15g</p>
+</blockquote>
+<p><em>gustare, pre-antrenament, energie, curmale, vegan</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Smoothie cu Banană și Unt de Arahide cu Proteine</h3>
+<p>⏱ 5 min · 🍽 1 Porție · 💪 28g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 banană coaptă, congelată</td>
+</tr>
+<tr>
+<td>1.5 linguri de unt de arahide natural</td>
+</tr>
+<tr>
+<td>1 cupă de pudră proteică din zer (ciocolată sau vanilie)</td>
+</tr>
+<tr>
+<td>1 cană de lapte la alegere (vaca, migdale, soia)</td>
+</tr>
+<tr>
+<td>1/2 linguriță de extract de vanilie (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune banana congelată, untul de arahide și pudra proteică în blender.</li>
+<li>Adaugă laptele și extractul de vanilie (dacă îl folosești).</li>
+<li>Amestecă până obții o consistență fină și cremoasă.</li>
+<li>Dacă este prea gros, adaugă puțin mai mult lapte.</li>
+<li>Servește imediat într-un pahar înalt.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 450 kcal · Proteine: 28g · Carbohidrați: 50g · Grăsimi: 18g</p>
+</blockquote>
+<p><em>smoothie, pre-antrenament, proteine, banană, unt de arahide</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Salată de Linte cu Legume Crocante</h3>
+<p>⏱ 15 min · 🍽 2 Porții · 💪 22g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană de linte fiartă și rece</td>
+</tr>
+<tr>
+<td>1/2 cană de castravete tocat</td>
+</tr>
+<tr>
+<td>1/2 cană de morcov ras</td>
+</tr>
+<tr>
+<td>1/4 cană de ceapă roșie tocată fin</td>
+</tr>
+<tr>
+<td>2 linguri de pătrunjel proaspăt tocat</td>
+</tr>
+<tr>
+<td>3 linguri de vinaigrette cu muștar și miere</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol mediu, combinați lintea fiartă și rece cu castravetele tocat și morcovul ras.</li>
+<li>Adăugați ceapa roșie tocată și pătrunjelul proaspăt tocat.</li>
+<li>Turnați vinaigrette-ul cu muștar și miere peste salată.</li>
+<li>Amestecați ușor toate ingredientele până când sunt bine acoperite.</li>
+<li>Lăsați salata să stea timp de cel puțin 5 minute pentru ca aromele să se combine.</li>
+<li>Serviți ca garnitură sau o masă ușoară înainte de antrenament.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 380 kcal · Proteine: 22g · Carbohidrați: 48g · Grăsimi: 12g</p>
+</blockquote>
+<p><em>salată, pre-antrenament, vegetarian, linte, sănătos</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_9_b_uturi_energizante_naturale">Băuturi Energizante Naturale</h1>
+
+<div class="pagebreak"></div>
+
+
+<h3>Smoothie Energetic de Fructe de Pădure și Banană</h3>
+<p>⏱ 5 min  ·  🍽 1 Porții  ·  💪 10g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană de fructe de pădure congelate (căpșuni, afine, zmeură)</td>
+</tr>
+<tr>
+<td>1 banană coaptă</td>
+</tr>
+<tr>
+<td>1/2 cană de lapte de migdale neîndulcit</td>
+</tr>
+<tr>
+<td>1 lingură de semințe de chia</td>
+</tr>
+<tr>
+<td>1 linguriță de miere (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune toate ingredientele într-un blender.</li>
+<li>Mixați până obțineți o consistență fină și omogenă.</li>
+<li>Dacă amestecul este prea gros, adăugați puțin mai mult lapte de migdale.</li>
+<li>Turnați într-un pahar și serviți imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 250 kcal · Proteine: 8g · Carbohidrați: 45g · Grăsimi: 6g</p>
+</blockquote>
+<p><em>băutură, pre-antrenament, fructe de pădure, banană</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Apă de Nucă de Cocos cu Ghimbir și Lămâie</h3>
+<p>⏱ 3 min  ·  🍽 1 Porții  ·  💪 1g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană de apă naturală de cocos</td>
+</tr>
+<tr>
+<td>1 felie de ghimbir proaspăt ras</td>
+</tr>
+<tr>
+<td>Suc de la 1/4 de lămâie</td>
+</tr>
+<tr>
+<td>Gheață după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un pahar, combinați apa de cocos, ghimbirul ras și sucul de lămâie.</li>
+<li>Amestecați bine.</li>
+<li>Adăugați gheață după gust.</li>
+<li>Serviți imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 50 kcal · Proteine: 0.5g · Carbohidrați: 12g · Grăsimi: 0g</p>
+</blockquote>
+<p><em>băutură, hidratare, pre-antrenament, ghimbir</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Cafea Rece cu Scorțișoară și Ovăz</h3>
+<p>⏱ 5 min  ·  🍽 1 Porții  ·  💪 5g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană de cafea neagră rece</td>
+</tr>
+<tr>
+<td>1/4 cană de lapte de ovăz</td>
+</tr>
+<tr>
+<td>1 lingură de fulgi de ovăz instant</td>
+</tr>
+<tr>
+<td>1/2 linguriță de scorțișoară măcinată</td>
+</tr>
+<tr>
+<td>Cuburi de gheață</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un pahar înalt, amestecați cafeaua rece cu laptele de ovăz.</li>
+<li>Adăugați fulgii de ovăz și scorțișoara.</li>
+<li>Amestecați energic până când ovăzul începe să se dizolve puțin.</li>
+<li>Umpleți paharul cu cuburi de gheață.</li>
+<li>Serviți și savurați.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 120 kcal · Proteine: 4g · Carbohidrați: 18g · Grăsimi: 3g</p>
+</blockquote>
+<p><em>băutură, cafea, pre-antrenament, energie</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Smoothie Verde de Spanac și Măr</h3>
+<p>⏱ 7 min  ·  🍽 1 Porții  ·  💪 6g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană spanac proaspăt</td>
+</tr>
+<tr>
+<td>1 măr verde, fără cotor și tăiat bucăți</td>
+</tr>
+<tr>
+<td>1/2 castravete, tăiat bucăți</td>
+</tr>
+<tr>
+<td>1/2 cană apă</td>
+</tr>
+<tr>
+<td>Suc de la 1/2 lămâie</td>
+</tr>
+<tr>
+<td>Câteva frunze de mentă proaspătă</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Spală bine spanacul, mărul și castravetele.</li>
+<li>Pune toate ingredientele într-un blender.</li>
+<li>Blenduiește până obții un amestec verde vibrant și omogen.</li>
+<li>Dacă dorești o consistență mai lichidă, adaugă puțină apă în plus.</li>
+<li>Servește rece.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 150 kcal · Proteine: 5g · Carbohidrați: 28g · Grăsimi: 1g</p>
+</blockquote>
+<p><em>băutură, verde, pre-antrenament, legume</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Ceai Verde cu Miere și Lime</h3>
+<p>⏱ 4 min · 🍽 1 Porții · 💪 0g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 pliculeț de ceai verde</td>
+</tr>
+<tr>
+<td>1 cană de apă fierbinte</td>
+</tr>
+<tr>
+<td>1 linguriță de miere</td>
+</tr>
+<tr>
+<td>2 felii de lime</td>
+</tr>
+<tr>
+<td>Gheață</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Prepară ceaiul verde cu apă fierbinte și lasă-l la infuzat timp de 3-5 minute.</li>
+<li>Îndepărtează pliculețul de ceai.</li>
+<li>Cât ceaiul este încă fierbinte, dizolvă mierea.</li>
+<li>Stoarce una dintre feliile de lime în ceai și adaugă cealaltă felie.</li>
+<li>Lasă să se răcească, apoi servește cu gheață.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 40 kcal · Proteine: 0g · Carbohidrați: 10g · Grăsimi: 0g</p>
+</blockquote>
+<p><em>băutură, ceai, pre-antrenament, relaxant</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Shot de Curcuma și Piper Negru</h3>
+<p>⏱ 2 min  ·  🍽 1 Porții  ·  💪 0.5g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 linguriță de turmeric pudră</td>
+</tr>
+<tr>
+<td>1/4 linguriță de piper negru măcinat</td>
+</tr>
+<tr>
+<td>2 linguri de apă</td>
+</tr>
+<tr>
+<td>1/2 linguriță de suc de lămâie</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un pahar mic sau shot, combină turmericul, piperul negru și sucul de lămâie.</li>
+<li>Adaugă apa.</li>
+<li>Amestecă foarte bine până nu mai rămân cocoloașe.</li>
+<li>Bea dintr-o înghițitură.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 15 kcal · Proteine: 0.5g · Carbohidrați: 3g · Grăsimi: 0.2g</p>
+</blockquote>
+<p><em>shot, sănătos, pre-antrenament, antiinflamator</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Suc de Portocale și Morcov cu Ghimbir</h3>
+<p>⏱ 8 min  ·  🍽 1 Porții  ·  💪 1g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 portocale, curățate și fără sâmburi</td>
+</tr>
+<tr>
+<td>1 morcov mediu, curățat și tăiat bucăți</td>
+</tr>
+<tr>
+<td>1/2 inch ghimbir proaspăt, curățat</td>
+</tr>
+<tr>
+<td>1/4 cană apă (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Spală și pregătește fructele și legumele.</li>
+<li>Pune portocalele, morcovul și ghimbirul într-un blender sau storcător.</li>
+<li>Dacă folosești un blender, adaugă apa și amestecă până obții un suc.</li>
+<li>Strecoară sucul dacă preferi o textură mai fină.</li>
+<li>Servește imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 130 kcal · Proteine: 2g · Carbohidrați: 30g · Grăsimi: 0.5g</p>
+</blockquote>
+<p><em>suc, vitamina C, pre-antrenament, morcov</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Smoothie de Avocado și Lime</h3>
+<p>⏱ 6 min  ·  🍽 1 Porții  ·  💪 3g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1/2 avocado copt</td>
+</tr>
+<tr>
+<td>Sucul de la 1 lime</td>
+</tr>
+<tr>
+<td>1/2 cană de apă de cocos</td>
+</tr>
+<tr>
+<td>1 lingură de miere sau sirop de agave</td>
+</tr>
+<tr>
+<td>1/4 linguriță de extract de vanilie</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune pulpa de avocado în blender.</li>
+<li>Adaugă sucul de lime, apa de cocos și îndulcitorul.</li>
+<li>Adaugă extractul de vanilie.</li>
+<li>Blenduiește până obții o cremă fină și omogenă.</li>
+<li>Servește rece, opțional cu gheață.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 220 kcal · Proteine: 3g · Carbohidrați: 25g · Grăsimi: 13g</p>
+</blockquote>
+<p><em>băutură, cremos, pre-antrenament, avocado</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Băutură de Sfeclă Roșie și Măr cu Ghimbir</h3>
+<p>⏱ 7 min  ·  🍽 1 Porții  ·  💪 2g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 sfeclă mică, fiartă și decojită</td>
+</tr>
+<tr>
+<td>1 măr roșu, fără cotor și tăiat cubulețe</td>
+</tr>
+<tr>
+<td>1/2 inch ghimbir proaspăt, decojit</td>
+</tr>
+<tr>
+<td>1/2 cană apă</td>
+</tr>
+<tr>
+<td>Suc de la 1/2 lămâie</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Tăiați sfecla fiartă și mărul cubulețe.</li>
+<li>Puneți toate ingredientele într-un blender.</li>
+<li>Amestecați până obțineți un suc de culoare intensă.</li>
+<li>Dacă consistența este prea groasă, adăugați puțină apă în plus.</li>
+<li>Serviți imediat, de preferință rece.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 140 kcal · Proteine: 2g · Carbohidrați: 32g · Grăsimi: 0.5g</p>
+</blockquote>
+<p><em>băutură, roșu, pre-antrenament, sfeclă</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Infuzie Revitalizantă de Rozmarin și Mentă</h3>
+<p>⏱ 5 min  ·  🍽 1 Porție  ·  💪 0g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 crenguță de rozmarin proaspăt</td>
+</tr>
+<tr>
+<td>5 frunze de mentă proaspătă</td>
+</tr>
+<tr>
+<td>1 cană de apă fierbinte</td>
+</tr>
+<tr>
+<td>Miere după gust (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-o cană, zdrobește ușor frunzele de mentă.</li>
+<li>Adaugă crenguța de rozmarin.</li>
+<li>Toarnă apa fierbinte peste ierburi.</li>
+<li>Lasă la infuzat timp de 5-7 minute.</li>
+<li>Strecoară infuzia și adaugă miere dacă dorești.</li>
+<li>Servește caldă sau la temperatura camerei.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 20 kcal · Proteine: 0g · Carbohidrați: 5g · Grăsimi: 0g</p>
+</blockquote>
+<p><em>infuzie, ierburi, pre-antrenament, aromatizant</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_10_mese_cu_1_or_nainte">Mese cu 1 Oră Înainte</h1>
+
+<div class="pagebreak"></div>
+
+
+<h3>Ovăz Energizant cu Fructe de Pădure și Nuci</h3>
+<p>⏱ 10 min · 🍽 1 Porții · 💪 15g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1/2 cană de ovăz instant</td>
+</tr>
+<tr>
+<td>1 cană de lapte de migdale</td>
+</tr>
+<tr>
+<td>1/4 cană de fructe de pădure mixte (căpșuni, afine)</td>
+</tr>
+<tr>
+<td>1 lingură de nuci tocate</td>
+</tr>
+<tr>
+<td>1 linguriță de semințe de chia</td>
+</tr>
+<tr>
+<td>1/2 linguriță de scorțișoară pudră</td>
+</tr>
+<tr>
+<td>Opțional: 1 linguriță de miere sau sirop de arțar</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, combinați ovăzul și laptele de migdale.</li>
+<li>Gătiți la microunde la putere mare timp de 2-3 minute, sau până se îngroașă, amestecând la jumătatea timpului.</li>
+<li>Dacă preferați, gătiți într-o cratiță la foc mediu până se îngroașă, amestecând constant.</li>
+<li>Încorporați scorțișoara pudră.</li>
+<li>Turnați ovăzul într-un bol de servire.</li>
+<li>Acoperiți cu fructele de pădure mixte și nucile tocate.</li>
+<li>Presărați semințele de chia deasupra.</li>
+<li>Îndulciți cu miere sau sirop de arțar, dacă doriți.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 350 kcal · Proteine: 15g · Carbohidrați: 45g · Grăsimi: 12g</p>
+</blockquote>
+<p><em>mic dejun, pre-antrenament, rapid, sănătos</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Smoothie Verde Revitalizant cu Spanac și Banană</h3>
+<p>⏱ 5 min · 🍽 1 Porții · 💪 10g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană de spanac proaspăt</td>
+</tr>
+<tr>
+<td>1 banană coaptă</td>
+</tr>
+<tr>
+<td>1/2 cană de iaurt grecesc natural neîndulcit</td>
+</tr>
+<tr>
+<td>1/2 cană de apă sau lapte de cocos</td>
+</tr>
+<tr>
+<td>1 lingură de pudră proteică (opțional)</td>
+</tr>
+<tr>
+<td>1/4 linguriță de ghimbir ras</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune spanacul în blender.</li>
+<li>Adaugă banana decojită și feliată.</li>
+<li>Adaugă iaurtul grecesc și apa sau laptele de cocos.</li>
+<li>Încorporează pudra proteică (dacă o folosești) și ghimbirul ras.</li>
+<li>Amestecă până obții o textură fină și omogenă.</li>
+<li>Servește imediat într-un pahar.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 300 kcal · Proteine: 10g · Carbohidrați: 40g · Grăsimi: 8g</p>
+</blockquote>
+<p><em>smoothie, pre-antrenament, energie, verde</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Tostadas Integrale cu Avocado și Ou Poșat</h3>
+<p>⏱ 15 min · 🍽 1 Porții · 💪 18g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 felii de pâine integrală</td>
+</tr>
+<tr>
+<td>1/4 avocado copt</td>
+</tr>
+<tr>
+<td>1 ou</td>
+</tr>
+<tr>
+<td>Sare și piper negru după gust</td>
+</tr>
+<tr>
+<td>Un strop de suc de lămâie</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Prăjește feliile de pâine integrală până devin aurii.</li>
+<li>Între timp, poșează oul în apă clocotită cu puțin oțet, până când albușul este închegat și gălbenușul moale.</li>
+<li>Pasează avocado-ul cu o furculiță într-un bol mic.</li>
+<li>Adaugă sare, piper și sucul de lămâie peste avocado-ul pasat și amestecă.</li>
+<li>Întinde amestecul de avocado pe feliile de pâine prăjită.</li>
+<li>Așază cu grijă oul poșat pe fiecare felie de pâine.</li>
+<li>Condimentează ușor oul cu sare și piper și servește imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 380 kcal · Proteine: 18g · Carbohidrați: 30g · Grăsimi: 20g</p>
+</blockquote>
+<p><em>mic dejun, pre-antrenament, proteină, sănătos</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Quinoa cu Pui și Legume Sote</h3>
+<p>⏱ 20 min  ·  🍽 1 Porții  ·  💪 30g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1/2 cană de quinoa fiartă</td>
+</tr>
+<tr>
+<td>100g de piept de pui tăiat cuburi</td>
+</tr>
+<tr>
+<td>1/2 cană de broccoli în buchețele</td>
+</tr>
+<tr>
+<td>1/4 ardei roșu tăiat fâșii</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi tocat</td>
+</tr>
+<tr>
+<td>1 lingură de ulei de măsline</td>
+</tr>
+<tr>
+<td>1 lingură de sos de soia cu conținut scăzut de sodiu</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Încinge uleiul de măsline într-o tigaie la foc mediu-spre-mare.</li>
+<li>Adaugă cuburile de pui și gătește-le până devin aurii pe toate părțile.</li>
+<li>Adaugă usturoiul tocat și sotează timp de 30 de secunde, până devine aromat.</li>
+<li>Încorporează broccoli și ardeiul roșu, sotează timp de 3-5 minute, până când legumele sunt fragede, dar crocante.</li>
+<li>Adaugă quinoa fiartă în tigaie.</li>
+<li>Toarnă sosul de soia și amestecă bine toate ingredientele.</li>
+<li>Gătește încă un minut pentru ca aromele să se combine.</li>
+<li>Servește cald.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 450 kcal · Proteine: 30g · Carbohidrați: 40g · Grăsimi: 18g</p>
+</blockquote>
+<p><em>mâncare, pre-antrenament, proteine, legume</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Mini Clătite de Ovăz și Banane Fără Făină</h3>
+<p>⏱ 15 min  ·  🍽 2 Porții  ·  💪 12g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 banană coaptă</td>
+</tr>
+<tr>
+<td>1 ou</td>
+</tr>
+<tr>
+<td>1/2 cană fulgi de ovăz măcinați (în făină)</td>
+</tr>
+<tr>
+<td>1/4 linguriță praf de copt</td>
+</tr>
+<tr>
+<td>Un vârf de cuțit de scorțișoară</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, zdrobește banana coaptă cu o furculiță până obții un piure.</li>
+<li>Bate oul și adaugă-l peste piureul de banană, amestecând bine.</li>
+<li>Încorporează fulgii de ovăz măcinați, praful de copt și scorțișoara.</li>
+<li>Amestecă până obții un aluat omogen.</li>
+<li>Încinge o tigaie antiaderentă la foc mediu și unge-o cu puțin ulei sau unt.</li>
+<li>Toarnă porții mici de aluat în tigaie pentru a forma mini clătite.</li>
+<li>Gătește timp de 2-3 minute pe fiecare parte, sau până când devin aurii și sunt gătite în interior.</li>
+<li>Servește cald cu toppingurile tale preferate (fructe, iaurt).</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 280 kcal · Proteine: 12g · Carbohidrați: 45g · Grăsimi: 7g</p>
+</blockquote>
+<p><em>mic dejun, pre-antrenament, dulce, sănătos</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Salată de Linte și Năut cu Legume Proaspete</h3>
+<p>⏱ 10 min · 🍽 1 Porții · 💪 20g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1/2 cană de linte fiartă</td>
+</tr>
+<tr>
+<td>1/2 cană de năut fiert</td>
+</tr>
+<tr>
+<td>1/4 castravete tocat</td>
+</tr>
+<tr>
+<td>1/4 roșie tocată</td>
+</tr>
+<tr>
+<td>1/4 ceapă roșie tocată</td>
+</tr>
+<tr>
+<td>2 linguri pătrunjel proaspăt tocat</td>
+</tr>
+<tr>
+<td>Dressing: 2 linguri ulei de măsline, 1 lingură oțet de vin roșu, sare și piper</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol mare, combină lintea fiartă și năutul fiert.</li>
+<li>Adaugă castravetele tocat, roșia tocată și ceapa roșie tocată.</li>
+<li>Încorporează pătrunjelul proaspăt tocat.</li>
+<li>Într-un bol mic, amestecă uleiul de măsline, oțetul de vin roșu, sarea și piperul pentru a face dressingul.</li>
+<li>Toarnă dressingul peste salată.</li>
+<li>Amestecă bine toate ingredientele pentru a combina aromele.</li>
+<li>Lasă să stea câteva minute înainte de servire pentru ca aromele să se intensifice.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 350 kcal · Proteine: 20g · Carbohidrați: 45g · Grăsimi: 12g</p>
+</blockquote>
+<p><em>salată, pre-antrenament, vegetarian, fibre</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Budincă de Chia cu Mango și Cocos</h3>
+<p>⏱ 5 min  ·  🍽 1 Porție  ·  💪 8g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3 linguri semințe de chia</td>
+</tr>
+<tr>
+<td>1 cană lapte de cocos</td>
+</tr>
+<tr>
+<td>1 lingură sirop de arțar</td>
+</tr>
+<tr>
+<td>1/4 cană mango tăiat cubulețe</td>
+</tr>
+<tr>
+<td>1 lingură cocos ras neîndulcit</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol sau borcan, combină semințele de chia, laptele de cocos și siropul de arțar.</li>
+<li>Amestecă bine pentru a te asigura că semințele de chia nu se aglomerează.</li>
+<li>Acoperă bolul sau borcanul și dă la frigider pentru cel puțin 2 ore, sau de preferință peste noapte, până când se îngroașă.</li>
+<li>Odată ce budinca s-a îngroșat, amestecă ușor.</li>
+<li>Toarnă budinca de chia într-un pahar sau bol pentru servire.</li>
+<li>Acoperă cu mango tăiat cubulețe și cocosul ras.</li>
+<li>Servește rece.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 300 kcal · Proteine: 8g · Carbohidrați: 35g · Grăsimi: 16g</p>
+</blockquote>
+<p><em>desert, pre-antrenament, sănătos, vegan</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Iaurt Grecesc cu Granola de Casă și Miere</h3>
+<p>⏱ 5 min · 🍽 1 Porții · 💪 25g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană iaurt grecesc natural, neîndulcit</td>
+</tr>
+<tr>
+<td>1/4 cană granola de casă (ovăz, nuci, semințe)</td>
+</tr>
+<tr>
+<td>1 lingură miere</td>
+</tr>
+<tr>
+<td>Opțional: o mână de fructe uscate</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune iaurtul grecesc într-un bol.</li>
+<li>Presară granola de casă peste iaurt.</li>
+<li>Stropește mierea deasupra.</li>
+<li>Adaugă fructele uscate, dacă le folosești.</li>
+<li>Servește imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 320 kcal · Proteine: 25g · Carbohidrați: 30g · Grăsimi: 14g</p>
+</blockquote>
+<p><em>mic dejun, pre-antrenament, proteină, rapid</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Sandviș cu Curcan și Avocado pe Pâine Integrală</h3>
+<p>⏱ 10 min · 🍽 1 Porții · 💪 22g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 felii de pâine integrală</td>
+</tr>
+<tr>
+<td>2 felii de piept de curcan slab</td>
+</tr>
+<tr>
+<td>1/4 avocado feliat</td>
+</tr>
+<tr>
+<td>1 foaie de salată verde</td>
+</tr>
+<tr>
+<td>1 felie de roșie</td>
+</tr>
+<tr>
+<td>Opțional: muștar Dijon</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Prăjește ușor feliile de pâine integrală dacă preferi.</li>
+<li>Întinde un strat subțire de muștar Dijon pe una dintre feliile de pâine (opțional).</li>
+<li>Așază feliile de piept de curcan pe felia de pâine.</li>
+<li>Adaugă feliile de avocado peste curcan.</li>
+<li>Pune foaia de salată verde și felia de roșie deasupra avocado-ului.</li>
+<li>Acoperă cu cealaltă felie de pâine.</li>
+<li>Taie sandvișul pe jumătate și servește.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 380 kcal · Proteine: 22g · Carbohidrați: 35g · Grăsimi: 18g</p>
+</blockquote>
+<p><em>prânz, pre-antrenament, proteină, sandviș</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Bețișoare de Morcov cu Hummus</h3>
+<p>⏱ 5 min  ·  🍽 1 Porții  ·  💪 7g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 morcovi medii, curățați de coajă și tăiați bastonașe</td>
+</tr>
+<tr>
+<td>1/4 cană hummus</td>
+</tr>
+<tr>
+<td>Un praf de paprika (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Taie morcovii curățați de coajă în bastonașe subțiri și uniforme.</li>
+<li>Așază bastonașele de morcov pe o farfurie sau un recipient.</li>
+<li>Servește hummusul într-un bol mic lângă bastonașele de morcov.</li>
+<li>Dacă dorești, presară puțină paprika peste hummus pentru o notă de gust și culoare.</li>
+<li>Înmoaie-le și bucură-te.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 180 kcal · Proteine: 7g · Carbohidrați: 25g · Grăsimi: 6g</p>
+</blockquote>
+<p><em>gustare, pre-antrenament, legumă, vegan</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_11_energie_rapid_cu_carbohidra_i">Energie Rapidă cu Carbohidrați</h1>
+
+<div class="pagebreak"></div>
+
+
+<h3>Ovăz Energizant cu Fructe și Semințe</h3>
+<p>⏱ 10 min · 🍽 1 Porții · 💪 15g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1/2 cană fulgi de ovăz</td>
+</tr>
+<tr>
+<td>1 cană lapte de migdale neîndulcit</td>
+</tr>
+<tr>
+<td>1/2 banană feliată</td>
+</tr>
+<tr>
+<td>1/4 cană fructe de pădure (căpșuni, afine)</td>
+</tr>
+<tr>
+<td>1 lingură semințe de chia</td>
+</tr>
+<tr>
+<td>1 lingură semințe de in</td>
+</tr>
+<tr>
+<td>1 linguriță miere (opțional)</td>
+</tr>
+<tr>
+<td>Un vârf de cuțit scorțișoară</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Combinați ovăzul și laptele de migdale într-un bol.</li>
+<li>Lăsați să stea timp de cel puțin 5 minute pentru ca ovăzul să se înmoaie.</li>
+<li>Adăugați feliile de banană și fructele de pădure.</li>
+<li>Presărați semințele de chia și in deasupra.</li>
+<li>Dacă doriți, îndulciți cu o linguriță de miere.</li>
+<li>Finalizați cu un vârf de cuțit de scorțișoară.</li>
+<li>Amestecați ușor și savurați.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 350 kcal · Proteine: 15g · Carbohidrați: 50g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>mic dejun, vegan, fără gluten, rapid</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Smoothie Verde de Energie Rapidă</h3>
+<p>⏱ 5 min · 🍽 1 Porție · 💪 12g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană de spanac proaspăt</td>
+</tr>
+<tr>
+<td>1/2 măr verde tăiat bucăți</td>
+</tr>
+<tr>
+<td>1/2 pară tăiată bucăți</td>
+</tr>
+<tr>
+<td>1/2 banană</td>
+</tr>
+<tr>
+<td>1/2 cană de apă de cocos</td>
+</tr>
+<tr>
+<td>1 lingură de pudră proteică (opțional, aromă neutră)</td>
+</tr>
+<tr>
+<td>Un strop de suc de lămâie</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune spanacul în blender.</li>
+<li>Adaugă mărul verde, para și banana.</li>
+<li>Toarnă apa de cocos.</li>
+<li>Dacă folosești pudră proteică, adaug-o acum.</li>
+<li>Stoarce un strop de suc de lămâie pentru a amplifica aroma.</li>
+<li>Amestecă până obții o consistență fină și omogenă.</li>
+<li>Servește imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 280 kcal · Proteine: 12g · Carbohidrați: 45g · Grăsimi: 5g</p>
+</blockquote>
+<p><em>smoothie, vegan, energizant, răcoritor</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Tostade Integrale cu Avocado și Ou</h3>
+<p>⏱ 10 min · 🍽 1 Porție · 💪 20g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 felii de pâine integrală</td>
+</tr>
+<tr>
+<td>1/2 avocado copt</td>
+</tr>
+<tr>
+<td>1 ou</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+<tr>
+<td>Fulgi de ardei roșu (opțional)</td>
+</tr>
+<tr>
+<td>Un strop de ulei de măsline</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Prăjește feliile de pâine integrală până devin aurii.</li>
+<li>Într-un bol mic, zdrobește avocado cu o furculiță.</li>
+<li>Condimentează avocado zdrobit cu sare și piper.</li>
+<li>Întinde avocado pe tostade.</li>
+<li>Gătește oul după preferință (poșat, prăjit sau omletă) cu un strop de ulei de măsline.</li>
+<li>Așază oul gătit deasupra tostadelor cu avocado.</li>
+<li>Presară fulgi de ardei roșu dacă dorești.</li>
+<li>Servește imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 380 kcal · Proteine: 20g · Carbohidrați: 30g · Grăsimi: 20g</p>
+</blockquote>
+<p><em>mic dejun, sănătos, proteine, rapid</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Iaurt Grecesc cu Granolă și Miere</h3>
+<p>⏱ 3 min · 🍽 1 Porții · 💪 25g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană de iaurt grecesc simplu degresat</td>
+</tr>
+<tr>
+<td>1/2 cană de granola de casă sau cumpărată</td>
+</tr>
+<tr>
+<td>1 lingură de miere</td>
+</tr>
+<tr>
+<td>1/4 cană de fructe de pădure proaspete</td>
+</tr>
+<tr>
+<td>Un pumn de migdale feliate</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune iaurtul grecesc într-un bol.</li>
+<li>Presară granola deasupra iaurtului.</li>
+<li>Stropește mierea generos.</li>
+<li>Adaugă fructele de pădure proaspete.</li>
+<li>Decorează cu migdalele feliate.</li>
+<li>Servește și bucură-te de acest desert sau mic dejun rapid și nutritiv.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 320 kcal · Proteine: 25g · Carbohidrați: 35g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>mic dejun, desert, proteine, rapid</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Smoothie de Banană, Cacao și Unt de Arahide</h3>
+<p>⏱ 5 min · 🍽 1 Porții · 💪 18g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 banană coaptă congelată</td>
+</tr>
+<tr>
+<td>1 lingură de pudră de cacao neîndulcită</td>
+</tr>
+<tr>
+<td>2 linguri de unt de arahide natural</td>
+</tr>
+<tr>
+<td>1 cană de lapte de migdale neîndulcit</td>
+</tr>
+<tr>
+<td>1/2 linguriță extract de vanilie</td>
+</tr>
+<tr>
+<td>Opțional: cuburi de gheață pentru o textură mai rece</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune banana congelată în blender.</li>
+<li>Adaugă pudra de cacao și untul de arahide.</li>
+<li>Toarnă laptele de migdale.</li>
+<li>Adaugă extractul de vanilie.</li>
+<li>Dacă dorești o consistență mai rece, adaugă câteva cuburi de gheață.</li>
+<li>Amestecă până obții o textură cremoasă și omogenă.</li>
+<li>Servește imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 400 kcal · Proteine: 18g · Carbohidrați: 55g · Grăsimi: 15g</p>
+</blockquote>
+<p><em>smoothie, vegan, energizant, post-antrenament</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Rulouri de Tortilla Integral cu Curcan și Legume</h3>
+<p>⏱ 15 min  ·  🍽 2 Porții  ·  💪 25g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 tortillas integrale</td>
+</tr>
+<tr>
+<td>100g piept de curcan feliat</td>
+</tr>
+<tr>
+<td>1/2 cană salată verde tocată</td>
+</tr>
+<tr>
+<td>1/4 cană morcov ras</td>
+</tr>
+<tr>
+<td>1/4 cană ardei roșu tocat</td>
+</tr>
+<tr>
+<td>2 linguri de hummus</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Întindeți tortillas integrale pe o suprafață curată.</li>
+<li>Întindeți un strat subțire de hummus pe fiecare tortilla.</li>
+<li>Așezați salata verde tocată în centrul fiecărei tortilla.</li>
+<li>Adăugați morcovul ras și ardeiul roșu tocat.</li>
+<li>Distribuiți feliile de piept de curcan peste legume.</li>
+<li>Condimentați cu sare și piper.</li>
+<li>Rulați strâns tortillas, îndoind marginile spre interior pentru a preveni ieșirea umpluturii.</li>
+<li>Tăiați pe jumătate dacă doriți și serviți.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 350 kcal · Proteine: 25g · Carbohidrați: 30g · Grăsimi: 15g</p>
+</blockquote>
+<p><em>prânz, cină, sănătos, proteină</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Salată de Quinoa și Năut cu Dressing de Lămâie</h3>
+<p>⏱ 20 min  ·  🍽 2 Porții  ·  💪 18g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană quinoa fiartă</td>
+</tr>
+<tr>
+<td>1 conservă (400g) năut, clătit și scurs</td>
+</tr>
+<tr>
+<td>1 castravete cubulețe</td>
+</tr>
+<tr>
+<td>1 ardei gras galben cubulețe</td>
+</tr>
+<tr>
+<td>1/4 cană ceapă roșie tocată mărunt</td>
+</tr>
+<tr>
+<td>Pătrunjel proaspăt tocat după gust</td>
+</tr>
+<tr>
+<td>Pentru dressing: 3 linguri ulei de măsline extravirgin, 2 linguri suc de lămâie, sare și piper după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol mare, combinați quinoa fiartă, năutul, castravetele, ardeiul gras galben și ceapa roșie.</li>
+<li>Adăugați pătrunjelul proaspăt tocat.</li>
+<li>Într-un bol mic, bateți uleiul de măsline, sucul de lămâie, sarea și piperul pentru a face dressingul.</li>
+<li>Turnați dressingul peste salată.</li>
+<li>Amestecați toate ingredientele ușor până când sunt bine combinate.</li>
+<li>Lăsați să stea timp de cel puțin 10 minute pentru ca aromele să se amestece.</li>
+<li>Serviți ca fel principal sau garnitură.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 420 kcal · Proteine: 18g · Carbohidrați: 55g · Grăsimi: 18g</p>
+</blockquote>
+<p><em>vegetarian, vegan, salată, sănătos</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Smoothie cu Fructe de Pădure și Ovăz</h3>
+<p>⏱ 5 min  ·  🍽 1 Porții  ·  💪 10g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană fructe de pădure congelate</td>
+</tr>
+<tr>
+<td>1/4 cană ovăz crud</td>
+</tr>
+<tr>
+<td>1 cană lapte de migdale sau apă</td>
+</tr>
+<tr>
+<td>1 lingură semințe de cânepă</td>
+</tr>
+<tr>
+<td>1 linguriță extract de vanilie</td>
+</tr>
+<tr>
+<td>Opțional: un praf de îndulcitor natural</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune fructele de pădure congelate în blender.</li>
+<li>Adaugă ovăzul crud și laptele de migdale (sau apă).</li>
+<li>Adaugă semințele de cânepă și extractul de vanilie.</li>
+<li>Dacă dorești o notă dulce, adaugă un îndulcitor natural.</li>
+<li>Amestecă la blender până obții o consistență fină și omogenă.</li>
+<li>Toarnă într-un pahar și servește imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 300 kcal · Proteine: 10g · Carbohidrați: 45g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>smoothie, vegan, rapid, energie</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Budincă de Chia cu Mango și Cocos</h3>
+<p>⏱ 10 min  ·  🍽 1 Porție  ·  💪 8g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3 linguri de semințe de chia</td>
+</tr>
+<tr>
+<td>1 cană de lapte de cocos fără zahăr</td>
+</tr>
+<tr>
+<td>1 lingură de sirop de arțar</td>
+</tr>
+<tr>
+<td>1/2 mango tăiat cubulețe</td>
+</tr>
+<tr>
+<td>Cocos ras fără zahăr pentru decor</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, amestecați semințele de chia cu laptele de cocos și siropul de arțar.</li>
+<li>Amestecați bine pentru a evita formarea cocoloașelor.</li>
+<li>Lăsați să stea timp de aproximativ 5 minute și amestecați din nou.</li>
+<li>Acoperiți bolul și dați la frigider pentru cel puțin 2 ore, sau de preferință peste noapte, până când se îngroașă.</li>
+<li>Când serviți, puneți budinca de chia într-un pahar sau bol.</li>
+<li>Acoperiți cu cubulețe de mango proaspăt.</li>
+<li>Presărați cocos ras deasupra.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 350 kcal · Proteine: 8g · Carbohidrați: 40g · Grăsimi: 20g</p>
+</blockquote>
+<p><em>mic dejun, desert, vegan, fără gluten</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Batoane Energetice de Ovăz și Curmale Făcute în Casă</h3>
+<p>⏱ 15 min  ·  🍽 8 Porții  ·  💪 5g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană de curmale fără sâmburi</td>
+</tr>
+<tr>
+<td>1 cană de fulgi de ovăz</td>
+</tr>
+<tr>
+<td>1/2 cană de nuci sau migdale</td>
+</tr>
+<tr>
+<td>2 linguri de semințe de floarea-soarelui</td>
+</tr>
+<tr>
+<td>1 lingură de semințe de chia</td>
+</tr>
+<tr>
+<td>1 linguriță de extract de vanilie</td>
+</tr>
+<tr>
+<td>Un praf de sare</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Procesează curmalele într-un robot de bucătărie până obții o pastă lipicioasă.</li>
+<li>Adaugă ovăzul, nucile, semințele de floarea-soarelui, semințele de chia, extractul de vanilie și sarea în robotul de bucătărie.</li>
+<li>Procesează până când amestecul este bine combinat și lipicios.</li>
+<li>Dacă amestecul este prea uscat, adaugă o lingură de apă, pe rând.</li>
+<li>Presează amestecul uniform într-o tavă pătrată sau dreptunghiulară tapetată cu hârtie de copt.</li>
+<li>Refrigerează cel puțin 30 de minute pentru a se întări.</li>
+<li>Taie în batoane și păstrează într-un recipient ermetic la frigider.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 200 kcal · Proteine: 5g · Carbohidrați: 35g · Grăsimi: 8g</p>
+</blockquote>
+<p><em>gustare, vegan, energie, fără coacere</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_12_gust_ri_pre_antrenament">Gustări Pre-Antrenament</h1>
+
+<div class="pagebreak"></div>
+
+
+<h3>Smoothie Energizant de Banană și Ovăz</h3>
+<p>⏱ 5 min · 🍽 1 Porție · 💪 15g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 banană coaptă</td>
+</tr>
+<tr>
+<td>1/2 cană fulgi de ovăz cruzi</td>
+</tr>
+<tr>
+<td>1 cană lapte de migdale neîndulcit</td>
+</tr>
+<tr>
+<td>1 lingură unt de arahide natural</td>
+</tr>
+<tr>
+<td>1 linguriță semințe de chia</td>
+</tr>
+<tr>
+<td>Un praf de scorțișoară</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune toate ingredientele într-un blender.</li>
+<li>Procesează până obții o consistență fină.</li>
+<li>Dacă preferi mai gros, adaugă mai mult ovăz.</li>
+<li>Dacă preferi mai lichid, adaugă mai mult lapte.</li>
+<li>Toarnă într-un pahar și consumă imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 350 kcal · Proteine: 15g · Carbohidrați: 45g · Grăsimi: 12g</p>
+</blockquote>
+<p><em>vegan, rapid, mic dejun</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Turtițe din Orez Integral cu Avocado și Ou</h3>
+<p>⏱ 10 min · 🍽 2 Porții · 💪 12g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 turtițe din orez integral</td>
+</tr>
+<tr>
+<td>1/2 avocado copt</td>
+</tr>
+<tr>
+<td>2 ouă fierte tari</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+<tr>
+<td>Câteva picături de suc de lămâie</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Unge fiecare turtiță de orez cu un strat subțire de avocado pasat.</li>
+<li>Taie ouăle fierte rondele și așază-le peste avocado.</li>
+<li>Condimentează cu sare și piper.</li>
+<li>Stropește cu câteva picături de suc de lămâie.</li>
+<li>Servește imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 280 kcal · Proteine: 12g · Carbohidrați: 25g · Grăsimi: 15g</p>
+</blockquote>
+<p><em>sănătos, proteină, ușor</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Iaurt Grecesc cu Fructe de Pădure și Nuci</h3>
+<p>⏱ 3 min · 🍽 1 Porție · 💪 20g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană iaurt grecesc natural neîndulcit</td>
+</tr>
+<tr>
+<td>1/2 cană amestec de fructe de pădure (căpșuni, afine, zmeură)</td>
+</tr>
+<tr>
+<td>1/4 cană nuci tocate</td>
+</tr>
+<tr>
+<td>1 lingură miere (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune iaurtul grecesc într-un bol.</li>
+<li>Adaugă fructele de pădure proaspete deasupra.</li>
+<li>Presară nucile tocate.</li>
+<li>Dacă dorești dulceață, stropește cu miere.</li>
+<li>Bucură-te ca o gustare rapidă și hrănitoare.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 290 kcal · Proteine: 20g · Carbohidrați: 20g · Grăsimi: 15g</p>
+</blockquote>
+<p><em>proteine, antioxidanți, ușor</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Rulouri de Curcan și Brânză în Frunze de Salată</h3>
+<p>⏱ 7 min  ·  🍽 2 Porții  ·  💪 18g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 frunze mari de salată romană</td>
+</tr>
+<tr>
+<td>8 felii subțiri de piept de curcan</td>
+</tr>
+<tr>
+<td>4 felii de brânză cu conținut scăzut de grăsime (ex. mozzarella)</td>
+</tr>
+<tr>
+<td>1 lingură muștar Dijon</td>
+</tr>
+<tr>
+<td>Opțional: felii subțiri de castravete</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Spală și usucă bine frunzele de salată.</li>
+<li>Unge un strat subțire de muștar Dijon pe fiecare frunză.</li>
+<li>Așază două felii de curcan peste muștar.</li>
+<li>Adaugă o felie de brânză deasupra curcanului.</li>
+<li>Dacă folosești castravete, așază-l deasupra brânzei.</li>
+<li>Rulează cu grijă fiecare frunză de salată pentru a forma rulourile.</li>
+<li>Taie pe jumătate dacă preferi.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 220 kcal · Proteine: 18g · Carbohidrați: 8g · Grăsimi: 12g</p>
+</blockquote>
+<p><em>low carb, proteine, răcoritor</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Măr cu unt de migdale și scorțișoară</h3>
+<p>⏱ 2 min · 🍽 1 Porție · 💪 7g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 măr mediu</td>
+</tr>
+<tr>
+<td>2 linguri de unt de migdale natural</td>
+</tr>
+<tr>
+<td>1/2 linguriță scorțișoară pudră</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Spală mărul și taie-l felii.</li>
+<li>Îndepărtează cotorul fiecărei felii.</li>
+<li>Unge fiecare felie de măr cu unt de migdale.</li>
+<li>Presară generos cu scorțișoară.</li>
+<li>Consumă imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 250 kcal · Proteine: 7g · Carbohidrați: 28g · Grăsimi: 16g</p>
+</blockquote>
+<p><em>fructe, fibre, simplu</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Hummus cu Bețișoare de Legume Crocante</h3>
+<p>⏱ 8 min · 🍽 2 Porții · 💪 8g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1/2 cană de hummus de casă sau cumpărat</td>
+</tr>
+<tr>
+<td>1 morcov mediu tăiat bastonașe</td>
+</tr>
+<tr>
+<td>1 tulpină de țelină tăiată bastonașe</td>
+</tr>
+<tr>
+<td>1/2 ardei gras roșu tăiat fâșii</td>
+</tr>
+<tr>
+<td>Opțional: câteva semințe de susan pentru decorare</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Serviți hummusul într-un bol mic.</li>
+<li>Aranjați bastonașele de morcov, țelină și ardei gras roșu în jurul hummusului.</li>
+<li>Dacă doriți, decorați hummusul cu semințe de susan.</li>
+<li>Folosiți legumele pentru a înmuia în hummus.</li>
+<li>O gustare ușoară și bogată în fibre.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 200 kcal · Proteine: 8g · Carbohidrați: 25g · Grăsimi: 8g</p>
+</blockquote>
+<p><em>vegan, fibre, dip</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Biscuiți cu Ovăz și Banane Umpluți cu Unt de Arahide</h3>
+<p>⏱ 15 min · 🍽 4 Porții · 💪 5g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 banană coaptă, zdrobită</td>
+</tr>
+<tr>
+<td>1 cană de ovăz măcinat (făină de ovăz)</td>
+</tr>
+<tr>
+<td>2 linguri de unt de arahide</td>
+</tr>
+<tr>
+<td>1/2 linguriță de extract de vanilie</td>
+</tr>
+<tr>
+<td>Un praf de sare</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălzește cuptorul la 180°C (350°F).</li>
+<li>Amestecă banana zdrobită, ovăzul, vanilia și sarea într-un bol.</li>
+<li>Formează bile mici din aluat.</li>
+<li>Fă o adâncitură în centrul fiecărei bile și umple-o cu puțin unt de arahide.</li>
+<li>Închide aluatul în jurul umpluturii.</li>
+<li>Așază biscuiții pe o tavă de copt tapetată cu hârtie de copt.</li>
+<li>Coace timp de 10-12 minute, sau până devin ușor aurii.</li>
+<li>Lasă-i să se răcească complet înainte de a-i consuma.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 150 kcal · Proteine: 5g · Carbohidrați: 20g · Grăsimi: 6g</p>
+</blockquote>
+<p><em>de casă, gustare dulce, energie</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Tostă integrală cu ou poșat și spanac</h3>
+<p>⏱ 12 min · 🍽 1 Porții · 💪 15g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 felie de pâine integrală</td>
+</tr>
+<tr>
+<td>1 ou</td>
+</tr>
+<tr>
+<td>1 cană de spanac proaspăt</td>
+</tr>
+<tr>
+<td>1 linguriță de ulei de măsline</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+<tr>
+<td>Opțional: fulgi de ardei iute</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Prăjește felia de pâine integrală.</li>
+<li>Între timp, încinge uleiul de măsline într-o tigaie la foc mediu.</li>
+<li>Călește spanacul până se înmoaie.</li>
+<li>Fierbe oul poșat după preferință.</li>
+<li>Pune spanacul pe tostă.</li>
+<li>Adaugă oul poșat deasupra.</li>
+<li>Condimentează cu sare, piper și fulgi de ardei iute, dacă dorești.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații nutriționale:</strong> 260 kcal · Proteine: 15g · Carbohidrați: 22g · Grăsimi: 12g</p>
+</blockquote>
+<p><em>proteine, fibre, mic dejun</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Edamame la Abur cu Sare de Mare</h3>
+<p>⏱ 6 min  ·  🍽 1 Porții  ·  💪 9g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană edamame congelat</td>
+</tr>
+<tr>
+<td>Apă pentru gătit la abur</td>
+</tr>
+<tr>
+<td>Sare de mare grunjoasă după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune edamamele congelate într-un coș de abur.</li>
+<li>Gătește la abur timp de 5-7 minute, sau până când este fraged, dar crocant.</li>
+<li>Scurge apa.</li>
+<li>Presară sare de mare grunjoasă.</li>
+<li>Servește cald ca o gustare sărată și bogată în proteine.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 120 kcal · Proteine: 9g · Carbohidrați: 10g · Grăsimi: 5g</p>
+</blockquote>
+<p><em>vegan, proteine, rapid</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Bol de Ovăz Peste Noapte cu Semințe de Chia și Fructe</h3>
+<p>⏱ 5 min  ·  🍽 1 Porții  ·  💪 10g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1/2 cană ovăz fulgi</td>
+</tr>
+<tr>
+<td>1 lingură semințe de chia</td>
+</tr>
+<tr>
+<td>1 cană lapte de migdale neîndulcit</td>
+</tr>
+<tr>
+<td>1/4 cană fructe tăiate cubulețe (ex. mango, ananas)</td>
+</tr>
+<tr>
+<td>Opțional: 1 linguriță sirop de arțar</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un borcan sau recipient, combină ovăzul și semințele de chia.</li>
+<li>Toarnă laptele de migdale și amestecă bine.</li>
+<li>Dacă folosești sirop de arțar, adaugă-l și amestecă.</li>
+<li>Acoperă și dă la frigider pentru cel puțin 4 ore sau peste noapte.</li>
+<li>Dimineața, amestecă și adaugă fructele tăiate cubulețe.</li>
+<li>Servește rece.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 300 kcal · Proteine: 10g · Carbohidrați: 40g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>vegan, pregătire în avans, mic dejun</em></p>
+
+<div class="pagebreak"></div>
+
+
+</div>
+
+</body>
+</html>

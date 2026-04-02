@@ -1,0 +1,19 @@
+{
+  "productName": "Plano Marmitinhas Inteligentes",
+  "language": "Español",
+  "outputDir": "src/data/freezer_bonos/generated/marmitinhas",
+  "generateImages": false,
+  "blocks": [
+    {
+      "name": "Marmitinhas Inteligentes",
+      "sections": [
+        "Semana 1 — Cardápio Clássico",
+        "Semana 2 — Cardápio Low Carb",
+        "Semana 3 — Cardápio Proteico",
+        "Semana 4 — Cardápio Variado",
+        "Receitas Extras"
+      ],
+      "recipesPerSection": 10
+    }
+  ]
+}

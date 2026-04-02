@@ -1,0 +1,15 @@
+{
+  "title": "OVLÁDNI DIGITÁLNÍ ROZPTÝLENÍ",
+  "subtitle": "Získ zpět svůj fokus a přestaň ztrácet hodiny v digitálním hluku",
+  "tipo": "bono",
+  "theme": "moderno",
+  "language": "Czech",
+  "author": "Martin Dvořák",
+  "audience": "Personas que se distraen constantemente con el celular y las redes sociales mientras intentan ser productivos.",
+  "tone": "Directo, práctico, sin relleno. Cada página debe aportar valor accionable.",
+  "target": {
+    "pages": 100,
+    "wordCount": 30000,
+    "chapters": 8
+  }
+}

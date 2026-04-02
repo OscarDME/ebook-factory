@@ -1,0 +1,19 @@
+{
+  "productName": "Guía de Snacks Saludables y Económicos",
+  "language": "Español",
+  "outputDir": "src/data/fit_bonos/generated/snacks",
+  "generateImages": false,
+  "blocks": [
+    {
+      "name": "Snacks Saludables y Económicos",
+      "sections": [
+        "Snacks Dulces de Menos de $1",
+        "Snacks Salados de Menos de $1",
+        "Snacks Proteicos para la Oficina",
+        "Snacks Pre-Entrenamiento Rápidos",
+        "Snacks Nocturnos sin Culpa"
+      ],
+      "recipesPerSection": 10
+    }
+  ]
+}

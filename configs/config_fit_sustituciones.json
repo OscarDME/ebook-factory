@@ -1,0 +1,49 @@
+{
+  "productName": "Lista Inteligente de Sustituciones",
+  "language": "Español",
+  "outputDir": "src/data/fit_bonos/generated/sustituciones",
+  "generateImages": false,
+  "isGuide": true,
+  "chapters": [
+    {
+      "title": "Sustituciones de Proteínas",
+      "sections": [
+        "Tabla completa: si no tienes pollo, usa... (20+ opciones)",
+        "Alternativas vegetales: legumbres, tofu, tempeh, seitán",
+        "Proteínas económicas que rinden igual que las caras"
+      ]
+    },
+    {
+      "title": "Sustituciones de Carbohidratos",
+      "sections": [
+        "Arroz blanco → quinoa, cuscús, bulgur, arroz integral",
+        "Pan → tortillas, wraps, lechuga, pan de avena casero",
+        "Pasta → fideos de calabacín, pasta integral, pasta de legumbres"
+      ]
+    },
+    {
+      "title": "Sustituciones de Grasas y Aceites",
+      "sections": [
+        "Aceite de oliva → aceite de coco, aguacate, ghee",
+        "Mantequilla → puré de plátano, yogur griego, applesauce",
+        "Frutos secos: tabla de intercambio por valor nutricional"
+      ]
+    },
+    {
+      "title": "Sustituciones de Lácteos y Huevos",
+      "sections": [
+        "Leche → bebidas vegetales (cuál elegir para cada receta)",
+        "Yogur → alternativas veganas y opciones caseras",
+        "Huevos → semillas de chía, lino, banana, tofu sedoso"
+      ]
+    },
+    {
+      "title": "Tabla Maestra de Sustituciones Rápidas",
+      "sections": [
+        "Las 50 sustituciones más útiles en una sola tabla",
+        "Sustituciones por alergia: gluten, lácteos, frutos secos, soya",
+        "Sustituciones por presupuesto: opciones baratas que funcionan igual"
+      ]
+    }
+  ]
+}

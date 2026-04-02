@@ -1,0 +1,152 @@
+/* ============================= */
+/* HIGH-TICKET COACHING PREMIUM */
+/* ============================= */
+
+@page { margin: 1.8cm; }
+
+:root{
+  --ink: #0b0f19;
+  --muted: #4b5563;
+  --line: rgba(15, 23, 42, 0.12);
+  --soft: rgba(15, 23, 42, 0.04);
+  --accent: #111827;
+  --accent2: #7c3aed; /* sutil, elegante */
+}
+
+body{
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 16.5px;
+  line-height: 1.8;
+  color: var(--ink);
+}
+
+.book{
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+/* Portada: más “lujo” */
+h1:first-of-type{
+  text-align: left;
+  font-size: 52px;
+  letter-spacing: -0.03em;
+  margin: 70px 0 8px 0;
+}
+
+h2:first-of-type{
+  text-align: left;
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--muted);
+  margin: 0 0 30px 0;
+}
+
+img[src*="cover"]{
+  width: 100%;
+  border-radius: 22px;
+  margin: 20px 0 0 0;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.08);
+}
+
+/* Saltos de página */
+.pagebreak{
+  break-before: page;
+  page-break-before: always;
+}
+
+/* Capítulos: headline fuerte */
+h1{
+  font-size: 38px;
+  letter-spacing: -0.025em;
+  margin: 18px 0 10px 0;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+}
+
+h2{
+  font-size: 24px;
+  margin: 34px 0 10px 0;
+  letter-spacing: -0.01em;
+}
+
+h3{
+  font-size: 19px;
+  margin: 26px 0 10px 0;
+}
+
+/* Texto */
+p{
+  margin: 0 0 15px 0;
+  text-align: justify;
+}
+
+strong{ font-weight: 650; }
+
+/* Separadores: más premium */
+hr{
+  border: none;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(0,0,0,0.15), transparent);
+  margin: 52px 0;
+}
+
+/* Imágenes */
+img{
+  max-width: 100%;
+  page-break-inside: avoid;
+}
+
+img[src*="banner"]{
+  width: 100%;
+  border-radius: 20px;
+  margin: 16px 0 26px 0;
+  box-shadow: 0 14px 30px rgba(0,0,0,0.07);
+}
+
+img[src*="diagram"]{
+  width: 86%;
+  display: block;
+  margin: 22px auto 26px auto;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  background: white;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.06);
+}
+
+/* Listas */
+ul, ol{
+  margin: 0 0 18px 24px;
+}
+
+li{ margin: 7px 0; }
+
+/* Callouts premium
+   Usa blockquote en el contenido si quieres “caja pro” sin tocar tu parser. */
+blockquote{
+  background: white;
+  border: 1px solid var(--line);
+  border-left: 6px solid var(--accent2);
+  border-radius: 18px;
+  padding: 16px 18px;
+  margin: 22px 0;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.05);
+}
+
+/* Ejercicio / Checklist como “framework blocks”
+   Si tu contenido pone H3 antes de una lista, esto lo convierte en bloque premium. */
+h3:has(+ ol),
+h3:has(+ ul){
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 16px 18px;
+  box-shadow: 0 10px 22px rgba(0,0,0,0.04);
+}
+
+/* Detalle visual para bullets */
+ul li::marker{
+  color: var(--accent2);
+}
+
+/* Evitar cortes feos */
+h1, h2, h3{ page-break-after: avoid; }

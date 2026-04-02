@@ -1,0 +1,16 @@
+{
+  "title": "TALIANSKY VIANOČNÝ CHLIEB",
+  "subtitle": "Tradičný sviatočný chlieb — ľahký, chutný a bezlepkový",
+  "tipo": "recetario_bono",
+  "theme": "recetario",
+  "language": "Slovak",
+  "author": "Martina Nováková",
+  "audience": "Familias que celebran las fiestas y quieren hacer panettone, stollen y pan dulce sin gluten.",
+  "tone": "Festivo, nostálgico, con toque italiano. Recetas que transmiten tradición.",
+  "target": {
+    "pages": 45,
+    "wordCount": 14000,
+    "recipes": 20
+  },
+  "imageStyle": "professional food photography, christmas bakery, warm golden lighting, festive, rustic table, no text"
+}

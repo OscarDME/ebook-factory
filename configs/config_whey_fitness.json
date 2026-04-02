@@ -1,0 +1,118 @@
+{
+  "productName": "500 Recetas Fitness con Proteína Whey",
+  "language": "Español",
+  "outputDir": "src/data/whey_fitness/generated",
+  "generateImages": false,
+  "blocks": [
+    {
+      "name": "Desayunos Proteicos",
+      "sections": [
+        "Pancakes y Waffles con Whey",
+        "Avenas y Porridges Proteicos",
+        "Smoothie Bowls Fitness",
+        "Tortillas y Huevos con Whey",
+        "Tostadas y Wraps Proteicos"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Batidos y Smoothies",
+      "sections": [
+        "Batidos de Frutas con Whey",
+        "Batidos Verdes Proteicos",
+        "Batidos de Chocolate y Café",
+        "Smoothies Tropicales",
+        "Batidos Post-Entrenamiento"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Snacks y Barras Proteicas",
+      "sections": [
+        "Barras Energéticas Caseras",
+        "Bolitas Proteicas",
+        "Galletas Fitness",
+        "Muffins con Whey",
+        "Snacks Salados Proteicos"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Postres Fitness",
+      "sections": [
+        "Helados Proteicos",
+        "Mousses y Pudines con Whey",
+        "Brownies y Tortas Fitness",
+        "Cheesecakes Proteicos",
+        "Postres sin Horno"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Comidas Principales con Whey",
+      "sections": [
+        "Pastas Proteicas",
+        "Sopas y Cremas con Whey",
+        "Bowl Proteicos Completos",
+        "Wraps y Sandwiches Fitness",
+        "Pizzas y Bases Proteicas"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Panadería Proteica",
+      "sections": [
+        "Pan con Whey",
+        "Bagels y Rolls Proteicos",
+        "Tortillas Proteicas",
+        "Pan de Banana Fitness",
+        "Focaccias y Panes Planos"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Bebidas Calientes Proteicas",
+      "sections": [
+        "Cafés con Whey",
+        "Chocolates Calientes Fitness",
+        "Lattes Proteicos",
+        "Tés con Whey",
+        "Bebidas Especiales"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Recetas para Ganar Masa",
+      "sections": [
+        "Comidas Hipercalóricas Saludables",
+        "Batidos para Volumen",
+        "Snacks de Alta Proteína",
+        "Bowls para Masa Muscular",
+        "Recetas con Doble Whey"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Recetas para Definición",
+      "sections": [
+        "Comidas Bajas en Calorías",
+        "Snacks de Menos de 100 kcal",
+        "Postres Light con Whey",
+        "Ensaladas Proteicas",
+        "Cenas Ligeras Fitness"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Recetas Rápidas (Menos de 10 min)",
+      "sections": [
+        "Batidos Express",
+        "Snacks en 5 Minutos",
+        "Desayunos Rápidos",
+        "Postres Instantáneos",
+        "Comidas de Emergencia Fitness"
+      ],
+      "recipesPerSection": 10
+    }
+  ]
+}

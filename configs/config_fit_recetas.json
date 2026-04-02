@@ -1,0 +1,118 @@
+{
+  "productName": "500 Recetas Fitness Prácticas y Económicas",
+  "language": "Español",
+  "outputDir": "src/data/fit_recetas/generated",
+  "generateImages": false,
+  "blocks": [
+    {
+      "name": "Desayunos para Pérdida de Peso",
+      "sections": [
+        "Desayunos Bajos en Calorías",
+        "Smoothies Quema Grasa",
+        "Avenas y Porridges Light",
+        "Tortillas y Huevos Fit",
+        "Tostadas Ligeras"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Desayunos para Ganar Masa",
+      "sections": [
+        "Desayunos Hipercalóricos Saludables",
+        "Batidos de Alto Contenido Proteico",
+        "Pancakes y Waffles Proteicos",
+        "Bowls Energéticos",
+        "Desayunos con Avena y Proteína"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Almuerzos para Pérdida de Peso",
+      "sections": [
+        "Ensaladas Completas Bajas en Calorías",
+        "Sopas y Cremas Light",
+        "Wraps y Sandwiches Ligeros",
+        "Bowls de Verduras y Proteína",
+        "Platos con Pollo y Pavo Light"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Almuerzos para Ganar Masa",
+      "sections": [
+        "Platos con Arroz y Pollo",
+        "Pastas Proteicas",
+        "Carnes con Acompañamientos Calóricos",
+        "Legumbres y Granos Energéticos",
+        "Bowls Completos de Volumen"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Cenas para Pérdida de Peso",
+      "sections": [
+        "Cenas de Menos de 300 Calorías",
+        "Sopas Ligeras Nocturnas",
+        "Ensaladas Tibias para Cenar",
+        "Pescados y Mariscos Light",
+        "Vegetales Gratinados Fit"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Cenas para Ganar Masa",
+      "sections": [
+        "Cenas Calóricas con Proteína",
+        "Pastas Nocturnas Proteicas",
+        "Carnes Rojas y Guisos",
+        "Tortillas y Omelettes Cargados",
+        "Cenas Rápidas de Alto Rendimiento"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Snacks y Meriendas Fitness",
+      "sections": [
+        "Snacks de Menos de 100 Calorías",
+        "Snacks Proteicos Rápidos",
+        "Barritas y Bolitas Energéticas",
+        "Dips y Untables Saludables",
+        "Frutas Preparadas con Proteína"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Bebidas y Batidos Fitness",
+      "sections": [
+        "Batidos Pre-Entrenamiento",
+        "Batidos Post-Entrenamiento",
+        "Aguas Saborizadas Detox",
+        "Cafés y Tés Fitness",
+        "Smoothies de Recuperación"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Meal Prep y Batch Cooking",
+      "sections": [
+        "Recetas para Preparar el Domingo",
+        "Comidas que se Congelan Bien",
+        "Proteínas en Batch",
+        "Acompañamientos para Toda la Semana",
+        "Salsas y Aderezos para Guardar"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Recetas Express (Menos de 15 min)",
+      "sections": [
+        "Desayunos en 5 Minutos",
+        "Almuerzos Rápidos de Oficina",
+        "Cenas de Emergencia Fitness",
+        "Snacks Instantáneos",
+        "Batidos en 2 Minutos"
+      ],
+      "recipesPerSection": 10
+    }
+  ]
+}

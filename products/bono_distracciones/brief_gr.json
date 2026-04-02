@@ -1,0 +1,15 @@
+{
+  "title": "ΚΥΡΙΑΡΧΗΣΕ ΤΙΣ ΨΗΦΙΑΚΕΣ ΠΕΡΙΣΠΑΣΕΙΣ",
+  "subtitle": "Ανάκτησε την εστίασή σου και σταμάτα να χάνεις ώρες στον ψηφιακό θόρυβο",
+  "tipo": "bono",
+  "theme": "moderno",
+  "language": "Greek",
+  "author": "Kostas Papadopoulos",
+  "audience": "Personas que se distraen constantemente con el celular y las redes sociales mientras intentan ser productivos.",
+  "tone": "Directo, práctico, sin relleno. Cada página debe aportar valor accionable.",
+  "target": {
+    "pages": 100,
+    "wordCount": 30000,
+    "chapters": 8
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "productName": "Recetas de Licuadora con Whey",
+  "language": "Español",
+  "outputDir": "src/data/whey_licuadora/generated",
+  "generateImages": false,
+  "blocks": [
+    {
+      "name": "Batidos y Smoothies",
+      "sections": [
+        "Batidos de Frutas",
+        "Smoothies Verdes",
+        "Batidos de Chocolate",
+        "Batidos Tropicales"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Sopas y Cremas de Licuadora",
+      "sections": [
+        "Sopas Frías",
+        "Cremas Calientes",
+        "Gazpachos Proteicos",
+        "Sopas Detox"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Masas de Licuadora",
+      "sections": [
+        "Pancakes de Licuadora",
+        "Crepes Proteicos",
+        "Pasteles de Licuadora",
+        "Panes de Licuadora"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Salsas y Dips de Licuadora",
+      "sections": [
+        "Salsas para Pasta",
+        "Dips Proteicos",
+        "Aderezos Fitness",
+        "Hummus con Whey"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Postres de Licuadora",
+      "sections": [
+        "Helados de Licuadora",
+        "Mousses Rápidos",
+        "Pudines de Licuadora",
+        "Postres Congelados"
+      ],
+      "recipesPerSection": 10
+    }
+  ]
+}

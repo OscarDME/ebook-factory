@@ -1,0 +1,24 @@
+{
+  "productName": "Recetas Saladas con Proteína",
+  "language": "Español",
+  "outputDir": "src/data/whey_bonos/generated/savory",
+  "generateImages": false,
+  "blocks": [
+    {
+      "name": "Recetas Saladas con Proteína",
+      "sections": [
+        "Sopas y Cremas Saladas",
+        "Masas y Panes Salados",
+        "Tortillas y Omelettes",
+        "Salsas Proteicas",
+        "Dips y Untables",
+        "Empanadas y Pasteles Salados",
+        "Croquetas y Bolitas",
+        "Quiches y Tartas Saladas",
+        "Guisos Proteicos",
+        "Platos Principales Salados"
+      ],
+      "recipesPerSection": 10
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "productName": "Guía de Planificación Alimentaria con Ensaladas",
+  "language": "Español",
+  "outputDir": "src/data/guia_plan/generated",
+  "generateImages": false,
+  "isGuide": true,
+  "chapters": [
+    {
+      "title": "La Ensalada como Centro de tu Alimentación",
+      "sections": [
+        "Por qué las ensaladas son la comida perfecta para cada día",
+        "Mitos y verdades: ¿puedes vivir comiendo ensaladas?",
+        "Cómo hacer ensaladas que realmente te llenen y satisfagan"
+      ]
+    },
+    {
+      "title": "Nutrición Básica para Armar Ensaladas Completas",
+      "sections": [
+        "Macronutrientes: proteínas, carbohidratos y grasas en tu ensalada",
+        "Calorías por porción: cómo calcular sin obsesionarte",
+        "Ensaladas para cada objetivo: bajar de peso, ganar músculo, mantener"
+      ]
+    },
+    {
+      "title": "Planificación Semanal: 4 Planes Completos",
+      "sections": [
+        "Plan 1: Semana de pérdida de peso (déficit calórico con ensaladas)",
+        "Plan 2: Semana de ganancia muscular (ensaladas hiperproteicas)",
+        "Plan 3: Semana vegetariana/vegana completa",
+        "Plan 4: Semana de variedad internacional"
+      ]
+    },
+    {
+      "title": "Listas de Compras Inteligentes",
+      "sections": [
+        "Lista maestra: los 40 ingredientes que siempre debes tener",
+        "Cómo comprar para toda la semana sin desperdiciar",
+        "Presupuesto semanal: ensaladas gourmet con menos de $30"
+      ]
+    },
+    {
+      "title": "Ensaladas para Cada Momento del Día",
+      "sections": [
+        "Ensaladas para desayuno: sí, existen y son deliciosas",
+        "Ensaladas como almuerzo principal: llenadores y nutritivos",
+        "Ensaladas para la cena: ligeras pero satisfactorias"
+      ]
+    },
+    {
+      "title": "Manteniendo el Hábito: No Abandonar la Ensalada",
+      "sections": [
+        "Cómo no aburrirte: el sistema de rotación de sabores",
+        "Ensaladas para eventos sociales y reuniones",
+        "Tu reto de 30 días: una ensalada diferente cada día"
+      ]
+    }
+  ]
+}

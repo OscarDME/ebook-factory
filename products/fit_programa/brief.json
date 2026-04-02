@@ -1,0 +1,30 @@
+{
+  "title": "Programa de Alimentación Fitness",
+  "subtitle": "Plan Estructurado de Comidas para Organizar tu Semana y Alcanzar tus Objetivos",
+  "author": "",
+  "language": "Español",
+  "theme": "recetario",
+  "tipo": "guia",
+  "tocTitle": "Índice",
+  "target": {
+    "chapters": 6,
+    "wordCount": 15000
+  },
+  "audience": "Personas que van al gimnasio y necesitan un plan de comidas claro",
+  "tone": "Motivador, estructurado, con tablas y planes concretos",
+  "ui": {
+    "prepTime": "Tiempo de preparación",
+    "servings": "Porciones",
+    "protein": "Proteína",
+    "ingredients": "Ingredientes",
+    "instructions": "Instrucciones",
+    "nutrition": "Información Nutricional",
+    "kcal": "kcal",
+    "protein_label": "Proteína",
+    "carbs": "Carbohidratos",
+    "fat": "Grasa",
+    "minutes": "min",
+    "step": "Paso",
+    "tags": "Etiquetas"
+  }
+}

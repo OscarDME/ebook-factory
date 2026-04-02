@@ -1,0 +1,20 @@
+{
+  "name": "ebook-factory",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "run": "node src/main.js products/procrastinators_productivity/brief.json"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@google/genai": "^1.43.0",
+    "dotenv": "^17.3.1",
+    "marked": "^17.0.3",
+    "puppeteer": "^24.37.5",
+    "sharp": "^0.34.5",
+    "zod": "^4.3.6"
+  }
+}

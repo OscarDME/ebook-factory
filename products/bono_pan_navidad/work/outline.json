@@ -1,0 +1,172 @@
+{
+  "bookTitle": "PAN NAVIDEÑO ITALIANO",
+  "subtitle": "Pan festivo tradicional — ligero, sabroso y sin gluten",
+  "chapters": [
+    {
+      "n": 1,
+      "title": "Los Cimientos del Pan de Fiesta Sin Gluten",
+      "description": "Descubre los secretos para crear una base de pan sin gluten que sea ligera, esponjosa y deliciosa, perfecta para las festividades.",
+      "recipes": [
+        {
+          "name": "Mezcla de Harinas Sin Gluten para Panadería",
+          "difficulty": "Fácil",
+          "time": "10 minutos",
+          "servings": 1,
+          "imagePrompt": "A close-up shot of a variety of gluten-free flours (rice flour, almond flour, tapioca starch, potato starch) in individual bowls, with a whisk and a measuring cup on a rustic wooden surface."
+        },
+        {
+          "name": "Fermento Casero Sin Gluten",
+          "difficulty": "Media",
+          "time": "12 horas (reposo)",
+          "servings": 1,
+          "imagePrompt": "A bubbling sourdough starter in a glass jar, with a wooden spoon resting beside it, on a counter with soft, natural light."
+        },
+        {
+          "name": "Leche Vegetal Enriquecida",
+          "difficulty": "Fácil",
+          "time": "5 minutos",
+          "servings": 1,
+          "imagePrompt": "A jug of homemade almond milk, a small bowl of almonds, and a few dates on a clean, white background."
+        }
+      ],
+      "imagePrompt": "A warm and inviting scene of various ingredients for gluten-free bread baking, including bowls of flours, eggs, a whisk, and a rolling pin on a wooden table."
+    },
+    {
+      "n": 2,
+      "title": "Panettone: El Rey de la Mesa Navideña",
+      "description": "Sumérgete en la tradición del Panettone, una joya italiana de miga aireada y sabor sublime, ahora en su versión sin gluten.",
+      "recipes": [
+        {
+          "name": "Panettone Clásico Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "24 horas (incluyendo reposos)",
+          "servings": 1,
+          "imagePrompt": "A tall, golden-brown gluten-free Panettone, dusted with powdered sugar, resting on a festive platter with holly and berries."
+        },
+        {
+          "name": "Panettone de Chocolate y Naranja",
+          "difficulty": "Avanzada",
+          "time": "24 horas (incluyendo reposos)",
+          "servings": 1,
+          "imagePrompt": "A close-up of a sliced gluten-free chocolate orange Panettone, revealing a soft interior with melted chocolate chunks and candied orange peel."
+        },
+        {
+          "name": "Panettone Vegano Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "24 horas (incluyendo reposos)",
+          "servings": 1,
+          "imagePrompt": "A beautifully decorated vegan gluten-free Panettone, adorned with edible flowers and a glaze, on a white linen tablecloth."
+        }
+      ],
+      "imagePrompt": "A festive Italian Christmas table setting featuring a traditional Panettone as the centerpiece, surrounded by festive decorations and twinkling lights."
+    },
+    {
+      "n": 3,
+      "title": "Stollen: El Perfume de las Fiestas Alemanas",
+      "description": "Viaja a Alemania con este Stollen, un pan dulce perfumado con especias, frutas secas y mazapán, reinventado para ser libre de gluten.",
+      "recipes": [
+        {
+          "name": "Stollen Tradicional Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "12 horas (incluyendo reposo)",
+          "servings": 1,
+          "imagePrompt": "A classic German Stollen, dusted with powdered sugar, with a rich marzipan filling peeking out from the center, on a dark, textured background."
+        },
+        {
+          "name": "Stollen de Frutos Rojos y Almendras",
+          "difficulty": "Avanzada",
+          "time": "12 horas (incluyendo reposo)",
+          "servings": 1,
+          "imagePrompt": "A sliced Stollen filled with vibrant red berries and slivered almonds, showcasing a beautiful cross-section on a wooden cutting board."
+        },
+        {
+          "name": "Mini Stollen Individuales",
+          "difficulty": "Avanzada",
+          "time": "10 horas (incluyendo reposo)",
+          "servings": 6,
+          "imagePrompt": "A collection of small, individual gluten-free Stollen rolls, dusted with powdered sugar, arranged artfully on a festive plate."
+        }
+      ],
+      "imagePrompt": "A cozy scene of a German Christmas market stall, with stacks of Stollen, gingerbread, and mulled wine, in a warm, inviting atmosphere."
+    },
+    {
+      "n": 4,
+      "title": "Pan Dulce: Un Abrazo de Sabor Latino",
+      "description": "Celebra la diversidad con nuestro Pan Dulce sin gluten, un tesoro latinoamericano con un glaseado dulce y miga esponjosa.",
+      "recipes": [
+        {
+          "name": "Pan Dulce Básico Sin Gluten",
+          "difficulty": "Media",
+          "time": "6 horas (incluyendo reposo)",
+          "servings": 1,
+          "imagePrompt": "A glossy, topped gluten-free Pan Dulce with a swirl of colorful icing and sprinkles, presented on a bright, cheerful plate."
+        },
+        {
+          "name": "Pan Dulce de Cajeta y Nueces",
+          "difficulty": "Media",
+          "time": "6 horas (incluyendo reposo)",
+          "servings": 1,
+          "imagePrompt": "A cross-section of a gluten-free Pan Dulce filled with creamy cajeta (dulce de leche) and crunchy walnuts, on a white ceramic dish."
+        },
+        {
+          "name": "Pan Dulce 'Roscón de Reyes' Sin Gluten",
+          "difficulty": "Media",
+          "time": "6 horas (incluyendo reposo)",
+          "servings": 1,
+          "imagePrompt": "A ring-shaped gluten-free Rosca de Reyes, decorated with candied fruits and sugar, on a festive holiday background."
+        },
+        {
+          "name": "Conchas Sin Gluten",
+          "difficulty": "Media",
+          "time": "5 horas (incluyendo reposo)",
+          "servings": 6,
+          "imagePrompt": "A batch of delicate gluten-free conchas, showcasing their characteristic cracked sugar topping, arranged on a cooling rack."
+        }
+      ],
+      "imagePrompt": "A vibrant and colorful display of Latin American sweet breads, including Pan Dulce and Conchas, on a rustic wooden table with festive embellishments."
+    },
+    {
+      "n": 5,
+      "title": "Innovaciones Festivas y Acompañamientos",
+      "description": "Explora creaciones nuevas y acompañamientos perfectos para elevar tu celebración, manteniendo siempre la promesa de ser 100% sin gluten.",
+      "recipes": [
+        {
+          "name": "Pan de Jengibre Especiado Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1 hora",
+          "servings": 1,
+          "imagePrompt": "Gingerbread cookies cut into festive shapes (stars, trees) and decorated with royal icing, displayed on a parchment paper lined baking sheet."
+        },
+        {
+          "name": "Galletas de Canela y Nuez Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "45 minutos",
+          "servings": 1,
+          "imagePrompt": "Crispy gluten-free cinnamon walnut cookies, stacked neatly on a rustic ceramic plate, with scattered walnuts and cinnamon sticks."
+        },
+        {
+          "name": "Pan de Frutas Navideño Sin Gluten",
+          "difficulty": "Media",
+          "time": "2 horas",
+          "servings": 1,
+          "imagePrompt": "A dense, moist gluten-free Christmas fruit bread, studded with various dried fruits and nuts, on a dark wooden board."
+        },
+        {
+          "name": "Mermelada de Arándanos y Naranja Casera",
+          "difficulty": "Fácil",
+          "time": "30 minutos",
+          "servings": 1,
+          "imagePrompt": "A jar of homemade cranberry orange jam, with fresh cranberries and orange slices scattered around it, on a clean white surface."
+        },
+        {
+          "name": "Crema Batida Vegana de Coco",
+          "difficulty": "Fácil",
+          "time": "15 minutos",
+          "servings": 1,
+          "imagePrompt": "A dollop of fluffy vegan coconut whipped cream in a small bowl, garnished with a mint leaf, on a light background."
+        }
+      ],
+      "imagePrompt": "A creative arrangement of festive gluten-free baked goods, including gingerbread cookies, fruit bread, and decorated loaves, on a table set for a holiday gathering."
+    }
+  ]
+}

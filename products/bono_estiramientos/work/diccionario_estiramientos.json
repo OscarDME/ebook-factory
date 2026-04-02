@@ -1,0 +1,110 @@
+[
+  {
+    "id": "cobra_pose",
+    "nombre": "Postura de la Cobra",
+    "categoria": "Estiramiento",
+    "nivel": "Principiante",
+    "musculos": "Abdomen, pecho, flexores de la cadera, columna vertebral (extensión), hombros.",
+    "instrucciones": "1. Acuéstate boca abajo en el suelo con las palmas de las manos apoyadas debajo de los hombros, los codos pegados al cuerpo.\n2. Las piernas están extendidas hacia atrás, los empeines apoyados en el suelo.\n3. Inhala y, usando la fuerza de tu espalda (no solo empujando con las manos), levanta la cabeza y el pecho del suelo.\n4. Mantén los codos ligeramente flexionados y los hombros relajados, alejados de las orejas.\n5. Mira ligeramente hacia adelante o hacia arriba sin forzar el cuello.\n6. Mantén la posición por 15-30 segundos, respirando profundamente, y luego exhala para regresar lentamente al suelo.",
+    "promptVisual": "Professional realistic photo of a person performing Cobra Pose (Bhujangasana) on a yoga mat. The person is lifting their chest and head, keeping hips on the ground, elbows slightly bent, and shoulders relaxed away from ears. The setting is clean, well-lit, and minimalist."
+  },
+  {
+    "id": "childs_pose",
+    "nombre": "Postura del Niño",
+    "categoria": "Movilidad",
+    "nivel": "Principiante",
+    "musculos": "Columna vertebral (elongación), caderas, muslos, tobillos.",
+    "instrucciones": "1. Comienza arrodillado en el suelo, con las rodillas juntas o ligeramente separadas (más cómodas).\n2. Siéntate sobre tus talones (o lo más cerca posible).\n3. Exhala y dobla tu torso hacia adelante, apoyando tu frente en el suelo.\n4. Extiende tus brazos hacia adelante con las palmas hacia abajo o llévalos hacia atrás junto a tus pantorrillas con las palmas hacia arriba.\n5. Relaja los hombros y permite que la gravedad estire suavemente tu espalda y caderas.\n6. Respira profundamente y mantén la posición por 30 segundos a 1 minuto o más.",
+    "promptVisual": "Professional realistic photo of a person performing Child's Pose (Balasana) on a yoga mat. The person is kneeling, torso folded forward, forehead on the mat, arms extended forward or alongside the body. The setting is calm, well-lit, and focused on the posture."
+  },
+  {
+    "id": "seated_hamstring_stretch",
+    "nombre": "Estiramiento de Isquiotibiales Sentado",
+    "categoria": "Estiramiento",
+    "nivel": "Principiante",
+    "musculos": "Isquiotibiales, gemelos, glúteos, espalda baja.",
+    "instrucciones": "1. Siéntate en el suelo con las piernas extendidas frente a ti.\n2. Mantén la espalda recta y el abdomen ligeramente contraído.\n3. Flexiona las caderas hacia adelante, manteniendo la espalda lo más recta posible, como si quisieras llevar tu pecho hacia tus muslos.\n4. Alcanza tus espinillas, tobillos o dedos de los pies (si es posible).\n5. Siente el estiramiento en la parte posterior de tus muslos. Evita redondear la espalda excesivamente.\n6. Mantén el estiramiento por 20-30 segundos, respirando profundamente.",
+    "promptVisual": "Professional realistic photo of a person performing a Seated Hamstring Stretch. The person is sitting on the floor with legs extended, torso gently folding forward from the hips, reaching towards their feet while keeping a relatively straight back. The background is simple and clean."
+  },
+  {
+    "id": "kneeling_hip_flexor_stretch",
+    "nombre": "Estiramiento de Flexores de Cadera de Rodillas",
+    "categoria": "Estiramiento",
+    "nivel": "Principiante",
+    "musculos": "Flexores de la cadera (psoas, ilíaco), cuádriceps.",
+    "instrucciones": "1. Comienza en una posición de media rodilla: una rodilla en el suelo (con una almohadilla si es necesario) y el otro pie plano en el suelo delante de ti, formando un ángulo de 90 grados.\n2. Mantén tu torso erguido y el abdomen ligeramente contraído.\n3. Empuja suavemente la cadera hacia adelante y hacia abajo hasta que sientas un estiramiento en la parte frontal de la cadera y el muslo de la pierna que está arrodillada.\n4. Asegúrate de que la rodilla delantera no sobrepase los dedos del pie.\n5. Mantén el estiramiento por 20-30 segundos, luego cambia de lado.",
+    "promptVisual": "Professional realistic photo of a person performing a Kneeling Hip Flexor Stretch. One knee is on the ground (with a small cushion), the other foot is flat on the ground in front, forming a lunge position. The person is gently pushing their hips forward, maintaining an upright torso, feeling the stretch in the front of the kneeling leg's hip and thigh. Clean studio setting."
+  },
+  {
+    "id": "figure_four_stretch",
+    "nombre": "Estiramiento de Cuatro",
+    "categoria": "Estiramiento",
+    "nivel": "Principiante",
+    "musculos": "Glúteos (especialmente piriforme), cadera externa.",
+    "instrucciones": "1. Acuéstate boca arriba en el suelo con las rodillas flexionadas y los pies planos.\n2. Cruza el tobillo derecho sobre el muslo izquierdo, justo por encima de la rodilla, formando una figura de '4' con tus piernas.\n3. Pasa las manos por detrás del muslo izquierdo (o por delante de la espinilla si es posible) y tira suavemente la pierna izquierda hacia tu pecho.\n4. Siente el estiramiento en el glúteo derecho y la cadera externa.\n5. Mantén la espalda baja plana contra el suelo.\n6. Mantén el estiramiento por 20-30 segundos, luego cambia de lado.",
+    "promptVisual": "Professional realistic photo of a person performing a Figure-Four Stretch (Reclined Pigeon Pose variation). The person is lying on their back on a mat, knees bent, feet flat. One ankle is crossed over the opposite thigh, and the person is gently pulling the supporting thigh towards their chest. Focus on the stretch in the outer hip and glute. Well-lit studio environment."
+  },
+  {
+    "id": "cat_cow_pose",
+    "nombre": "Postura del Gato-Vaca",
+    "categoria": "Movilidad",
+    "nivel": "Principiante",
+    "musculos": "Columna vertebral, abdomen, hombros, cuello.",
+    "instrucciones": "1. Comienza en cuatro patas (manos y rodillas) en el suelo. Asegúrate de que tus muñecas estén debajo de tus hombros y tus rodillas debajo de tus caderas.\n2. Inhala y arquea la espalda (deja caer el abdomen hacia el suelo), levanta la cabeza y el coxis hacia el techo (Postura de la Vaca).\n3. Exhala y redondea la espalda hacia el techo, metiendo el coxis y la cabeza hacia el pecho (Postura del Gato).\n4. Fluye suavemente entre estas dos posturas con tu respiración, realizando 5-10 repeticiones.",
+    "promptVisual": "Professional realistic photo of a person demonstrating the Cat-Cow Pose (Marjaryasana-Bitilasana) sequence. One image shows the 'Cow' posture (back arched, head up), and the other the 'Cat' posture (back rounded, head down). The person is on all fours on a yoga mat. The lighting is soft, emphasizing movement."
+  },
+  {
+    "id": "seated_thoracic_rotation",
+    "nombre": "Rotación Torácica Sentada",
+    "categoria": "Movilidad",
+    "nivel": "Principiante",
+    "musculos": "Músculos intercostales, oblicuos, columna torácica.",
+    "instrucciones": "1. Siéntate en el suelo con las piernas cruzadas o extendidas (lo que sea más cómodo para mantener la espalda recta).\n2. Mantén la columna vertebral larga y erguida.\n3. Coloca tu mano derecha en tu rodilla izquierda y tu mano izquierda detrás de ti en el suelo (o en la cintura).\n4. Inhala para alargar la columna y exhala para girar suavemente tu torso hacia la izquierda, mirando por encima de tu hombro izquierdo.\n5. Usa la mano de la rodilla como un ancla suave, pero no fuerces la rotación.\n6. Mantén la posición por 15-20 segundos o realiza varias respiraciones, luego regresa al centro y cambia de lado.",
+    "promptVisual": "Professional realistic photo of a person performing a Seated Thoracic Rotation. The person is sitting on the floor with legs crossed, one hand on the opposite knee, the other hand behind them, gently twisting their upper body. The focus is on spinal rotation, keeping the back straight and shoulders relaxed. Studio setting."
+  },
+  {
+    "id": "overhead_triceps_stretch",
+    "nombre": "Estiramiento de Tríceps por Encima de la Cabeza",
+    "categoria": "Estiramiento",
+    "nivel": "Principiante",
+    "musculos": "Tríceps, hombros, lats (latissimus dorsi).",
+    "instrucciones": "1. Ponte de pie o siéntate con la espalda recta.\n2. Levanta un brazo por encima de la cabeza y flexiona el codo para que tu mano toque la parte superior de tu espalda o el hombro opuesto.\n3. Usa tu otra mano para agarrar el codo flexionado y empújalo suavemente hacia abajo y hacia tu cabeza.\n4. Siente el estiramiento en la parte posterior del brazo y posiblemente en el costado del torso.\n5. Evita arquear la espalda. Mantén los hombros relajados.\n6. Mantén el estiramiento por 20-30 segundos, luego cambia de brazo.",
+    "promptVisual": "Professional realistic photo of a person performing an Overhead Triceps Stretch. The person is standing or sitting upright, one arm raised overhead and bent at the elbow, hand touching the upper back. The other hand gently pulls the bent elbow downwards and towards the head. Clean, minimalist background."
+  },
+  {
+    "id": "arm_circles",
+    "nombre": "Círculos de Brazos",
+    "categoria": "Movilidad",
+    "nivel": "Principiante",
+    "musculos": "Hombros (deltoides, manguito rotador), pecho, espalda alta.",
+    "instrucciones": "1. Ponte de pie con los pies separados al ancho de los hombros, los brazos extendidos hacia los lados a la altura de los hombros.\n2. Comienza a hacer pequeños círculos con tus brazos hacia adelante, aumentando gradualmente el tamaño de los círculos.\n3. Realiza 10-15 círculos en una dirección, luego invierte y haz 10-15 círculos hacia atrás.\n4. Mantén el core ligeramente contraído y evita balancear el torso.\n5. Puedes hacerlos con los brazos estirados o con una ligera flexión en los codos para reducir la tensión.",
+    "promptVisual": "Professional realistic photo of a person performing Arm Circles. The person is standing with arms extended to the sides at shoulder height, demonstrating a circular motion of the arms, either forward or backward. Show a clear, dynamic movement, in a well-lit gym or studio environment."
+  },
+  {
+    "id": "lateral_neck_stretch",
+    "nombre": "Estiramiento Lateral de Cuello",
+    "categoria": "Estiramiento",
+    "nivel": "Principiante",
+    "musculos": "Esternocleidomastoideo, trapecio superior, músculos escalenos.",
+    "instrucciones": "1. Siéntate o ponte de pie con la espalda recta y los hombros relajados y bajados.\n2. Inclina suavemente tu cabeza hacia un lado, intentando llevar la oreja hacia el hombro (sin levantar el hombro).\n3. Puedes usar la mano del lado hacia donde te inclinas para aplicar una presión suave y aumentar el estiramiento, mientras la mano opuesta puede colgar o presionar suavemente hacia abajo.\n4. Siente el estiramiento en el lado opuesto del cuello.\n5. Mantén el estiramiento por 20-30 segundos, luego regresa al centro y cambia de lado.",
+    "promptVisual": "Professional realistic photo of a person performing a Lateral Neck Stretch. The person is sitting or standing upright, gently tilting their head to one side, ear moving towards the shoulder. One hand may be gently assisting the stretch by lightly pulling the head, while the opposite shoulder remains relaxed and down. Focus on a calm, controlled stretch."
+  },
+  {
+    "id": "ankle_circles",
+    "nombre": "Círculos de Tobillos",
+    "categoria": "Movilidad",
+    "nivel": "Principiante",
+    "musculos": "Tibial anterior, gemelos, sóleo, músculos del pie.",
+    "instrucciones": "1. Siéntate en el suelo o en una silla con una pierna extendida o ligeramente elevada para que tu tobillo esté libre.\n2. Gira tu tobillo en un movimiento circular suave, dibujando un círculo imaginario con los dedos de tus pies.\n3. Realiza 10-15 círculos en una dirección (en el sentido de las agujas del reloj), luego invierte y haz 10-15 círculos en la dirección opuesta.\n4. Asegúrate de que el movimiento provenga del tobillo y no de la rodilla o la cadera.\n5. Cambia de pierna y repite.",
+    "promptVisual": "Professional realistic photo of a person performing Ankle Circles. The person is seated, one leg extended or slightly elevated, gently rotating their foot at the ankle in a circular motion. Focus on the foot and ankle, clearly showing the range of motion. Clean and simple background."
+  },
+  {
+    "id": "standing_calf_stretch",
+    "nombre": "Estiramiento de Gemelos de Pie",
+    "categoria": "Estiramiento",
+    "nivel": "Principiante",
+    "musculos": "Gemelos (gastrocnemio), sóleo, tendón de Aquiles.",
+    "instrucciones": "1. Párate frente a una pared u objeto estable, colocando las manos en la pared a la altura del pecho.\n2. Da un paso hacia atrás con una pierna, manteniendo el talón en el suelo y la pierna recta. La pierna delantera está ligeramente flexionada.\n3. Inclínate suavemente hacia adelante, manteniendo la espalda recta, hasta que sientas un estiramiento en la parte posterior de la pantorrilla de la pierna de atrás.\n4. Para enfocar el sóleo (músculo más profundo), flexiona ligeramente la rodilla de la pierna de atrás mientras mantienes el talón en el suelo.\n5. Mantén el estiramiento por 20-30 segundos, luego cambia de pierna.",
+    "promptVisual": "Professional realistic photo of a person performing a Standing Calf Stretch against a wall. One leg is stepped back with the heel on the ground and the leg straight, while the front leg is slightly bent. The person is leaning forward, feeling the stretch in the back calf. Show a clear and stable stance."
+  }
+]

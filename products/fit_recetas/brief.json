@@ -1,0 +1,28 @@
+{
+  "title": "500 Recetas Fitness Prácticas y Económicas",
+  "subtitle": "Recetas Rápidas para Pérdida de Peso y Aumento de Masa Muscular",
+  "author": "",
+  "language": "Español",
+  "theme": "recetario",
+  "tipo": "recetario",
+  "tocTitle": "Índice",
+  "recipesDir": "../../src/data/fit_recetas/generated",
+  "target": {
+    "pages": 600
+  },
+  "ui": {
+    "prepTime": "Tiempo de preparación",
+    "servings": "Porciones",
+    "protein": "Proteína",
+    "ingredients": "Ingredientes",
+    "instructions": "Instrucciones",
+    "nutrition": "Información Nutricional",
+    "kcal": "kcal",
+    "protein_label": "Proteína",
+    "carbs": "Carbohidratos",
+    "fat": "Grasa",
+    "minutes": "min",
+    "step": "Paso",
+    "tags": "Etiquetas"
+  }
+}

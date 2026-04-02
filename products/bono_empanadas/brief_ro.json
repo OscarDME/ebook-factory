@@ -1,0 +1,16 @@
+{
+  "title": "ARTA EMPANADAS DIN LUMEA ÎNTREAGĂ",
+  "subtitle": "Aluaturi fără gluten și umpluturi inspirate din arome globale",
+  "tipo": "recetario_bono",
+  "theme": "recetario",
+  "language": "Romanian",
+  "author": "Elena Popescu",
+  "audience": "Amantes de la comida internacional que quieren explorar empanadas de distintas culturas sin gluten.",
+  "tone": "Viajero, cultural, lleno de historia y sabor. Cada receta cuenta una historia.",
+  "target": {
+    "pages": 55,
+    "wordCount": 18000,
+    "recipes": 30
+  },
+  "imageStyle": "professional food photography, warm bakery lighting, rustic wooden table, flour dust, artisan style, shallow depth of field, no text, no letters, no words"
+}

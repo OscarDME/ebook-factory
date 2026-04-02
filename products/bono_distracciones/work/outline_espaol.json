@@ -1,0 +1,102 @@
+{
+  "bookTitle": "DOMINA LAS DISTRACCIONES DIGITALES",
+  "subtitle": "Recupera tu enfoque y deja de perder horas en el ruido digital",
+  "chapters": [
+    {
+      "n": 1,
+      "title": "Entendiendo al Enemigo Invisible",
+      "goal": "Comprender la naturaleza de la distracción digital y cómo nos afecta en un nivel profundo.",
+      "sections": [
+        "La ciencia detrás de la adicción digital y la dopamina",
+        "Por qué la multitarea es un mito y cómo nos engaña el cerebro",
+        "El costo oculto de las interrupciones constantes"
+      ],
+      "exerciseTitle": "Autoevaluación de Tu Patrón de Distracción",
+      "imagePrompt": "Abstract representation of a cluttered mind, with various digital icons pulling attention from a central, calm sphere. Minimalist, flat design."
+    },
+    {
+      "n": 2,
+      "title": "El Alto Precio del \"Solo un Minuto Más\"",
+      "goal": "Concienciar sobre el impacto real de las distracciones en tu productividad, creatividad y bienestar general.",
+      "sections": [
+        "Productividad fragmentada: el arte de no terminar nada",
+        "El impacto en la creatividad y el pensamiento profundo",
+        "Consecuencias en la salud mental y nuestras relaciones personales"
+      ],
+      "exerciseTitle": "Mapeo de Pérdidas: ¿Cuánto te está costando la distracción?",
+      "imagePrompt": "Abstract visualization of fragmented time or lost opportunities, perhaps broken gears or a leaking hourglass, surrounded by digital noise. Minimalist, flat design."
+    },
+    {
+      "n": 3,
+      "title": "Diseñando Tu Fortaleza Digital",
+      "goal": "Configurar tu entorno digital y físico para minimizar automáticamente las distracciones y favorecer el enfoque.",
+      "sections": [
+        "La importancia de un entorno digital minimalista",
+        "Optimización de notificaciones, aplicaciones y herramientas",
+        "Creando zonas de \"no interrupción\" físicas y digitales"
+      ],
+      "exerciseTitle": "Auditoría y Desintoxicación Digital Paso a Paso",
+      "imagePrompt": "Abstract representation of a digital filter or a protective barrier, sleek and minimal, shielding a central element from scattered digital icons. Flat design."
+    },
+    {
+      "n": 4,
+      "title": "El Arte de Recuperar el Control Mental",
+      "goal": "Aprender técnicas mentales y prácticas comprobadas para redirigir tu atención y mantener el enfoque en tareas importantes.",
+      "sections": [
+        "Técnicas de concentración profunda (Pomodoro, Deep Work)",
+        "Gestionando el impulso de revisar: la regla de los 2 minutos",
+        "Mindful productivity: la atención plena como superpoder"
+      ],
+      "exerciseTitle": "Práctica Guiada de Enfoque Profundo y Redirección",
+      "imagePrompt": "Abstract visualization of a spotlight on a single, clear point amidst numerous scattered, blurry elements, representing sharp focus. Minimalist, flat design."
+    },
+    {
+      "n": 5,
+      "title": "Del Plan a la Acción: Integrando el Enfoque Diario",
+      "goal": "Implementar estrategias de enfoque en tu rutina diaria y superar los obstáculos comunes que sabotean tu productividad.",
+      "sections": [
+        "Creando rutinas intencionales para el trabajo y el ocio",
+        "Bloqueando el tiempo para el trabajo profundo y su defensa",
+        "Estrategias para reuniones y comunicación digital sin interrupciones"
+      ],
+      "exerciseTitle": "Diseño de Tu Jornada Anti-Distracción Perfecta",
+      "imagePrompt": "Abstract depiction of a structured timeline or a clear, straight path, with small, easily bypassed obstacles. Clean, minimalist graphic."
+    },
+    {
+      "n": 6,
+      "title": "Dominando a los Gigantes de la Distracción",
+      "goal": "Desarrollar tácticas específicas para manejar redes sociales, correo electrónico y otras aplicaciones que roban tiempo.",
+      "sections": [
+        "Estrategias inteligentes para el uso consciente de redes sociales",
+        "Gestionando el correo electrónico de forma efectiva y sin estrés",
+        "Aplicaciones que potencian vs. aplicaciones que distraen: tu caja de herramientas"
+      ],
+      "exerciseTitle": "Desafío de Uso Consciente de Redes Sociales (7 Días)",
+      "imagePrompt": "Abstract representation of various digital icons (social media, email, messages) being contained or neatly organized within a structured grid. Flat, minimalist."
+    },
+    {
+      "n": 7,
+      "title": "Construyendo Hábitos Duraderos Anti-Distracción",
+      "goal": "Establecer sistemas y hábitos que aseguren la sostenibilidad de tu enfoque a largo plazo y cómo recuperarte de las recaídas.",
+      "sections": [
+        "El poder de los pequeños cambios y la consistencia",
+        "Cómo recuperarse rápidamente de una recaída y aprender de ella",
+        "Midiendo tu progreso y celebrando tus victorias de enfoque"
+      ],
+      "exerciseTitle": "Creación de un Sistema de Refuerzo de Hábitos Personalizado",
+      "imagePrompt": "Abstract visualization of a growing plant or a stable, ascending structure, representing gradual habit formation and resilience. Minimalist, flat design."
+    },
+    {
+      "n": 8,
+      "title": "Más Allá de la Productividad: Reclamando Tu Vida",
+      "goal": "Ver el enfoque no solo como una herramienta de productividad, sino como la clave para una vida más plena, consciente y conectada.",
+      "sections": [
+        "Redescubriendo el aburrimiento productivo y la imaginación",
+        "Cultivando conexiones significativas en el mundo offline",
+        "El futuro de tu relación con la tecnología: equilibrio y propósito"
+      ],
+      "exerciseTitle": "Agenda de Momentos Desconectados y Conectados con Propósito",
+      "imagePrompt": "Abstract representation of open space, tranquility, or a balanced scale, symbolizing a life beyond digital noise and a sense of calm. Flat, minimalist."
+    }
+  ]
+}

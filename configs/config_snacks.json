@@ -1,0 +1,19 @@
+{
+  "productName": "Snacks Saudáveis",
+  "language": "Español",
+  "outputDir": "src/data/freezer_bonos/generated/snacks",
+  "generateImages": false,
+  "blocks": [
+    {
+      "name": "Snacks Saudáveis",
+      "sections": [
+        "Barrinhas Proteicas",
+        "Snacks Salgados",
+        "Snacks Doces",
+        "Chips e Crocantes",
+        "Snacks para Levar"
+      ],
+      "recipesPerSection": 10
+    }
+  ]
+}

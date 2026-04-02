@@ -1,0 +1,102 @@
+{
+  "bookTitle": "ORGANIZACIÓN SIMPLE PARA MENTES SATURADAS",
+  "subtitle": "Un sistema claro para ordenar tu mente y tus tareas sin estrés",
+  "chapters": [
+    {
+      "n": 1,
+      "title": "El Agobio Silencioso: Reconociendo la Saturación",
+      "goal": "Identificar las causas y manifestaciones del agobio mental para establecer un punto de partida claro.",
+      "sections": [
+        "¿Por qué te sientes así?: Desentrañando el origen del desorden",
+        "El ciclo de la sobrecarga mental: Cómo se acumulan las tareas",
+        "Tu punto de partida: Aceptación y primeras luces"
+      ],
+      "exerciseTitle": "Mapa de Agobios Actuales",
+      "imagePrompt": "Abstract depiction of a tangled knot or chaotic lines slowly unraveling into organized paths, symbolizing the start of clarity."
+    },
+    {
+      "n": 2,
+      "title": "Despejando el Terreno Mental: La Gran Descarga",
+      "goal": "Vaciar la mente de todas las preocupaciones, ideas y tareas pendientes para ver con claridad qué necesitas abordar.",
+      "sections": [
+        "La importancia de la descarga mental: Liberando tu RAM cerebral",
+        "Todo fuera de tu cabeza: El ejercicio de la lista maestra",
+        "Primer escaneo: Identificando lo esencial y lo superfluo"
+      ],
+      "exerciseTitle": "La Gran Descarga Cerebral",
+      "imagePrompt": "A visual representation of many scattered dots or small shapes converging into a single, clean, large container, symbolizing mental decluttering."
+    },
+    {
+      "n": 3,
+      "title": "Los Pilares de la Organización Simple: Capturar, Clarificar, Organizar",
+      "goal": "Introducir los tres principios fundamentales de un sistema organizativo sin estrés y cómo aplicarlos de inmediato.",
+      "sections": [
+        "Capturar: La clave para no olvidar nada importante",
+        "Clarificar: Entendiendo cada elemento en tu sistema",
+        "Organizar: Dónde va cada cosa para que tenga sentido"
+      ],
+      "exerciseTitle": "Definiendo tus 'Bandejas' de Entrada y Destino",
+      "imagePrompt": "Three distinct, interlocked geometric shapes forming a stable triangle or pillar, representing the three core principles, balanced and solid."
+    },
+    {
+      "n": 4,
+      "title": "Diseñando Tu Sistema Personalizado: Herramientas y Estructura",
+      "goal": "Ayudar al lector a construir un esqueleto de su propio sistema de organización adaptado a sus necesidades y preferencias.",
+      "sections": [
+        "Eligiendo tus herramientas simples: Digital, analógico o mixto",
+        "Estructurando tus áreas clave: Proyectos, acciones y recursos",
+        "Creando un flujo de trabajo intuitivo: De la captura a la ejecución"
+      ],
+      "exerciseTitle": "Esquema de Tu Sistema Ideal",
+      "imagePrompt": "Blueprint or schematic lines forming a simple, elegant structure or system with clear pathways, suggesting custom design."
+    },
+    {
+      "n": 5,
+      "title": "Conquistando el Desorden: Físico y Digital",
+      "goal": "Proporcionar estrategias prácticas para organizar los espacios físicos y herramientas digitales que contribuyen a la saturación.",
+      "sections": [
+        "Ordenando tu espacio físico esencial: Escritorio y áreas clave",
+        "Simplificando tu bandeja de entrada digital: Email y notificaciones",
+        "Archivos y documentos: Menos es más para encontrarlos rápido"
+      ],
+      "exerciseTitle": "La Auditoría de tus Espacios Clave",
+      "imagePrompt": "A split image showing an organized, minimal physical desktop on one side and an organized digital interface (like a file folder system) on the other, connected by a clear, simple line."
+    },
+    {
+      "n": 6,
+      "title": "Planificando con Propósito: De Tareas a Avances",
+      "goal": "Establecer rutinas y métodos de planificación que sean sostenibles, efectivos y que reduzcan el estrés diario.",
+      "sections": [
+        "De tareas a acciones: El poder de la 'siguiente acción'",
+        "Planificación semanal: Tu brújula para la productividad consciente",
+        "La revisión diaria: Pequeños ajustes para mantener el rumbo"
+      ],
+      "exerciseTitle": "Tu Plan Semanal Simple y Flexible",
+      "imagePrompt": "A calendar grid with clear, distinct blocks and an arrow indicating forward movement and flow, suggesting calm planning."
+    },
+    {
+      "n": 7,
+      "title": "Manteniendo el Ritmo: Adaptación y Revisión Continua",
+      "goal": "Enseñar cómo mantener el sistema funcionando a largo plazo, adaptarse a los cambios y prevenir nuevas acumulaciones.",
+      "sections": [
+        "La revisión semanal: Tu mantenimiento vital del sistema",
+        "Gestionando las interrupciones y lo inesperado: Estrategias de flexibilidad",
+        "Cuando la vida cambia: Ajustando tu sistema a nuevas realidades"
+      ],
+      "exerciseTitle": "Estableciendo tu Ritual de Revisión Semanal",
+      "imagePrompt": "A smooth, continuous loop or cycle, with small gears or elements representing adjustments and maintenance, all flowing effortlessly."
+    },
+    {
+      "n": 8,
+      "title": "Vivir con una Mente Clara: Tu Nuevo Estado de Calma",
+      "goal": "Celebrar los beneficios de la organización simple y mirar hacia un futuro con menos estrés y mayor bienestar.",
+      "sections": [
+        "Los beneficios de una mente ordenada: Espacio para lo que importa",
+        "Más allá de las tareas: La vida que construyes con claridad",
+        "Tu camino hacia la claridad continua: Una filosofía de vida"
+      ],
+      "exerciseTitle": "Mi Compromiso con la Claridad y la Acción",
+      "imagePrompt": "An expansive, clear horizon with a single, calm, abstract element in the foreground, suggesting peace, spaciousness, and a clear path ahead."
+    }
+  ]
+}

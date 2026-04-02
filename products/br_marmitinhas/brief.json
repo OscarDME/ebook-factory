@@ -1,0 +1,29 @@
+{
+  "title": "Plano Marmitinhas Inteligentes",
+  "subtitle": "4 Cardápios Completos + Lista de Compras Estratégica para 30 Dias",
+  "author": "",
+  "language": "Español",
+  "theme": "recetario",
+  "tipo": "recetario",
+  "tocTitle": "Índice",
+  "skipBlockPages": true,
+  "recipesDir": "../../src/data/freezer_bonos/generated/marmitinhas",
+  "target": {
+    "pages": 80
+  },
+  "ui": {
+    "prepTime": "Tiempo de preparación",
+    "servings": "Porciones",
+    "protein": "Proteína",
+    "ingredients": "Ingredientes",
+    "instructions": "Instrucciones",
+    "nutrition": "Información Nutricional",
+    "kcal": "kcal",
+    "protein_label": "Proteína",
+    "carbs": "Carbohidratos",
+    "fat": "Grasa",
+    "minutes": "min",
+    "step": "Paso",
+    "tags": "Etiquetas"
+  }
+}

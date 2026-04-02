@@ -1,0 +1,16 @@
+{
+  "title": "GUIDE TILL HÄLSOSAMMA SNACKS",
+  "subtitle": "100 snabba snacks för att hålla energin uppe utan att sabotera dina resultat",
+  "tipo": "bono_texto",
+  "theme": "horizontal",
+  "language": "Swedish",
+  "author": "Erik Lindberg",
+  "audience": "Personas que entrenan en casa y buscan opciones de alimentación rápidas y saludables para entre comidas.",
+  "tone": "Práctico, directo, motivador y fácil de aplicar",
+  "imageStyle": "minimal flat illustration, food photography style, fresh ingredients, clean modern, light background, no text",
+  "target": {
+    "pages": 40,
+    "wordCount": 10000,
+    "chapters": 4
+  }
+}

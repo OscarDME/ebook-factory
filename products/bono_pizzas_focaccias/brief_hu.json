@@ -1,0 +1,16 @@
+{
+  "title": "GLUTÉNMENTES PIZZÁK ÉS FOCACCIÁK",
+  "subtitle": "Ropogós tésztaaljak, puha focacciák és biztos receptek",
+  "tipo": "recetario_bono",
+  "theme": "recetario",
+  "language": "Hungarian",
+  "author": "Nagy Anna",
+  "audience": "Amantes de la pizza que no pueden comer gluten y quieren masas crujientes y esponjosas en casa.",
+  "tone": "Entusiasta, detallado, con tips de pizzería profesional.",
+  "target": {
+    "pages": 60,
+    "wordCount": 20000,
+    "recipes": 30
+  },
+  "imageStyle": "professional food photography, warm bakery lighting, rustic wooden table, flour dust, artisan style, shallow depth of field, no text, no letters, no words"
+}

@@ -1,0 +1,19 @@
+{
+  "productName": "Guia de Marinados Express",
+  "language": "Español",
+  "outputDir": "src/data/freezer_bonos/generated/marinados",
+  "generateImages": false,
+  "blocks": [
+    {
+      "name": "Marinados Express",
+      "sections": [
+        "Marinados para Frango",
+        "Marinados para Carne",
+        "Marinados para Peixe",
+        "Marinados Orientais",
+        "Marinados Especiais"
+      ],
+      "recipesPerSection": 10
+    }
+  ]
+}

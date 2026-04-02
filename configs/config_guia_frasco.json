@@ -1,0 +1,58 @@
+{
+  "productName": "Guía de Ensaladas en Frasco",
+  "language": "Español",
+  "outputDir": "src/data/guia_frasco/generated",
+  "generateImages": false,
+  "isGuide": true,
+  "chapters": [
+    {
+      "title": "¿Por Qué Ensaladas en Frasco?",
+      "sections": [
+        "Ventajas: frescura, portabilidad, cero desperdicio",
+        "Frascos ideales: tamaños, materiales y dónde comprarlos",
+        "El kit básico para empezar hoy mismo"
+      ]
+    },
+    {
+      "title": "La Técnica Perfecta: Orden de las Capas",
+      "sections": [
+        "Capa 1: El aderezo va hasta abajo (por qué es crucial)",
+        "Capa 2: Ingredientes duros que no absorben (granos, legumbres)",
+        "Capa 3: Proteína y verduras firmes en el medio",
+        "Capa 4: Hojas verdes y toppings hasta arriba"
+      ]
+    },
+    {
+      "title": "Conservación y Duración",
+      "sections": [
+        "Cuántos días duran las ensaladas en frasco",
+        "Qué ingredientes NUNCA poner en un frasco (y alternativas)",
+        "Cómo sellar correctamente para máxima frescura"
+      ]
+    },
+    {
+      "title": "30 Recetas de Ensaladas en Frasco",
+      "sections": [
+        "10 ensaladas clásicas en frasco",
+        "10 ensaladas proteicas para el gimnasio",
+        "10 ensaladas internacionales en frasco"
+      ]
+    },
+    {
+      "title": "Meal Prep de Frascos para Toda la Semana",
+      "sections": [
+        "El método batch: prepara 5 frascos en 45 minutos",
+        "Lista de compras semanal para frascos",
+        "Calendario semanal con variedad garantizada"
+      ]
+    },
+    {
+      "title": "Tips Avanzados y Trucos Pro",
+      "sections": [
+        "Frascos calientes: ensaladas tibias para invierno",
+        "Cómo transportar sin derrames",
+        "Presentación: convierte tus frascos en regalos saludables"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "PANDUAN SNEK SIHAT",
+  "subtitle": "100 snek pantas untuk mengekalkan tenaga tanpa menjejaskan hasil anda",
+  "tipo": "bono_texto",
+  "theme": "horizontal",
+  "language": "Malay",
+  "author": "Ahmad bin Abdullah",
+  "audience": "Personas que entrenan en casa y buscan opciones de alimentación rápidas y saludables para entre comidas.",
+  "tone": "Práctico, directo, motivador y fácil de aplicar",
+  "imageStyle": "minimal flat illustration, food photography style, fresh ingredients, clean modern, light background, no text",
+  "target": {
+    "pages": 40,
+    "wordCount": 10000,
+    "chapters": 4
+  }
+}

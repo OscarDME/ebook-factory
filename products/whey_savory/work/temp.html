@@ -1,0 +1,6156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Rețete Sărate cu Proteină</title>
+  <style>
+/* ========================================= */
+/* RECETARIO v3 — EDITORIAL COOKBOOK         */
+/* Pro design, compact, 1 recipe per page    */
+/* ========================================= */
+
+@page { margin: 1.4cm 1.6cm; }
+
+:root{
+  --ink: #1c1917;
+  --ink-soft: #292524;
+  --muted: #78716c;
+  --light: #a8a29e;
+  --line: rgba(28, 25, 23, 0.08);
+  --bg-warm: #faf9f7;
+  --bg-recipe: #fefdfb;
+
+  /* Acentos cálidos de cocina */
+  --accent: #c2410c;
+  --accent-light: #ea580c;
+  --accent-bg: rgba(194, 65, 12, 0.05);
+  --accent-bg2: rgba(194, 65, 12, 0.03);
+  --gold: #a16207;
+  --gold-light: #ca8a04;
+
+  --radius: 10px;
+  --radius-sm: 6px;
+  --shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+
+/* ========================================= */
+/* BASE                                      */
+/* ========================================= */
+
+body{
+  font-family: "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: var(--ink);
+  background: white;
+  -webkit-font-smoothing: antialiased;
+}
+
+.book{
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.pagebreak{
+  break-before: page;
+  page-break-before: always;
+}
+
+/* ========================================= */
+/* PORTADA                                   */
+/* ========================================= */
+
+h1.cover-title,
+h1:first-of-type{
+  font-family: "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 52px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  margin: 120px 0 12px 0;
+  color: var(--ink);
+  text-align: center;
+}
+
+/* Sin barra decorativa en portada */
+h1.cover-title::before,
+h1:first-of-type::before{
+  display: none;
+}
+
+h2.cover-subtitle,
+h2:first-of-type{
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--muted);
+  margin: 0 0 30px 0;
+  letter-spacing: 0.03em;
+  line-height: 1.5;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+h2.cover-subtitle::after,
+h2:first-of-type::after{
+  content: "";
+  display: block;
+  width: 60px;
+  height: 2px;
+  margin: 24px auto 0 auto;
+  background: var(--accent);
+}
+
+p.cover-author{
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--light);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-align: center;
+  margin-top: 40px;
+}
+
+/* ========================================= */
+/* TOC                                       */
+/* ========================================= */
+
+.toc{
+  padding-top: 20px;
+}
+
+.toc h1{
+  font-family: "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 28px;
+  letter-spacing: -0.01em;
+  border: none;
+}
+
+.toc h1::before{ display: none; }
+.toc h1::after{
+  content: "";
+  display: block;
+  width: 40px;
+  height: 2px;
+  margin: 12px auto 0 auto;
+  background: var(--accent);
+}
+
+.toc-list{
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* Bloques (H1) en TOC */
+.toc-item-h1{
+  padding: 10px 0 3px 0;
+  border-bottom: none;
+  margin-top: 6px;
+}
+
+.toc-item-h1 a{
+  font-family: "Palatino Linotype", Palatino, Georgia, serif;
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  display: block;
+}
+
+/* Secciones (H2) en TOC — indentadas */
+.toc-item-h2{
+  padding: 2px 0 2px 20px;
+  border-bottom: 1px dotted rgba(28, 25, 23, 0.12);
+}
+
+.toc-item-h2 a{
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 10.5px;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  display: block;
+}
+
+.toc-item-h1 a:hover,
+.toc-item-h2 a:hover{
+  color: var(--accent);
+}
+
+/* ========================================= */
+/* BLOQUES (H1) — Páginas título             */
+/* ========================================= */
+
+h1{
+  font-family: "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-align: center;
+  margin: 240px 0 0 0;
+  line-height: 1.1;
+  color: var(--ink);
+}
+
+h1::before{
+  content: "✦";
+  display: block;
+  font-size: 18px;
+  color: var(--accent);
+  margin-bottom: 16px;
+  letter-spacing: 0.3em;
+}
+
+/* ========================================= */
+/* SECCIONES (H2) — Páginas título           */
+/* ========================================= */
+
+h2{
+  font-family: "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 24px;
+  font-weight: 700;
+  text-align: center;
+  margin: 260px 0 0 0;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  color: var(--ink-soft);
+}
+
+h2::after{
+  content: "";
+  display: block;
+  width: 40px;
+  height: 1.5px;
+  margin: 12px auto 0 auto;
+  background: var(--accent);
+  opacity: 0.7;
+}
+
+/* ========================================= */
+/* RECETAS (H3) — Nombre                     */
+/* ========================================= */
+
+h3{
+  font-family: "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 17px;
+  font-weight: 700;
+  margin: 0 0 6px 0;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  color: var(--ink);
+  text-align: center;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--line);
+}
+
+h1, h2, h3{
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+/* ========================================= */
+/* TEXTO                                     */
+/* ========================================= */
+
+p{
+  margin: 0 0 5px 0;
+  color: var(--ink);
+  orphans: 3;
+  widows: 3;
+  font-size: 11px;
+}
+
+strong{
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-weight: 650;
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+em{
+  color: var(--light);
+  font-style: normal;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 9.5px;
+  letter-spacing: 0.02em;
+}
+
+a{ color: var(--accent); text-decoration: none; }
+
+/* ========================================= */
+/* SEPARADORES                               */
+/* ========================================= */
+
+hr{
+  border: none;
+  height: 0;
+  margin: 0;
+}
+
+/* ========================================= */
+/* IMÁGENES DE RECETAS                       */
+/* ========================================= */
+
+img{
+  max-width: 100%;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+img[src*="recipe_"],
+img[src*="data:image"]{
+  width: 55%;
+  max-height: 150px;
+  object-fit: contain;
+  border-radius: var(--radius);
+  margin: 2px auto 6px auto;
+  display: block;
+}
+
+img[src*="banner"]{
+  width: 55%;
+  max-height: 150px;
+  object-fit: contain;
+  border-radius: var(--radius);
+  margin: 2px auto 6px auto;
+  display: block;
+}
+
+/* ========================================= */
+/* LISTAS — Ingredientes e instrucciones     */
+/* ========================================= */
+
+ul, ol{
+  margin: 0 0 5px 14px;
+  padding: 0;
+}
+
+li{
+  margin: 1px 0;
+  line-height: 1.4;
+  font-size: 10.5px;
+}
+
+/* Ingredientes */
+ul li::marker{
+  content: "· ";
+  color: var(--accent);
+  font-weight: 700;
+}
+
+/* Instrucciones */
+ol li::marker{
+  color: var(--accent);
+  font-weight: 700;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+}
+
+/* ========================================= */
+/* BLOCKQUOTES — Info nutricional            */
+/* ========================================= */
+
+blockquote{
+  background: var(--accent-bg);
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 4px 10px;
+  margin: 4px 0;
+  font-size: 9.5px;
+  text-align: center;
+}
+
+blockquote p{
+  margin: 0;
+  font-style: normal;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--ink-soft);
+  font-size: 9.5px;
+}
+
+/* ========================================= */
+/* MEJORAS DE IMPRESIÓN                      */
+/* ========================================= */
+
+img, blockquote{
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+/* ========================================= */
+/* TABLAS                                    */
+/* ========================================= */
+
+table{
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+  font-size: 10.5px;
+  page-break-inside: avoid;
+}
+
+table thead tr{
+  background: var(--accent);
+  color: white;
+}
+
+table th{
+  padding: 6px 10px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 9.5px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+table td{
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--line);
+}
+
+table tbody tr:nth-of-type(even){
+  background: var(--accent-bg2);
+}
+</style>
+</head>
+<body>
+
+<div class="book">
+  <h1 id="sec_1_re_ete_s_rate_cu_protein" class="cover-title">Rețete Sărate cu Proteină</h1>
+<h2 id="sec_2_peste_100_de_re_ete_s_rate_delicioase_cu_whey_protein" class="cover-subtitle">Peste 100 de Rețete Sărate Delicioase cu Whey Protein</h2>
+
+<div class="pagebreak"></div>
+
+  <div class="toc">
+    <h1>Cuprins</h1>
+    <div class="toc-list">
+      
+          <div class="toc-item">
+            <a href="#sec_3_crochete_i_bile">Crochete și Bile</a>
+          </div>
+        
+          <div class="toc-item">
+            <a href="#sec_4_dip_uri_i_tartine">Dip-uri și Tartine</a>
+          </div>
+        
+          <div class="toc-item">
+            <a href="#sec_5_empanadas_i_pl_cinte_s_rate">Empanadas și Plăcinte Sărate</a>
+          </div>
+        
+          <div class="toc-item">
+            <a href="#sec_6_toc_ni_e_proteice">Tocănițe Proteice</a>
+          </div>
+        
+          <div class="toc-item">
+            <a href="#sec_7_paste_i_p_ini_s_rate">Paste și Pâini Sărate</a>
+          </div>
+        
+          <div class="toc-item">
+            <a href="#sec_8_feluri_principale_s_rate">Feluri Principale Sărate</a>
+          </div>
+        
+          <div class="toc-item">
+            <a href="#sec_9_quiche_i_pl_cinte_s_rate">Quiche și Plăcinte Sărate</a>
+          </div>
+        
+          <div class="toc-item">
+            <a href="#sec_10_salsuri_proteice">Salsuri Proteice</a>
+          </div>
+        
+          <div class="toc-item">
+            <a href="#sec_11_supe_i_creme_s_rate">Supe și Creme Sărate</a>
+          </div>
+        
+          <div class="toc-item">
+            <a href="#sec_12_tortillas_i_omlete">Tortillas și Omlete</a>
+          </div>
+        
+    </div>
+  </div>
+
+<div class="pagebreak"></div>
+
+
+
+
+
+<div class="pagebreak"></div>
+
+
+
+
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_3_crochete_i_bile">Crochete și Bile</h1>
+
+<div class="pagebreak"></div>
+
+
+<h3>Crochete Cremoase de Pui</h3>
+<p>⏱ 45 min  ·  🍽 4 Porții  ·  💪 15g</p>
+<p class="cover-author"><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 piepturi de pui gătite și mărunțite</td>
+</tr>
+<tr>
+<td>1 ceapă mică tocată fin</td>
+</tr>
+<tr>
+<td>2 căței de usturoi tocați</td>
+</tr>
+<tr>
+<td>50g unt</td>
+</tr>
+<tr>
+<td>50g făină de grâu</td>
+</tr>
+<tr>
+<td>500ml lapte integral</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper negru măcinat după gust</td>
+</tr>
+<tr>
+<td>2 ouă bătute</td>
+</tr>
+<tr>
+<td>Pesmet pentru pane</td>
+</tr>
+<tr>
+<td>Ulei vegetal pentru prăjit</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-o tigaie mare, topește untul la foc mediu.</li>
+<li>Călește ceapa și usturoiul până devin moi.</li>
+<li>Adaugă făina și gătește timp de 1-2 minute, amestecând constant.</li>
+<li>Toarnă laptele treptat, bătând pentru a evita cocoloașele, și gătește până se îngroașă.</li>
+<li>Încorporează puiul mărunțit, sarea și piperul. Gătește încă 5 minute.</li>
+<li>Lasă aluatul de crochete la răcit în frigider timp de cel puțin 1 oră.</li>
+<li>Formează crochetele cu mâinile, trece-le prin ou bătut și apoi prin pesmet.</li>
+<li>Prăjește crochetele în ulei încins până devin aurii și crocante.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 350 kcal · Proteine: 20g · Carbohidrați: 25g · Grăsimi: 18g</p>
+</blockquote>
+<p><em>crochete, pui, cremos, sărat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Chifteluțe de Vită și Chipotle</h3>
+<p>⏱ 30 min  ·  🍽 3 Porții  ·  💪 22g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>500g carne de vită tocată slabă</td>
+</tr>
+<tr>
+<td>1 ou</td>
+</tr>
+<tr>
+<td>1/4 cană pesmet</td>
+</tr>
+<tr>
+<td>2 linguri ceapă tocată mărunt</td>
+</tr>
+<tr>
+<td>1 lingură chipotle în sos de ardei tocat</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi tocat</td>
+</tr>
+<tr>
+<td>1 linguriță chimen măcinat</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper negru măcinat după gust</td>
+</tr>
+<tr>
+<td>Ulei de măsline pentru gătit</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol mare, amestecă carnea tocată, oul, pesmetul, ceapa, chipotle, usturoiul, chimenul, sarea și piperul.</li>
+<li>Frământă ușor până când toate ingredientele sunt bine combinate.</li>
+<li>Formează chifteluțe de dimensiuni uniforme din amestec.</li>
+<li>Încinge puțin ulei de măsline într-o tigaie la foc mediu-mare.</li>
+<li>Gătește chifteluțele, întorcându-le ocazional, până când sunt rumenite pe toate părțile și gătite complet în interior.</li>
+<li>Servește chifteluțele calde ca aperitiv sau ca parte a unei mese.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 280 kcal · Proteine: 25g · Carbohidrați: 10g · Grăsimi: 15g</p>
+</blockquote>
+<p><em>chifteluțe, vită, chipotle, picant</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Crochete de Cod Prelucrate</h3>
+<p>⏱ 50 min  ·  🍽 5 Porții  ·  💪 18g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>300g de cod desărat și mărunțit</td>
+</tr>
+<tr>
+<td>1 cartof mare fiert și transformat în piure</td>
+</tr>
+<tr>
+<td>1 ou</td>
+</tr>
+<tr>
+<td>2 linguri de pătrunjel proaspăt tocat</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi tocat</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper alb măcinat după gust</td>
+</tr>
+<tr>
+<td>Făină pentru pudrat</td>
+</tr>
+<tr>
+<td>2 ouă bătute pentru panadă</td>
+</tr>
+<tr>
+<td>Pesmet pentru panadă</td>
+</tr>
+<tr>
+<td>Ulei pentru prăjit</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, amestecați codul mărunțit, piureul de cartofi, oul, pătrunjelul, usturoiul, sarea și piperul.</li>
+<li>Combinați bine toate ingredientele până obțineți un aluat omogen.</li>
+<li>Cu mâinile ușor umezite, formați crochetele.</li>
+<li>Pudrați fiecare crochetă cu făină, treceți-o prin ouă bătute și apoi prin pesmet.</li>
+<li>Prăjiți crochetele în mult ulei încins până devin aurii și crocante.</li>
+<li>Scoateți crochetele din ulei și puneți-le pe hârtie absorbantă pentru a elimina excesul de grăsime.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 320 kcal · Proteine: 18g · Carbohidrați: 28g · Grăsimi: 14g</p>
+</blockquote>
+<p><em>crochete, cod, pește, tradițional</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Biluțe Vegane de Linte cu Ierburi</h3>
+<p>⏱ 40 min  ·  🍽 4 Porții  ·  💪 12g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>200g linte fiartă</td>
+</tr>
+<tr>
+<td>1 morcov ras</td>
+</tr>
+<tr>
+<td>1/2 ceapă tocată mărunt</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi tocat</td>
+</tr>
+<tr>
+<td>3 linguri făină de ovăz</td>
+</tr>
+<tr>
+<td>2 linguri drojdie inactivă (nutrițională)</td>
+</tr>
+<tr>
+<td>1 lingură pătrunjel proaspăt tocat</td>
+</tr>
+<tr>
+<td>1 linguriță cimbru uscat</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper negru măcinat după gust</td>
+</tr>
+<tr>
+<td>Ulei de măsline pentru copt</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol mare, zdrobește ușor lintea fiartă.</li>
+<li>Adaugă morcovul ras, ceapa, usturoiul, făina de ovăz, drojdia inactivă, pătrunjelul, cimbrul, sarea și piperul.</li>
+<li>Amestecă bine toate ingredientele până obții o compoziție compactă.</li>
+<li>Formează biluțe mici din compoziție.</li>
+<li>Așază biluțele pe o tavă de copt ușor unsă cu ulei de măsline.</li>
+<li>Coace la 180°C (350°F) timp de 20-25 de minute, sau până devin aurii și ferme, întorcându-le la jumătatea timpului de coacere.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 180 kcal · Proteine: 12g · Carbohidrați: 20g · Grăsimi: 6g</p>
+</blockquote>
+<p><em>biluțe vegane, linte, sănătos, ierburi</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Crochete crocante de Jamón Ibérico</h3>
+<p>⏱ 60 min  ·  🍽 4 Porții  ·  💪 16g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>100g de jamón ibérico tocat fin</td>
+</tr>
+<tr>
+<td>1 ceapă mică tocată fin</td>
+</tr>
+<tr>
+<td>50g de unt</td>
+</tr>
+<tr>
+<td>50g de făină de grâu</td>
+</tr>
+<tr>
+<td>500ml de lapte integral</td>
+</tr>
+<tr>
+<td>Nucșoară rasă după gust</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper alb măcinat după gust</td>
+</tr>
+<tr>
+<td>2 ouă bătute</td>
+</tr>
+<tr>
+<td>Pesmet fin pentru pane</td>
+</tr>
+<tr>
+<td>Ulei de măsline pentru prăjit</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-o tigaie, topește untul la foc mediu.</li>
+<li>Călește ceapa până devine transparentă, apoi adaugă jamón ibérico și gătește încă 2 minute.</li>
+<li>Încorporează făina și gătește, amestecând, timp de 1 minut pentru a forma un roux.</li>
+<li>Toarnă laptele treptat, bătând pentru a evita cocoloașele, și gătește până se îngroașă și bechamelul devine fin.</li>
+<li>Asezonează cu nucșoară, sare și piper. Lasă compoziția să se răcească la frigider timp de cel puțin 2 ore.</li>
+<li>Formează crochetele din compoziția rece.</li>
+<li>Trece fiecare crochetă prin făină, ou bătut și pesmet.</li>
+<li>Prăjește crochetele în ulei de măsline încins până devin aurii.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 380 kcal · Proteine: 16g · Carbohidrați: 22g · Grăsimi: 24g</p>
+</blockquote>
+<p><em>crochete, jamón ibérico, gourmet, spaniol</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Chiftele de Ton cu Maioneză de Casă</h3>
+<p>⏱ 35 min  ·  🍽 3 Porții  ·  💪 20g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 conserve de ton în ulei, scurse</td>
+</tr>
+<tr>
+<td>1 ou</td>
+</tr>
+<tr>
+<td>50g pesmet</td>
+</tr>
+<tr>
+<td>2 linguri maioneză de casă</td>
+</tr>
+<tr>
+<td>1 lingură pătrunjel proaspăt tocat</td>
+</tr>
+<tr>
+<td>1 linguriță pudră de ceapă</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper negru măcinat după gust</td>
+</tr>
+<tr>
+<td>Ulei vegetal pentru prăjit</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, fărâmițați tonul scurs.</li>
+<li>Adăugați oul, pesmetul, maioneza, pătrunjelul, pudra de ceapă, sarea și piperul.</li>
+<li>Amestecați bine toate ingredientele până se formează o compoziție manejabilă.</li>
+<li>Formați mici bile din compoziție.</li>
+<li>Încălziți ulei vegetal într-o tigaie la foc mediu-mare.</li>
+<li>Prăjiți chiftelele de ton, rotindu-le, până devin aurii pe toate părțile.</li>
+<li>Scoateți chiftelele din ulei și așezați-le pe hârtie absorbantă.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 250 kcal · Proteine: 20g · Carbohidrați: 15g · Grăsimi: 12g</p>
+</blockquote>
+<p><em>chiftele, ton, mare, rapid</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Crochete de creveți cu usturoi</h3>
+<p>⏱ 40 min · 🍽 4 porții · 💪 17g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>200g de creveți curățați și tocați</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi tocat</td>
+</tr>
+<tr>
+<td>2 linguri de ulei de măsline</td>
+</tr>
+<tr>
+<td>50g de unt</td>
+</tr>
+<tr>
+<td>50g de făină de grâu</td>
+</tr>
+<tr>
+<td>500ml de lapte</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Pătrunjel proaspăt tocat</td>
+</tr>
+<tr>
+<td>2 ouă bătute</td>
+</tr>
+<tr>
+<td>Pesmet</td>
+</tr>
+<tr>
+<td>Ulei pentru prăjit</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-o tigaie, călește usturoiul în ulei de măsline timp de 1 minut. Adaugă creveții și gătește până își schimbă culoarea.</li>
+<li>Scoate creveții și usturoiul, rezervă-i.</li>
+<li>În aceeași tigaie, topește untul și adaugă făina. Gătește timp de 1-2 minute.</li>
+<li>Toarnă laptele treptat, amestecând pentru a forma un sos béchamel gros. Asezonează cu sare.</li>
+<li>Încorporează creveții și usturoiul în sosul béchamel. Lasă compoziția să se răcească la frigider.</li>
+<li>Formează crochetele, trece-le prin ou bătut și apoi prin pesmet.</li>
+<li>Prăjește-le în ulei încins până devin aurii.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 360 kcal · Proteine: 17g · Carbohidrați: 24g · Grăsimi: 19g</p>
+</blockquote>
+<p><em>crochete, creveți, usturoi, fructe de mare</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Chifteluțe de Quinoa și Legume</h3>
+<p>⏱ 35 min  ·  🍽 4 Porții  ·  💪 10g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>150g quinoa fiartă</td>
+</tr>
+<tr>
+<td>1/2 ardei roșu tocat</td>
+</tr>
+<tr>
+<td>1/2 ceapă roșie tocată</td>
+</tr>
+<tr>
+<td>1 dovlecel mic ras</td>
+</tr>
+<tr>
+<td>2 linguri pătrunjel proaspăt tocat</td>
+</tr>
+<tr>
+<td>2 linguri făină de năut</td>
+</tr>
+<tr>
+<td>1 linguriță pudră de curry</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper negru măcinat după gust</td>
+</tr>
+<tr>
+<td>Spray de gătit pentru copt</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, amestecă quinoa fiartă, ardeiul roșu, ceapa roșie, dovlecelul ras și pătrunjelul.</li>
+<li>Adaugă făina de năut, pudra de curry, sarea și piperul.</li>
+<li>Amestecă bine până când toate ingredientele sunt integrate și amestecul este manevrabil.</li>
+<li>Formează chifteluțe de dimensiuni mici spre medii.</li>
+<li>Așază chifteluțele pe o tavă de copt tapetată cu hârtie de copt și pulverizează cu spray de gătit.</li>
+<li>Coace la 200°C (400°F) timp de 15-20 de minute, sau până devin aurii și crocante, întorcându-le la jumătatea timpului de coacere.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 190 kcal · Proteine: 10g · Carbohidrați: 25g · Grăsimi: 5g</p>
+</blockquote>
+<p><em>chifteluțe, quinoa, vegetarian, sănătos</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Crochete de porc iberic și măr</h3>
+<p>⏱ 55 min · 🍽 4 porții · 💪 14g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>150g de carne de porc iberic tocată fin</td>
+</tr>
+<tr>
+<td>1 măr mic ras</td>
+</tr>
+<tr>
+<td>1/4 ceapă tocată fin</td>
+</tr>
+<tr>
+<td>50g de unt</td>
+</tr>
+<tr>
+<td>50g de făină de grâu</td>
+</tr>
+<tr>
+<td>400ml de supă de pui</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+<tr>
+<td>2 ouă bătute</td>
+</tr>
+<tr>
+<td>Pesmet</td>
+</tr>
+<tr>
+<td>Ulei pentru prăjit</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-o tigaie, călește carnea de porc iberic până devine aurie. Adaugă ceapa și gătește până devine transparentă. Încorporează mărul ras și gătește timp de 2 minute.</li>
+<li>Adaugă untul și făina. Gătește, amestecând, timp de 1-2 minute.</li>
+<li>Toarnă supa de pui treptat, bătând pentru a obține un sos bechamel gros. Asezonează cu sare și piper.</li>
+<li>Lasă aluatul să se răcească în frigider timp de cel puțin 1 oră.</li>
+<li>Formează crochetele, trece-le prin ou bătut și apoi prin pesmet.</li>
+<li>Prăjește crochetele în ulei încins până devin aurii și crocante.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 370 kcal · Proteine: 14g · Carbohidrați: 20g · Grăsimi: 25g</p>
+</blockquote>
+<p><em>crochete, porc iberic, măr, fructe</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Chifteluțe de Pui și Broccoli la Cuptor</h3>
+<p>⏱ 30 min · 🍽 3 Porții · 💪 23g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>300g piept de pui tocat mărunt</td>
+</tr>
+<tr>
+<td>100g broccoli fiert și tocat</td>
+</tr>
+<tr>
+<td>1 ou</td>
+</tr>
+<tr>
+<td>3 linguri pesmet</td>
+</tr>
+<tr>
+<td>1 lingură parmezan ras</td>
+</tr>
+<tr>
+<td>1/2 cățel de usturoi tocat</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+<tr>
+<td>Spray de ulei de măsline</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, combinați puiul tocat, broccoli tocat, oul, pesmetul, parmezanul, usturoiul tocat, sarea și piperul.</li>
+<li>Amestecați bine până când toate ingredientele sunt integrate.</li>
+<li>Formați chifteluțe mici din amestec.</li>
+<li>Așezați chifteluțele pe o tavă de copt acoperită cu hârtie de copt și pulverizați cu spray de ulei de măsline.</li>
+<li>Coaceți la 200°C (400°F) timp de 15-20 de minute, sau până devin aurii și bine gătite, întorcându-le la jumătatea timpului de coacere.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 220 kcal · Proteine: 23g · Carbohidrați: 12g · Grăsimi: 9g</p>
+</blockquote>
+<p><em>chifteluțe, pui, broccoli, la cuptor</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_4_dip_uri_i_tartine">Dip-uri și Tartine</h1>
+
+<div class="pagebreak"></div>
+
+
+<h3>Hummus Cremă din Năut</h3>
+<p>⏱ 15 min  ·  🍽 6 Porții  ·  💪 8g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 conserve (400g fiecare) de năut fiert, scurs și clătit</td>
+</tr>
+<tr>
+<td>1/4 cană tahini</td>
+</tr>
+<tr>
+<td>1/4 cană suc proaspăt de lămâie</td>
+</tr>
+<tr>
+<td>2 căței de usturoi tocați</td>
+</tr>
+<tr>
+<td>2 linguri ulei de măsline extravirgin</td>
+</tr>
+<tr>
+<td>1/4 cană apă rece (sau mai mult, dacă este necesar)</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper negru proaspăt măcinat după gust</td>
+</tr>
+<tr>
+<td>Boia dulce pentru decorare (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune năutul scurs într-un robot de bucătărie.</li>
+<li>Adaugă tahini, suc de lămâie și cățeii de usturoi.</li>
+<li>Procesează până obții o pastă groasă.</li>
+<li>Cu robotul pornit, adaugă încet uleiul de măsline și apa rece până la obținerea consistenței dorite.</li>
+<li>Condimentează cu sare și piper după gust. Amestecă bine.</li>
+<li>Transferă hummusul într-un bol pentru servire.</li>
+<li>Stropește cu puțin ulei de măsline și presară boia dulce, dacă dorești.</li>
+<li>Servește cu pâine pita, legume crude sau biscuiți sărați.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 180 kcal · Proteine: 8g · Carbohidrați: 20g · Grăsimi: 8g</p>
+</blockquote>
+<p><em>vegan, fără gluten, ușor, aperitiv</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Dip de Avocado și Coriandru Picant</h3>
+<p>⏱ 10 min · 🍽 4 Porții · 💪 3g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 avocado coapte</td>
+</tr>
+<tr>
+<td>1/4 cană coriandru proaspăt tocat</td>
+</tr>
+<tr>
+<td>1 jalapeño mic, fără semințe și tocat fin</td>
+</tr>
+<tr>
+<td>2 linguri suc proaspăt de lămâie verde</td>
+</tr>
+<tr>
+<td>1 cățel mic de usturoi, tocat</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper negru după gust</td>
+</tr>
+<tr>
+<td>Roșii cherry tăiate pe jumătate pentru garnitură (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Tăiați avocado pe jumătate, scoateți sâmburele și extrageți pulpa cu o lingură într-un bol.</li>
+<li>Zdrobește avocado cu o furculiță până obțineți o consistență rustică.</li>
+<li>Adăugați coriandrul tocat, jalapeño tocat și sucul de lămâie verde.</li>
+<li>Încorporați cățelul de usturoi tocat.</li>
+<li>Amestecați toate ingredientele până sunt bine combinate.</li>
+<li>Asezonați cu sare și piper după gust.</li>
+<li>Gustați și ajustați condimentele dacă este necesar.</li>
+<li>Serviți imediat cu chipsuri, crudități sau ca garnitură.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 150 kcal · Proteine: 3g · Carbohidrați: 15g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>vegan, fără gluten, rapid, mexican</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Cremă de Brânză Tartinabilă cu Ierburi Proaspete</h3>
+<p>⏱ 5 min  ·  🍽 8 Porții  ·  💪 5g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 pachet (225g) cremă de brânză, la temperatura camerei</td>
+</tr>
+<tr>
+<td>2 linguri pătrunjel proaspăt tocat</td>
+</tr>
+<tr>
+<td>1 lingură ceapă verde proaspătă tocată</td>
+</tr>
+<tr>
+<td>1 linguriță mărar proaspăt tocat</td>
+</tr>
+<tr>
+<td>1/4 linguriță pudră de usturoi</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper negru după gust</td>
+</tr>
+<tr>
+<td>Coajă de lămâie (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol de mărime medie, pune crema de brânză moale.</li>
+<li>Adaugă pătrunjelul, ceapa verde și mărarul tocate.</li>
+<li>Încorporează pudra de usturoi.</li>
+<li>Amestecă toate ingredientele cu o spatulă sau o lingură până sunt bine combinate și ierburile sunt distribuite uniform.</li>
+<li>Asezonează cu sare și piper negru după gust.</li>
+<li>Dacă dorești, adaugă coaja de lămâie și amestecă.</li>
+<li>Transferă crema tartinabilă într-un bol pentru servire.</li>
+<li>Servește cu pâine prăjită, covrigi sau biscuiți.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 120 kcal · Proteine: 5g · Carbohidrați: 4g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>vegetarian, ușor, aperitiv, franțuzesc</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Dip Fierbinte de Spanac și Anghinare</h3>
+<p>⏱ 25 min  ·  🍽 8 Porții  ·  💪 7g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 pachet (225g) de cremă de brânză, înmuiată</td>
+</tr>
+<tr>
+<td>1/2 cană de maioneză</td>
+</tr>
+<tr>
+<td>1/2 cană de smântână</td>
+</tr>
+<tr>
+<td>1/2 cană de parmezan ras</td>
+</tr>
+<tr>
+<td>1/2 cană de mozzarella rasă</td>
+</tr>
+<tr>
+<td>1 conservă (400g) de inimi de anghinare conservate, scurse și tocate</td>
+</tr>
+<tr>
+<td>1 cană de spanac congelat, dezghețat și bine scurs</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi tocat</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălziți cuptorul la 190°C (375°F).</li>
+<li>Într-un bol mare, combinați crema de brânză înmuiată, maioneza și smântâna.</li>
+<li>Adăugați parmezanul, mozzarella, inimile de anghinare tocate și spanacul bine scurs.</li>
+<li>Încorporați usturoiul tocat.</li>
+<li>Amestecați bine până când toate ingredientele sunt combinate.</li>
+<li>Condimentați cu sare și piper după gust.</li>
+<li>Turnați amestecul într-o tavă de copt unsă ușor.</li>
+<li>Coaceți timp de 20-25 de minute, sau până când este fierbinte și auriu pe margini. Serviți fierbinte.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 250 kcal · Proteine: 7g · Carbohidrați: 10g · Grăsimi: 20g</p>
+</blockquote>
+<p><em>vegetarian, fierbinte, de împărțit, italian</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Tzatziki Grecesc Răcoritor</h3>
+<p>⏱ 15 min · 🍽 5 Porții · 💪 4g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 castravete mare, ras și bine scurs</td>
+</tr>
+<tr>
+<td>1 cană de iaurt grecesc simplu, neîndulcit</td>
+</tr>
+<tr>
+<td>2 căței de usturoi, zdrobiți</td>
+</tr>
+<tr>
+<td>2 linguri de mărar proaspăt tocat</td>
+</tr>
+<tr>
+<td>1 lingură de suc proaspăt de lămâie</td>
+</tr>
+<tr>
+<td>1 lingură de ulei de măsline extravirgin</td>
+</tr>
+<tr>
+<td>Sare, după gust</td>
+</tr>
+<tr>
+<td>Piper negru, după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Radeți castravetele și puneți-l într-o sită. Apăsați cu mâinile pentru a elimina cât mai mult lichid posibil. Repetați dacă este necesar.</li>
+<li>Într-un bol de mărime medie, combinați iaurtul grecesc, castravetele ras și scurs, și cățeii de usturoi zdrobiți.</li>
+<li>Adăugați mărarul proaspăt tocat și sucul de lămâie.</li>
+<li>Încorporați uleiul de măsline extravirgin.</li>
+<li>Amestecați toate ingredientele până se omogenizează bine.</li>
+<li>Asezonați cu sare și piper negru, după gust.</li>
+<li>Acoperiți bolul și dați la frigider pentru cel puțin 30 de minute pentru a permite aromelor să se îmbine.</li>
+<li>Serviți rece cu pâine pita, gyros, legume crude sau salate.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 90 kcal · Proteine: 4g · Carbohidrați: 8g · Grăsimi: 4g</p>
+</blockquote>
+<p><em>vegetarian, fără gluten, răcoritor, grecesc</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Hummus de Ardei Copți</h3>
+<p>⏱ 30 min  ·  🍽 6 Porții  ·  💪 6g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 ardei roșii mari</td>
+</tr>
+<tr>
+<td>1 conservă (400g) de năut fiert, scurs și clătit</td>
+</tr>
+<tr>
+<td>1/4 cană de tahini</td>
+</tr>
+<tr>
+<td>2 linguri de ulei de măsline extra virgin</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi</td>
+</tr>
+<tr>
+<td>1 lingură de suc de lămâie</td>
+</tr>
+<tr>
+<td>1/2 linguriță de chimen măcinat</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Pătrunjel proaspăt tocat pentru garnitură (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălzește cuptorul la 200°C (400°F).</li>
+<li>Așază ardeii roșii întregi pe o tavă de copt și coace-i la cuptor timp de 20-25 de minute, sau până când pielea este arsă și bulește.</li>
+<li>Scoate ardeii din cuptor, pune-i într-un bol și acoperă-i cu folie de plastic. Lasă-i să se odihnească timp de 10-15 minute pentru a se înmuia.</li>
+<li>Odată ce ardeii sunt suficient de reci pentru a fi manipulați, curăță-i de coajă, scoate semințele și taie-i bucăți.</li>
+<li>Pune ardeii copți într-un robot de bucătărie împreună cu năutul fiert, tahini, uleiul de măsline, cățelul de usturoi, sucul de lămâie și chimenul.</li>
+<li>Procesează până obții o pastă fină și omogenă.</li>
+<li>Asezonează cu sare după gust.</li>
+<li>Transferă hummusul într-un bol pentru servire. Decorează cu pătrunjel proaspăt tocat, dacă dorești. Servește cu pâine sau legume.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 190 kcal · Proteine: 6g · Carbohidrați: 25g · Grăsimi: 9g</p>
+</blockquote>
+<p><em>vegan, fără gluten, copt, aperitiv</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Dip de Edamame și Ghimbir Picant</h3>
+<p>⏱ 10 min  ·  🍽 5 Porții  ·  💪 10g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 căni de edamame congelat, decongelat și curățat</td>
+</tr>
+<tr>
+<td>2 linguri de sos de soia cu conținut scăzut de sodiu</td>
+</tr>
+<tr>
+<td>1 lingură de ulei de susan prăjit</td>
+</tr>
+<tr>
+<td>1 linguriță de ghimbir proaspăt ras</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi tocat</td>
+</tr>
+<tr>
+<td>1 linguriță de oțet de orez</td>
+</tr>
+<tr>
+<td>1/2 linguriță de fulgi de ardei iute roșu (opțional)</td>
+</tr>
+<tr>
+<td>Semințe de susan prăjite pentru garnitură (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un robot de bucătărie, pune edamame decongelat și curățat.</li>
+<li>Adaugă sosul de soia, uleiul de susan prăjit și ghimbirul proaspăt ras.</li>
+<li>Încorporează cățelul de usturoi tocat și oțetul de orez.</li>
+<li>Procesează până obții o consistență rustică sau fină, în funcție de preferință.</li>
+<li>Dacă dorești o notă picantă, adaugă fulgii de ardei iute roșu și amestecă.</li>
+<li>Gustă și ajustează condimentele dacă este necesar.</li>
+<li>Transferă dip-ul într-un bol pentru servire.</li>
+<li>Garnisește cu semințe de susan prăjite, dacă dorești. Servește cu legume crocante sau wontonuri prăjite.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 130 kcal · Proteine: 10g · Carbohidrați: 12g · Grăsimi: 5g</p>
+</blockquote>
+<p><em>vegan, fără gluten, asiatic, sănătos</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Pate de Ciuperci și Nuci</h3>
+<p>⏱ 20 min  ·  🍽 7 Porții  ·  💪 5g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>250g ciuperci proaspete, tocate</td>
+</tr>
+<tr>
+<td>1/2 ceapă mică, tocată</td>
+</tr>
+<tr>
+<td>2 căței de usturoi, tocați</td>
+</tr>
+<tr>
+<td>1/2 cană nuci tocate</td>
+</tr>
+<tr>
+<td>2 linguri pesmet</td>
+</tr>
+<tr>
+<td>1 lingură pătrunjel proaspăt tocat</td>
+</tr>
+<tr>
+<td>1 lingură sos de soia</td>
+</tr>
+<tr>
+<td>1 lingură ulei de măsline</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+<tr>
+<td>Cimbru proaspăt tocat (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Încălzește uleiul de măsline într-o tigaie mare la foc mediu.</li>
+<li>Adaugă ceapa tocată și sotează până devine translucidă.</li>
+<li>Încorporează ciupercile tocate și usturoiul tocat. Gătește până când ciupercile își eliberează lichidul și se reduc.</li>
+<li>Adaugă nucile tocate în tigaie și gătește încă câteva minute.</li>
+<li>Ia tigaia de pe foc. Transferă amestecul într-un robot de bucătărie.</li>
+<li>Adaugă pesmetul, pătrunjelul tocat, sosul de soia și cimbrul, dacă îl folosești.</li>
+<li>Procesează până obții o consistență rustică de pate. Dacă este prea uscat, adaugă o linguriță de apă sau supă.</li>
+<li>Asezonează cu sare și piper după gust. Servește rece cu pâine prăjită sau pâine rustică.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 140 kcal · Proteine: 5g · Carbohidrați: 10g · Grăsimi: 9g</p>
+</blockquote>
+<p><em>vegan, rustic, aperitiv, pământiu</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Guacamole Clasic cu Atingere de Coriandru și Lime</h3>
+<p>⏱ 10 min  ·  🍽 4 Porții  ·  💪 2g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3 avocado coapte</td>
+</tr>
+<tr>
+<td>1/4 cană de ceapă roșie tocată mărunt</td>
+</tr>
+<tr>
+<td>2 linguri de coriandru proaspăt tocat</td>
+</tr>
+<tr>
+<td>1 ardei jalapeño mic, fără semințe și tocat (opțional)</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi, tocat foarte fin</td>
+</tr>
+<tr>
+<td>Suc de la 1 lime</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Roșii cubulețe pentru decor (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Tăiați avocado pe jumătate, scoateți sâmburele și extrageți pulpa cu o lingură într-un bol mediu.</li>
+<li>Zdrobește pulpa de avocado cu o furculiță până obții consistența dorită (cu bucăți sau mai fină).</li>
+<li>Adaugă ceapa roșie tocată, coriandrul tocat și jalapeño (dacă îl folosești).</li>
+<li>Încorporează usturoiul tocat foarte fin.</li>
+<li>Stoarce sucul de lime peste amestec.</li>
+<li>Condimentează cu sare după gust.</li>
+<li>Amestecă ușor toate ingredientele, asigurându-te că nu zdrobești prea tare avocado.</li>
+<li>Servește imediat cu tortilla chips, fajitas sau ca garnitură. Decorează cu roșii cubulețe dacă dorești.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 160 kcal · Proteine: 2g · Carbohidrați: 16g · Grăsimi: 11g</p>
+</blockquote>
+<p><em>vegan, fără gluten, ușor, mexican</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Dip de Morcov Copt cu Chimen</h3>
+<p>⏱ 35 min  ·  🍽 5 Porții  ·  💪 3g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3 morcovi medii, curățați și tăiați bucăți</td>
+</tr>
+<tr>
+<td>1 lingură de ulei de măsline</td>
+</tr>
+<tr>
+<td>1/2 linguriță de chimen măcinat</td>
+</tr>
+<tr>
+<td>1/4 linguriță de boia afumată</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper negru după gust</td>
+</tr>
+<tr>
+<td>1/4 cană de iaurt natur sau tahini (pentru o variantă vegană)</td>
+</tr>
+<tr>
+<td>Pătrunjel proaspăt tocat pentru garnitură</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălziți cuptorul la 200°C (400°F).</li>
+<li>Într-un bol, amestecați bucățile de morcov cu uleiul de măsline, chimenul, boiaua afumată, sare și piper.</li>
+<li>Așezați morcovii pe o tavă de copt într-un singur strat.</li>
+<li>Coaceți timp de 25-30 de minute, sau până când morcovii sunt fragezi și ușor caramelizați.</li>
+<li>Lăsați morcovii copți să se răcească ușor.</li>
+<li>Transferați morcovii copți într-un robot de bucătărie.</li>
+<li>Adăugați iaurtul natur sau tahini și procesați până obțineți o consistență fină.</li>
+<li>Serviți dipul cald sau la temperatura camerei. Garnisiți cu pătrunjel proaspăt tocat. Ideal cu pâine pita sau crudități.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 100 kcal · Proteine: 3g · Carbohidrați: 15g · Grăsimi: 4g</p>
+</blockquote>
+<p><em>vegan, fără gluten, copt, vegetarian</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_5_empanadas_i_pl_cinte_s_rate">Empanadas și Plăcinte Sărate</h1>
+
+<div class="pagebreak"></div>
+
+
+<h3>Empanadas de Carne cu Cartofi</h3>
+<p>⏱ 45 min · 🍽 12 Porții · 💪 25g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>500g carne de vită tocată</td>
+</tr>
+<tr>
+<td>2 cartofi medii, curățați și tăiați cubulețe mici</td>
+</tr>
+<tr>
+<td>1 ceapă mare, tocată mărunt</td>
+</tr>
+<tr>
+<td>2 căței de usturoi, tocați</td>
+</tr>
+<tr>
+<td>1 linguriță chimen măcinat</td>
+</tr>
+<tr>
+<td>1 linguriță boia dulce</td>
+</tr>
+<tr>
+<td>1/2 linguriță oregano uscat</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+<tr>
+<td>24 foi de empanada</td>
+</tr>
+<tr>
+<td>1 ou bătut pentru uns</td>
+</tr>
+<tr>
+<td>Ulei vegetal pentru prăjit</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-o tigaie mare, încălziți puțin ulei și căliți ceapa și usturoiul până devin translucide.</li>
+<li>Adăugați carnea tocată și gătiți, sfărâmând-o, până devine rumenită.</li>
+<li>Încorporați cartofii cubulețe, chimenul, boiaua, oregano, sare și piper. Gătiți timp de aproximativ 10 minute până când cartofii sunt moi.</li>
+<li>Lăsați umplutura să se răcească complet.</li>
+<li>Puneți o porție de umplutură în centrul fiecărei foi de empanada.</li>
+<li>Umeziți marginile cu apă, îndoiți foaia pe jumătate și sigilați marginile apăsând cu o furculiță.</li>
+<li>Ungeți empanadele cu ou bătut.</li>
+<li>Prăjiți empanadele în ulei încins până devin aurii pe ambele părți. Scurgeți pe hârtie absorbantă.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 350 kcal · Proteine: 25g · Carbohidrați: 30g · Grăsimi: 15g</p>
+</blockquote>
+<p><em>empanadas, carne, cartofi, de casă</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Cremă de Pui cu Legume</h3>
+<p>⏱ 50 min  ·  🍽 6 Porții  ·  💪 30g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>500g piept de pui fiert și sfărâmat</td>
+</tr>
+<tr>
+<td>1 cană mazăre (proaspătă sau congelată)</td>
+</tr>
+<tr>
+<td>1 cană morcovi, tăiați cubulețe mici</td>
+</tr>
+<tr>
+<td>1 ceapă medie, tocată</td>
+</tr>
+<tr>
+<td>2 căței de usturoi, tocați</td>
+</tr>
+<tr>
+<td>2 linguri unt</td>
+</tr>
+<tr>
+<td>2 linguri făină de grâu</td>
+</tr>
+<tr>
+<td>1.5 căni lapte</td>
+</tr>
+<tr>
+<td>1/2 cană brânză cheddar rasă</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+<tr>
+<td>1 foaie de aluat fraged sau foietaj</td>
+</tr>
+<tr>
+<td>1 ou bătut pentru uns</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălzește cuptorul la 190°C (375°F).</li>
+<li>Într-o tigaie mare, topește untul și călește ceapa și usturoiul până devin moi.</li>
+<li>Adaugă morcovii și gătește timp de 5 minute.</li>
+<li>Încorporează făina și gătește timp de 1 minut, amestecând constant.</li>
+<li>Treptat, toarnă laptele amestecând pentru a evita formarea cocoloașelor. Gătește până se îngroașă.</li>
+<li>Adaugă puiul sfărâmat, mazărea, brânza cheddar, sare și piper. Amestecă bine.</li>
+<li>Așază aluatul fraged într-o tavă de plăcintă. Toarnă umplutura de pui peste aluat.</li>
+<li>Unge marginile aluatului cu ou bătut. Coace timp de 25-30 de minute, sau până când aluatul este auriu și umplutura bolborosește.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 420 kcal · Proteină: 30g · Carbohidrați: 35g · Grăsime: 18g</p>
+</blockquote>
+<p><em>plăcintă sărată, pui, legume, cremos</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Empanadilla de Ton cu Ou Fierbinte</h3>
+<p>⏱ 35 min · 🍽 16 Porții · 💪 18g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 conserve de ton în ulei, scurse</td>
+</tr>
+<tr>
+<td>3 ouă fierte tari, tocate</td>
+</tr>
+<tr>
+<td>1/2 ceapă roșie, tocată foarte mărunt</td>
+</tr>
+<tr>
+<td>2 linguri de maioneză</td>
+</tr>
+<tr>
+<td>1 lingură de pătrunjel proaspăt tocat</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+<tr>
+<td>32 de foi mici de empanada</td>
+</tr>
+<tr>
+<td>Ulei vegetal pentru prăjit</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, amestecați tonul sfărâmat cu ouăle fierte tari tocate.</li>
+<li>Adăugați ceapa roșie, maioneza și pătrunjelul tocat.</li>
+<li>Asezonați cu sare și piper după gust. Amestecați bine până obțineți o pastă uniformă.</li>
+<li>Puneți câte o linguriță din umplutură în centrul fiecărei foi de empanada.</li>
+<li>Udați marginile cu apă, pliați foaia și sigilați marginile cu o furculiță.</li>
+<li>Încălziți suficient ulei vegetal într-o tigaie.</li>
+<li>Prăjiți empanadele în tranșe până devin aurii și crocante pe ambele părți.</li>
+<li>Scurgeți-le pe hârtie absorbantă înainte de servire.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 280 kcal · Proteine: 18g · Carbohidrați: 22g · Grăsimi: 14g</p>
+</blockquote>
+<p><em>empanade, ton, ou, aperitiv</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Tarte de Praz și Brânză de Capră</h3>
+<p>⏱ 40 min · 🍽 6 Porții · 💪 15g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 prazuri medii, doar partea albă și verde deschis, spălate și tăiate felii subțiri</td>
+</tr>
+<tr>
+<td>1 lingură ulei de măsline</td>
+</tr>
+<tr>
+<td>150g brânză de capră sfărâmată</td>
+</tr>
+<tr>
+<td>3 ouă</td>
+</tr>
+<tr>
+<td>200ml smântână pentru gătit</td>
+</tr>
+<tr>
+<td>1 linguriță cimbru uscat</td>
+</tr>
+<tr>
+<td>Sare și piper negru proaspăt măcinat</td>
+</tr>
+<tr>
+<td>1 foaie aluat foietaj</td>
+</tr>
+<tr>
+<td>Un pumn de nuci tocate (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălzește cuptorul la 180°C (350°F).</li>
+<li>Într-o tigaie, încălzește uleiul de măsline și călește prazul la foc mediu-mic până când este foarte fraged și ușor rumenit.</li>
+<li>Întinde aluatul foietaj într-o formă de tartă și presează ușor pe fund și pe margini.</li>
+<li>Într-un bol separat, bate ouăle cu smântâna, cimbrul, sarea și piperul.</li>
+<li>Adaugă prazul călit și brânza de capră sfărâmată în amestecul de ouă. Dacă folosești, adaugă nucile tocate.</li>
+<li>Toarnă amestecul peste aluatul foietaj.</li>
+<li>Coace timp de 30-35 de minute, sau până când centrul este ferm și suprafața este aurie.</li>
+<li>Lasă să se răcească ușor înainte de servire.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 380 kcal · Proteine: 15g · Carbohidrați: 25g · Grăsimi: 25g</p>
+</blockquote>
+<p><em>tartă sărată, praz, brânză de capră, vegetariană</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Empanadas de Spanac și Ricotta</h3>
+<p>⏱ 40 min  ·  🍽 12 Porții  ·  💪 12g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>300g spanac proaspăt, opărit și bine scurs</td>
+</tr>
+<tr>
+<td>250g brânză ricotta</td>
+</tr>
+<tr>
+<td>50g brânză parmezan rasă</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi, tocat mărunt</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+<tr>
+<td>Un praf de nucșoară</td>
+</tr>
+<tr>
+<td>24 foi de empanada</td>
+</tr>
+<tr>
+<td>1 ou bătut pentru uns</td>
+</tr>
+<tr>
+<td>Ulei vegetal pentru prăjit</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Tocăm mărunt spanacul scurs.</li>
+<li>Într-un bol, amestecăm spanacul tocat cu ricotta, parmezanul ras, usturoiul tocat, sare, piper și nucșoară.</li>
+<li>Umplem fiecare foaie de empanada cu o lingură de amestec de spanac și ricotta.</li>
+<li>Umezim marginile cu apă, îndoim foaia și sigilăm marginile apăsând cu o furculiță.</li>
+<li>Ungem empanadele cu ou bătut.</li>
+<li>Încălzim ulei vegetal într-o tigaie la foc mediu-spre-mare.</li>
+<li>Prăjim empanadele în tranșe până devin aurii și crocante.</li>
+<li>Scurgem pe hârtie absorbantă înainte de a servi.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 300 kcal · Proteine: 12g · Carbohidrați: 28g · Grăsimi: 15g</p>
+</blockquote>
+<p><em>empanade, spanac, ricotta, vegetarian</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Prăjitură cu Somon Afumat și Mărar</h3>
+<p>⏱ 45 min  ·  🍽 8 Porții  ·  💪 22g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>200g somon afumat, tăiat bucăți</td>
+</tr>
+<tr>
+<td>250g cremă de brânză, la temperatura camerei</td>
+</tr>
+<tr>
+<td>3 ouă</td>
+</tr>
+<tr>
+<td>1/2 cană lapte</td>
+</tr>
+<tr>
+<td>2 linguri de mărar proaspăt tocat</td>
+</tr>
+<tr>
+<td>1 lingură suc de lămâie</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+<tr>
+<td>1 foaie aluat fraged</td>
+</tr>
+<tr>
+<td>Câteva felii subțiri de lămâie și mărar pentru decor</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălzește cuptorul la 180°C (350°F).</li>
+<li>Tapetează o formă de tartă cu aluatul fraged.</li>
+<li>Într-un bol, bate crema de brânză până devine fină.</li>
+<li>Adaugă ouăle unul câte unul, bătând bine după fiecare adăugare.</li>
+<li>Încorporează laptele, mărarul tocat, sucul de lămâie, sarea și piperul. Amestecă până la omogenizare.</li>
+<li>Așază bucățile de somon afumat pe fundul formei tapetate cu aluat.</li>
+<li>Toarnă amestecul de cremă de brânză peste somon.</li>
+<li>Coace timp de 35-40 de minute, sau până când centrul este ferm și suprafața ușor rumenită. Decorează cu felii de lămâie și mărar.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 450 kcal · Proteine: 22g · Carbohidrați: 20g · Grăsimi: 30g</p>
+</blockquote>
+<p><em>prăjitură sărată, somon, mărar, pește</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Empanadas de Ciuperci și Ceapă Caramelizată</h3>
+<p>⏱ 40 min  ·  🍽 16 Porții  ·  💪 8g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>300g ciuperci, feliate</td>
+</tr>
+<tr>
+<td>2 cepe mari, tăiate julienne fină</td>
+</tr>
+<tr>
+<td>2 linguri ulei de măsline</td>
+</tr>
+<tr>
+<td>1 lingură oțet balsamic</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+<tr>
+<td>1 linguriță cimbru proaspăt tocat</td>
+</tr>
+<tr>
+<td>32 foi mici de empanadas</td>
+</tr>
+<tr>
+<td>Apă pentru sigilare</td>
+</tr>
+<tr>
+<td>Ulei pentru prăjit</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-o tigaie, încălzește uleiul de măsline la foc mediu-mic. Adaugă ceapa și gătește lent până devine aurie și caramelizată (aproximativ 20-25 minute).</li>
+<li>Adaugă ciupercile feliate în tigaia cu ceapa. Gătește până când ciupercile își eliberează apa și devin aurii.</li>
+<li>Încorporează oțetul balsamic, sarea, piperul și cimbrul. Gătește încă 2 minute.</li>
+<li>Lasă umplutura să se răcească.</li>
+<li>Pune o linguriță din umplutură în centrul fiecărei foi de empanada.</li>
+<li>Umezește marginile cu apă, îndoaie foaia și sigilează marginile cu o furculiță.</li>
+<li>Încinge suficient ulei vegetal într-o tigaie.</li>
+<li>Prăjește empanadele până devin aurii și crocante pe ambele părți. Scurge pe hârtie absorbantă.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 250 kcal · Proteine: 8g · Carbohidrați: 30g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>empanadas, ciuperci, ceapă caramelizată, vegetarian</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Plăcintă de Curcan și Legume de Crăciun</h3>
+<p>⏱ 60 min · 🍽 8 Porții · 💪 28g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>400g carne de curcan tocată</td>
+</tr>
+<tr>
+<td>1 ceapă mare, tocată</td>
+</tr>
+<tr>
+<td>2 morcovi, tăiați cubulețe mici</td>
+</tr>
+<tr>
+<td>1 tulpină de țelină, tocată</td>
+</tr>
+<tr>
+<td>2 căței de usturoi, tocați</td>
+</tr>
+<tr>
+<td>1 cană supă de curcan</td>
+</tr>
+<tr>
+<td>1 lingură făină de grâu</td>
+</tr>
+<tr>
+<td>1/2 linguriță salvie uscată</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+<tr>
+<td>2 foi aluat fraged sau foietaj</td>
+</tr>
+<tr>
+<td>1 ou bătut pentru uns</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălziți cuptorul la 190°C (375°F).</li>
+<li>Într-o tigaie mare, rumeniți carnea de curcan tocată. Scurgeți excesul de grăsime.</li>
+<li>Adăugați ceapa, morcovii, țelina și usturoiul în tigaie. Sotați timp de aproximativ 5-7 minute, până când legumele sunt fragede.</li>
+<li>Presărați făina peste amestec și gătiți timp de 1 minut, amestecând.</li>
+<li>Turnați treptat supa de curcan, amestecând pentru a evita formarea cocoloașelor. Aduceți la fierbere și gătiți până se îngroașă.</li>
+<li>Adăugați salvia, sarea și piperul. Gătiți încă 5 minute.</li>
+<li>Tapetați o formă de tartă cu o foaie de aluat. Turnați umplutura de curcan.</li>
+<li>Acoperiți cu a doua foaie de aluat, sigilând marginile. Faceți tăieturi în partea de sus pentru a permite aburului să iasă. Ungeți cu ou bătut. Coaceți timp de 30-35 de minute, sau până când aluatul este auriu și crocant.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 480 kcal · Proteine: 28g · Carbohidrați: 38g · Grăsimi: 22g</p>
+</blockquote>
+<p><em>plăcintă sărată, curcan, crăciun, legume</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Empanadas de Ciuperci Portobello și Cimbru</h3>
+<p>⏱ 35 min  ·  🍽 12 Porții  ·  💪 5g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>300g ciuperci portobello, curățate și tocate</td>
+</tr>
+<tr>
+<td>1 ceapă mică, tocată fin</td>
+</tr>
+<tr>
+<td>2 căței de usturoi, tocați</td>
+</tr>
+<tr>
+<td>2 linguri ulei de măsline</td>
+</tr>
+<tr>
+<td>1 lingură cimbru proaspăt tocat</td>
+</tr>
+<tr>
+<td>Sare și piper negru proaspăt măcinat</td>
+</tr>
+<tr>
+<td>24 foi de empanada</td>
+</tr>
+<tr>
+<td>Apă pentru sigilat</td>
+</tr>
+<tr>
+<td>Ulei vegetal pentru prăjit</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-o tigaie, încinge uleiul de măsline și călește ceapa și usturoiul până devin moi și aromate.</li>
+<li>Adaugă ciupercile portobello tocate și gătește până când își eliberează apa și se rumenesc.</li>
+<li>Încorporează cimbrul proaspăt, sarea și piperul. Gătește încă 2 minute.</li>
+<li>Lasă umplutura să se răcească.</li>
+<li>Pune câte o lingură de umplutură în centrul fiecărei foi de empanada.</li>
+<li>Umezește marginile cu apă, pliază foaia și sigilează marginile apăsând cu o furculiță.</li>
+<li>Încinge suficient ulei vegetal într-o tigaie la foc mediu-alto.</li>
+<li>Prăjește empanadele în tranșe până devin aurii și crocante pe ambele părți. Scurge-le pe hârtie absorbantă.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 260 kcal · Proteine: 5g · Carbohidrați: 25g · Grăsimi: 14g</p>
+</blockquote>
+<p><em>empanade, portobello, ciuperci, vegetarian</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Plăcintă cu Spanac, Feta și Ardei Roșii Copți</h3>
+<p>⏱ 45 min  ·  🍽 6 Porții  ·  💪 18g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>300g spanac proaspăt, blanșat și bine scurs</td>
+</tr>
+<tr>
+<td>150g brânză feta sfărâmată</td>
+</tr>
+<tr>
+<td>1 ardei roșu mare, copt, curățat de coajă și tocat</td>
+</tr>
+<tr>
+<td>1 ceapă roșie mică, tocată fin</td>
+</tr>
+<tr>
+<td>3 ouă</td>
+</tr>
+<tr>
+<td>200ml iaurt grecesc natural</td>
+</tr>
+<tr>
+<td>1 linguriță oregano uscat</td>
+</tr>
+<tr>
+<td>Sare și piper negru după gust</td>
+</tr>
+<tr>
+<td>1 foaie aluat filo sau foitaj</td>
+</tr>
+<tr>
+<td>Ulei de măsline</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălzește cuptorul la 180°C (350°F).</li>
+<li>Într-un bol, amestecă spanacul bine scurs și tocat cu brânza feta sfărâmată, ardeii roșii copți tocați și ceapa roșie tocată.</li>
+<li>Într-un alt bol, bate ouăle cu iaurtul grecesc, oregano, sare și piper până obții un amestec omogen.</li>
+<li>Toarnă amestecul lichid peste amestecul de spanac și feta. Integrează totul bine.</li>
+<li>Acoperă o formă de tartă cu aluatul filo sau foitaj, ungând fiecare strat cu ulei de măsline pentru a deveni crocant.</li>
+<li>Toarnă umplutura peste aluatul pregătit.</li>
+<li>Coace timp de 35-40 de minute, sau până când umplutura este fermă și suprafața aurie și crocantă.</li>
+<li>Lasă să se răcească ușor înainte de servire.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 390 kcal · Proteine: 18g · Carbohidrați: 28g · Grăsimi: 24g</p>
+</blockquote>
+<p><em>plăcintă sărată, spanac, feta, vegetariană</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_6_toc_ni_e_proteice">Tocănițe Proteice</h1>
+
+<div class="pagebreak"></div>
+
+
+<h3>Tocăniță de Linte și Chorizo Picant</h3>
+<p>⏱ 45 min · 🍽 4 Porții · 💪 25g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>250g linte brună, înmuiată</td>
+</tr>
+<tr>
+<td>150g chorizo spaniol picant, feliat</td>
+</tr>
+<tr>
+<td>1 ceapă mare, tocată</td>
+</tr>
+<tr>
+<td>2 căței de usturoi, tocați</td>
+</tr>
+<tr>
+<td>1 ardei roșu, tăiat cubulețe</td>
+</tr>
+<tr>
+<td>1 morcov, feliat</td>
+</tr>
+<tr>
+<td>1 conservă (400g) roșii pasate</td>
+</tr>
+<tr>
+<td>750ml supă de pui</td>
+</tr>
+<tr>
+<td>1 linguriță boia dulce</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+<tr>
+<td>Ulei de măsline</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-o oală mare, încălziți puțin ulei de măsline și căliți chorizo până devine auriu.</li>
+<li>Adăugați ceapa, usturoiul, ardeiul roșu și morcovul. Gătiți până când legumele sunt moi.</li>
+<li>Incorporați lintea înmuiată și scursă, boiaua dulce și roșiile pasate.</li>
+<li>Turnați supa de pui și aduceți la fierbere.</li>
+<li>Reduceți focul, acoperiți și lăsați să fiarbă la foc mic timp de 30-35 de minute, sau până când lintea este fragedă.</li>
+<li>Asezonați cu sare și piper după gust.</li>
+<li>Serviți fierbinte.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 450 kcal · Proteine: 25g · Carbohidrați: 40g · Grăsimi: 18g</p>
+</blockquote>
+<p><em>linte, chorizo, tocăniță, picant, spaniol</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Tocăniță de Vită cu Cartofi și Mazăre</h3>
+<p>⏱ 90 min · 🍽 6 Porții · 💪 30g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>800g carne de vită pentru tocăniță, tăiată cuburi</td>
+</tr>
+<tr>
+<td>4 cartofi medii, curățați și tăiați cuburi</td>
+</tr>
+<tr>
+<td>1 ceapă mare, tocată</td>
+</tr>
+<tr>
+<td>3 morcovi, tăiați rondele groase</td>
+</tr>
+<tr>
+<td>200g mazăre (proaspătă sau congelată)</td>
+</tr>
+<tr>
+<td>2 căței de usturoi, tocați</td>
+</tr>
+<tr>
+<td>1 conservă (400g) roșii pasate</td>
+</tr>
+<tr>
+<td>500ml supă de vită</td>
+</tr>
+<tr>
+<td>1 foaie de dafin</td>
+</tr>
+<tr>
+<td>1 crenguță de cimbru</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+<tr>
+<td>Ulei de măsline</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-o oală mare și groasă, încinge ulei de măsline și rumenește carnea de vită pe toate părțile. Scoate-o și pune-o deoparte.</li>
+<li>În aceeași oală, călește ceapa până devine translucidă.</li>
+<li>Adaugă morcovii și usturoiul, gătește pentru încă câteva minute.</li>
+<li>Adaugă carnea de vită rumenită, roșiile pasate, supa de vită, foaia de dafin și cimbrul.</li>
+<li>Adu la fierbere, apoi redu focul, acoperă și lasă să fiarbă la foc mic timp de 1 oră și 15 minute, sau până când carnea este fragedă.</li>
+<li>Adaugă cartofii și gătește pentru încă 20-25 de minute, până devin fragezi.</li>
+<li>Adaugă mazărea și mai gătește timp de 5 minute.</li>
+<li>Condimentează cu sare și piper după gust. Servește fierbinte.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 520 kcal · Proteine: 30g · Carbohidrați: 45g · Grăsimi: 22g</p>
+</blockquote>
+<p><em>vită, tocăniță, cartofi, mazăre, de casă</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Tocăniță de Pui cu Curry Roșu Thai</h3>
+<p>⏱ 35 min  ·  🍽 4 Porții  ·  💪 28g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>400g piept de pui, tăiat cuburi</td>
+</tr>
+<tr>
+<td>2 linguri pastă de curry roșu thailandez</td>
+</tr>
+<tr>
+<td>1 conservă (400ml) lapte de cocos</td>
+</tr>
+<tr>
+<td>1 ardei gras roșu, tăiat fâșii</td>
+</tr>
+<tr>
+<td>1 ardei gras verde, tăiat fâșii</td>
+</tr>
+<tr>
+<td>1 ceapă roșie, tăiată sferturi</td>
+</tr>
+<tr>
+<td>100g broccoli, desfăcut în buchețele</td>
+</tr>
+<tr>
+<td>1 lingură sos de pește</td>
+</tr>
+<tr>
+<td>1 linguriță zahăr de palmier</td>
+</tr>
+<tr>
+<td>Frunze de busuioc thailandez pentru decor</td>
+</tr>
+<tr>
+<td>Ulei vegetal</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un wok sau o tigaie mare, încinge puțin ulei vegetal și călește pasta de curry roșu timp de 1-2 minute, până devine aromatică.</li>
+<li>Adaugă laptele de cocos și amestecă bine pentru a dizolva pasta de curry.</li>
+<li>Adu la fierbere ușoară și adaugă cuburile de pui.</li>
+<li>Gătește timp de 5-7 minute, sau până când puiul este aproape gătit.</li>
+<li>Încorporează ardeii grași, ceapa roșie și broccoli. Gătește timp de încă 5-7 minute, până când legumele sunt fragede, dar crocante.</li>
+<li>Adaugă sosul de pește și zahărul de palmier. Amestecă bine.</li>
+<li>Gătește timp de încă 1-2 minute pentru a permite aromelor să se îmbine.</li>
+<li>Servește fierbinte, decorat cu frunze de busuioc thailandez.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 480 kcal · Proteine: 28g · Carbohidrați: 25g · Grăsimi: 28g</p>
+</blockquote>
+<p><em>pui, curry, thailandez, picant, sotat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Chiftele de Curcan în Sos de Roșii și Busuioc</h3>
+<p>⏱ 40 min  ·  🍽 4 Porții  ·  💪 22g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>500g carne de curcan tocată</td>
+</tr>
+<tr>
+<td>1 ou</td>
+</tr>
+<tr>
+<td>1/4 cană pesmet</td>
+</tr>
+<tr>
+<td>2 linguri pătrunjel proaspăt tocat</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi, tocat</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+<tr>
+<td>1 conservă (800g) roșii zdrobite</td>
+</tr>
+<tr>
+<td>1 ceapă mică, tocată mărunt</td>
+</tr>
+<tr>
+<td>2 căței de usturoi, tocați</td>
+</tr>
+<tr>
+<td>1 linguriță oregano uscat</td>
+</tr>
+<tr>
+<td>Frunze de busuioc proaspăt pentru decor</td>
+</tr>
+<tr>
+<td>Ulei de măsline</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol mare, amestecați carnea de curcan tocată, oul, pesmetul, pătrunjelul, 1 cățel de usturoi tocat, sare și piper.</li>
+<li>Formați chiftele mici din amestec.</li>
+<li>Într-o tigaie mare, încălziți puțin ulei de măsline și rumeniți chiftelele pe toate părțile. Scoateți-le și puneți-le deoparte.</li>
+<li>În aceeași tigaie, căliți ceapa tocată până devine transparentă.</li>
+<li>Adăugați cei 2 căței de usturoi tocați și oregano, gătiți încă 1 minut.</li>
+<li>Adăugați roșiile zdrobite și aduceți la fierbere.</li>
+<li>Puneți chiftelele înapoi în tigaie cu sosul de roșii. Reduceți focul, acoperiți și gătiți la foc mic timp de 20-25 de minute, până când chiftelele sunt gătite complet.</li>
+<li>Serviți fierbinți, decorate cu frunze de busuioc proaspăt. Ideal cu paste sau piure de cartofi.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 420 kcal · Proteine: 22g · Carbohidrați: 30g · Grăsimi: 20g</p>
+</blockquote>
+<p><em>curcan, chiftele, roșii, busuioc, italian</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Somon la Cuptor cu Sparanghel și Lămâie</h3>
+<p>⏱ 25 min  ·  🍽 2 Porții  ·  💪 35g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 fileuri de somon (aprox. 150g fiecare)</td>
+</tr>
+<tr>
+<td>200g de sparanghel proaspăt, cu capetele lemnoase îndepărtate</td>
+</tr>
+<tr>
+<td>1 lămâie, tăiată felii subțiri</td>
+</tr>
+<tr>
+<td>2 căței de usturoi, feliați</td>
+</tr>
+<tr>
+<td>2 linguri de ulei de măsline</td>
+</tr>
+<tr>
+<td>Sare și piper negru proaspăt măcinat după gust</td>
+</tr>
+<tr>
+<td>Mărar proaspăt tocat (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălzește cuptorul la 200°C (400°F).</li>
+<li>Pe o tavă de copt, așază sparanghelul și condimentează-l cu sare, piper și puțin ulei de măsline.</li>
+<li>Așază fileurile de somon peste sparanghel.</li>
+<li>Unge somonul cu ulei de măsline, condimentează cu sare și piper. Așază feliile de lămâie și feliile de usturoi deasupra fiecărui fileu.</li>
+<li>Coace timp de 12-15 minute, sau până când somonul este gătit și se sfărâmă ușor cu o furculiță.</li>
+<li>Scoate din cuptor și, dacă dorești, presară cu mărar proaspăt tocat.</li>
+<li>Servește imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 400 kcal · Proteine: 35g · Carbohidrați: 10g · Grăsimi: 25g</p>
+</blockquote>
+<p><em>somon, pește, sparanghel, lămâie, sănătos</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Tocană de năut cu cod și ardei</h3>
+<p>⏱ 50 min · 🍽 4 Porții · 💪 26g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>400g năut fiert</td>
+</tr>
+<tr>
+<td>300g cod desărat și sfărâmat</td>
+</tr>
+<tr>
+<td>1 ceapă mare, tocată</td>
+</tr>
+<tr>
+<td>2 căței de usturoi, tocați</td>
+</tr>
+<tr>
+<td>1 ardei roșu, tăiat cubulețe</td>
+</tr>
+<tr>
+<td>1 ardei verde, tăiat cubulețe</td>
+</tr>
+<tr>
+<td>1 conservă (400g) roșii tocate</td>
+</tr>
+<tr>
+<td>500ml supă de pește sau apă</td>
+</tr>
+<tr>
+<td>1 linguriță boia dulce</td>
+</tr>
+<tr>
+<td>Un vârf de cuțit de șofran (opțional)</td>
+</tr>
+<tr>
+<td>Pătrunjel proaspăt tocat</td>
+</tr>
+<tr>
+<td>Ulei de măsline</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-o oală mare, încălziți ulei de măsline și căliți ceapa până devine aurie.</li>
+<li>Adăugați usturoiul tocat, ardeii roșu și verde. Gătiți până se înmoaie.</li>
+<li>Încorporați boia dulce și șofranul (dacă se folosește). Amestecați scurt.</li>
+<li>Adăugați roșiile tocate, năutul fiert și supa de pește (sau apa).</li>
+<li>Aduceți la fierbere, apoi reduceți focul și lăsați să fiarbă încet timp de 20 de minute.</li>
+<li>Adăugați codul sfărâmat și gătiți încă 5-7 minute, până când codul este gătit.</li>
+<li>Gustați și ajustați sarea, dacă este necesar (codul este deja sărat).</li>
+<li>Serviți fierbinte, presărat cu pătrunjel proaspăt tocat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 430 kcal · Proteine: 26g · Carbohidrați: 45g · Grăsimi: 15g</p>
+</blockquote>
+<p><em>cod, năut, tocană, ardei, mare și munte</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Chili con Carne de Vită și Fasole Neagră</h3>
+<p>⏱ 55 min  ·  🍽 6 Porții  ·  💪 28g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>500g carne de vită tocată</td>
+</tr>
+<tr>
+<td>1 ceapă mare, tocată</td>
+</tr>
+<tr>
+<td>2 căței de usturoi, tocați</td>
+</tr>
+<tr>
+<td>1 ardei verde, tocat</td>
+</tr>
+<tr>
+<td>1 ardei roșu, tocat</td>
+</tr>
+<tr>
+<td>1 conservă (400g) fasole neagră, clătită și scursă</td>
+</tr>
+<tr>
+<td>1 conservă (400g) porumb, scurs</td>
+</tr>
+<tr>
+<td>1 conservă (400g) roșii pasate</td>
+</tr>
+<tr>
+<td>2 linguri pudră de chili</td>
+</tr>
+<tr>
+<td>1 linguriță chimion</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+<tr>
+<td>Ulei vegetal</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-o oală mare, încălziți puțin ulei vegetal și căliți ceapa până devine moale.</li>
+<li>Adăugați carnea tocată și gătiți, sfărâmând-o cu o lingură, până se rumenește. Scurgeți excesul de grăsime dacă este necesar.</li>
+<li>Adăugați usturoiul tocat și ardeii verde și roșu. Gătiți timp de 5-7 minute până devin moi.</li>
+<li>Adăugați roșiile pasate, pudra de chili și chimionul. Amestecați bine.</li>
+<li>Adăugați fasolea neagră și porumbul.</li>
+<li>Aduceți la fierbere, apoi reduceți focul, acoperiți și lăsați să fiarbă la foc mic timp de cel puțin 30 de minute, permițând aromelor să se amestece.</li>
+<li>Condimentați cu sare și piper după gust.</li>
+<li>Serviți cald, cu garniturile preferate, cum ar fi orez, smântână sau brânză rasă.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 460 kcal · Proteine: 28g · Carbohidrați: 40g · Grăsimi: 20g</p>
+</blockquote>
+<p><em>chili, vită, fasole, mexican, picant</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Pui cu Usturoi și Ciuperci</h3>
+<p>⏱ 30 min  ·  🍽 3 Porții  ·  💪 32g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>400g piept de pui, tăiat cuburi</td>
+</tr>
+<tr>
+<td>200g ciuperci, feliate</td>
+</tr>
+<tr>
+<td>6 căței de usturoi, feliați grosier</td>
+</tr>
+<tr>
+<td>1/2 cană vin alb sec</td>
+</tr>
+<tr>
+<td>1/4 cană supă de pui</td>
+</tr>
+<tr>
+<td>2 linguri pătrunjel proaspăt tocat</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+<tr>
+<td>Ulei de măsline</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-o tigaie mare, încălziți puțin ulei de măsline la foc mediu-înalt.</li>
+<li>Adăugați cuburile de pui și rumeniți-le pe toate părțile. Scoateți puiul din tigaie și rezervați-l.</li>
+<li>În aceeași tigaie, adăugați puțin mai mult ulei dacă este necesar, și căliți ciupercile până devin aurii.</li>
+<li>Adăugați usturoiul feliat și gătiți timp de 1-2 minute, până devine parfumat, dar nu ars.</li>
+<li>Turnați vinul alb și curățați fundul tigăii pentru a desprinde bucățile rumenite.</li>
+<li>Lăsați vinul să fiarbă la foc mic și să se reducă la jumătate.</li>
+<li>Puneți puiul înapoi în tigaie, adăugați supa de pui și condimentați cu sare și piper.</li>
+<li>Gătiți la foc mic timp de 5-7 minute, sau până când puiul este bine gătit și sosul s-a îngroșat ușor. Adăugați pătrunjelul proaspăt la final. Serviți fierbinte.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 380 kcal · Proteine: 32g · Carbohidrați: 10g · Grăsimi: 20g</p>
+</blockquote>
+<p><em>pui, ciuperci, usturoi, spaniolă, rapid</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Tocăniță de Curcan cu Rădăcinoase</h3>
+<p>⏱ 75 min  ·  🍽 5 Porții  ·  💪 27g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>600g pulpe de curcan dezosate, tăiate cuburi</td>
+</tr>
+<tr>
+<td>2 morcovi mari, tăiați felii groase</td>
+</tr>
+<tr>
+<td>2 napi, curățați și tăiați cuburi</td>
+</tr>
+<tr>
+<td>1 ceapă mare, tocată</td>
+</tr>
+<tr>
+<td>3 căței de usturoi, tocați</td>
+</tr>
+<tr>
+<td>1 conservă (400g) de roșii tăiate cuburi</td>
+</tr>
+<tr>
+<td>750ml supă de curcan</td>
+</tr>
+<tr>
+<td>1 crenguță de rozmarin proaspăt</td>
+</tr>
+<tr>
+<td>1 linguriță cimbru uscat</td>
+</tr>
+<tr>
+<td>Sare și piper negru după gust</td>
+</tr>
+<tr>
+<td>Ulei de măsline</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-o oală mare și groasă, încălziți ulei de măsline și rumeniți cuburile de curcan pe toate părțile. Scoateți și rezervați.</li>
+<li>În aceeași oală, căliți ceapa până devine fragedă.</li>
+<li>Adăugați morcovii, napeii și usturoiul. Gătiți pentru câteva minute în plus.</li>
+<li>Încorporați roșiile tăiate cuburi, supa de curcan, crenguța de rozmarin și cimbrul uscat.</li>
+<li>Aduceți la fierbere, apoi puneți curcanul înapoi în oală. Reduceți focul, acoperiți și fierbeți la foc mic timp de 1 oră, sau până când curcanul și legumele sunt fragede.</li>
+<li>Scoateți crenguța de rozmarin.</li>
+<li>Condimentați cu sare și piper negru după gust.</li>
+<li>Serviți fierbinte.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 440 kcal · Proteine: 27g · Carbohidrați: 35g · Grăsimi: 18g</p>
+</blockquote>
+<p><em>curcan, tocăniță, legume, rădăcinoase, toamnă</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Lasagna de Carne cu Beșamel Ușoară</h3>
+<p>⏱ 60 min · 🍽 8 Porții · 💪 24g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>500g carne de vită tocată</td>
+</tr>
+<tr>
+<td>1 ceapă mare, tocată</td>
+</tr>
+<tr>
+<td>2 căței de usturoi, tocați</td>
+</tr>
+<tr>
+<td>1 conservă (800g) de roșii zdrobite</td>
+</tr>
+<tr>
+<td>1 linguriță oregano uscat</td>
+</tr>
+<tr>
+<td>12 foi de lasagna (nefierte)</td>
+</tr>
+<tr>
+<td>250g brânză mozzarella rasă</td>
+</tr>
+<tr>
+<td>100g brânză parmezan rasă</td>
+</tr>
+<tr>
+<td>Pentru beșamel ușoară: 50g unt, 50g făină, 600ml lapte degresat, nucșoară, sare și piper</td>
+</tr>
+<tr>
+<td>Ulei de măsline</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălzește cuptorul la 180°C (350°F).</li>
+<li>Într-o tigaie mare, încălzește ulei de măsline și călește ceapa până devine transparentă. Adaugă usturoiul și gătește încă 1 minut.</li>
+<li>Adaugă carnea tocată și gătește, sfărâmând-o, până devine rumenită. Scurge excesul de grăsime.</li>
+<li>Adaugă roșiile zdrobite și oregano. Lasă să fiarbă la foc mic timp de 15-20 de minute, amestecând ocazional.</li>
+<li>Pregătește beșamelul: topește untul într-o oală, adaugă făina și gătește timp de 1 minut. Adaugă laptele treptat, bătând constant pentru a evita cocoloașele. Gătește până se îngroașă. Asezonează cu sare, piper și nucșoară.</li>
+<li>Într-o tavă de copt, pune un strat subțire de sos de carne, apoi un strat de foi de lasagna.</li>
+<li>Acoperă cu un strat de sos de carne, apoi un strat de beșamel și presară brânză mozzarella și parmezan.</li>
+<li>Repetă straturile până termini ingredientele, terminând cu beșamel și brânză.</li>
+<li>Acoperă tava cu folie de aluminiu și coace timp de 25 de minute. Îndepărtează folia de aluminiu și coace încă 15-20 de minute, sau până când este spumoasă și rumenită.</li>
+<li>Lasă să se odihnească câteva minute înainte de servire.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 550 kcal · Proteine: 24g · Carbohidrați: 45g · Grăsimi: 28g</p>
+</blockquote>
+<p><em>lasagna, carne, beșamel, italiană, la cuptor</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_7_paste_i_p_ini_s_rate">Paste și Pâini Sărate</h1>
+
+<div class="pagebreak"></div>
+
+
+<h3>Empanadas de Pui și Porumb</h3>
+<p>⏱ 45 min  ·  🍽 12 Porții  ·  💪 15g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 căni făină de grâu</td>
+</tr>
+<tr>
+<td>1 linguriță sare</td>
+</tr>
+<tr>
+<td>1/2 cană unt vegetal</td>
+</tr>
+<tr>
+<td>1/2 cană apă rece</td>
+</tr>
+<tr>
+<td>2 piepturi de pui fierte și mărunțite</td>
+</tr>
+<tr>
+<td>1 conservă porumb dulce, scurs</td>
+</tr>
+<tr>
+<td>1/2 ceapă tocată fin</td>
+</tr>
+<tr>
+<td>2 căței de usturoi tocați</td>
+</tr>
+<tr>
+<td>1/4 cană coriandru proaspăt tocat</td>
+</tr>
+<tr>
+<td>1 linguriță chimion</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+<tr>
+<td>1 ou bătut (pentru uns)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol mare, amestecați făina și sarea. Adăugați untul vegetal și lucrați cu degetele până obțineți o textură nisipoasă.</li>
+<li>Adăugați treptat apa rece și amestecați până formați un aluat moale. Acoperiți cu folie de plastic și lăsați la frigider timp de 30 de minute.</li>
+<li>Între timp, într-o tigaie, căliți ceapa și usturoiul în puțin ulei până devin translucide.</li>
+<li>Adăugați puiul mărunțit, porumbul, coriandrul, chimionul, sare și piper. Gătiți timp de 5 minute.</li>
+<li>Împărțiți aluatul în 12 porții. Întindeți fiecare porție într-un cerc.</li>
+<li>Puneți o porție de umplutură în centrul fiecărui cerc de aluat. Îndoiți aluatul pe jumătate și sigilați marginile prin presare.</li>
+<li>Așezați empanadele pe o tavă de copt. Ungeți cu ou bătut.</li>
+<li>Coaceți la 180°C (350°F) timp de 20-25 de minute sau până devin aurii.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 350 kcal · Proteine: 15g · Carbohidrați: 35g · Grăsimi: 16g</p>
+</blockquote>
+<p><em>empanade, pui, porumb, la cuptor</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Pâine cu Roșii Uscate și Rozmarin cu Brânză Feta</h3>
+<p>⏱ 120 min  ·  🍽 8 Porții  ·  💪 12g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3 căni făină albă de grâu puternică</td>
+</tr>
+<tr>
+<td>1 linguriță sare</td>
+</tr>
+<tr>
+<td>1 plic drojdie uscată activă (7g)</td>
+</tr>
+<tr>
+<td>1 1/4 căni apă călduță</td>
+</tr>
+<tr>
+<td>2 linguri ulei de măsline extra virgin</td>
+</tr>
+<tr>
+<td>1/2 cană roșii uscate tocate</td>
+</tr>
+<tr>
+<td>2 linguri rozmarin proaspăt tocat</td>
+</tr>
+<tr>
+<td>1/2 cană brânză feta sfărâmată</td>
+</tr>
+<tr>
+<td>1 lingură semințe de susan (pentru decorare)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol mare, dizolvă drojdia în apa călduță cu un praf de zahăr. Lasă să stea timp de 5-10 minute până devine spumoasă.</li>
+<li>Adaugă făina, sarea și uleiul de măsline. Amestecă până se formează un aluat.</li>
+<li>Frământă pe o suprafață înfăinată timp de 8-10 minute, până când este neted și elastic.</li>
+<li>Încorporează roșiile uscate, rozmarinul și brânza feta în aluat, frământând ușor pentru a le distribui.</li>
+<li>Pune aluatul într-un bol ușor uns, acoperă și lasă să crească într-un loc cald timp de 1 oră, sau până când își dublează volumul.</li>
+<li>Degazează aluatul și modelează-l sub formă de pâine rotundă. Pune-l pe o tavă de copt cu hârtie de pergament.</li>
+<li>Acoperă și lasă să crească pentru încă 30 de minute.</li>
+<li>Preîncălzește cuptorul la 200°C (400°F). Fă câteva tăieturi pe partea de sus a pâinii și presară semințe de susan. Coace timp de 30-35 de minute.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 320 kcal · Proteine: 12g · Carbohidrați: 50g · Grăsimi: 9g</p>
+</blockquote>
+<p><em>pâine, roșii uscate, rozmarin, brânză feta</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Focaccia cu Măsline și Ardei Roșii</h3>
+<p>⏱ 90 min  ·  🍽 6 Porții  ·  💪 8g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3 căni făină de pâine</td>
+</tr>
+<tr>
+<td>1 linguriță sare</td>
+</tr>
+<tr>
+<td>1 plic drojdie uscată activă (7g)</td>
+</tr>
+<tr>
+<td>1 1/4 căni apă călduță</td>
+</tr>
+<tr>
+<td>1/4 cană ulei de măsline extravirgin, plus extra pentru uns și stropit</td>
+</tr>
+<tr>
+<td>1/2 cană măsline negre fără sâmburi, tăiate pe jumătate</td>
+</tr>
+<tr>
+<td>1/2 ardei roșu copt, tăiat fâșii</td>
+</tr>
+<tr>
+<td>Rozmarin proaspăt (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol mare, dizolvă drojdia în apa călduță. Lasă să stea 5-10 minute.</li>
+<li>Adaugă făina, sarea și 1/4 cană de ulei de măsline. Amestecă până obții un aluat lipicios.</li>
+<li>Toarnă aluatul într-o tavă de copt pătrată sau dreptunghiulară (aproximativ 23x33 cm) unsă cu ulei de măsline.</li>
+<li>Cu degetele unse cu ulei, întinde aluatul pentru a acoperi tava. Lasă să crească într-un loc călduț timp de 30-45 de minute.</li>
+<li>Preîncălzește cuptorul la 220°C (425°F).</li>
+<li>Cu vârfurile degetelor, fă adâncituri în aluat.</li>
+<li>Distribuie măslinele și fâșiile de ardei roșu peste aluat. Stropește generos cu ulei de măsline și, dacă dorești, presară rozmarin proaspăt.</li>
+<li>Coace timp de 20-25 de minute, sau până când este aurie și bine coaptă.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 380 kcal · Proteine: 8g · Carbohidrați: 45g · Grăsimi: 18g</p>
+</blockquote>
+<p><em>focaccia, măsline, ardei, italiană</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Rulouri sărate cu scorțișoară, șuncă și brânză</h3>
+<p>⏱ 60 min  ·  🍽 10 Porții  ·  💪 10g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 1/2 căni făină de grâu</td>
+</tr>
+<tr>
+<td>1/2 linguriță sare</td>
+</tr>
+<tr>
+<td>1 plic drojdie uscată instant (5g)</td>
+</tr>
+<tr>
+<td>1 cană lapte călduț</td>
+</tr>
+<tr>
+<td>2 linguri unt topit</td>
+</tr>
+<tr>
+<td>1/2 cană șuncă fiartă tocată</td>
+</tr>
+<tr>
+<td>1 cană brânză cheddar rasă</td>
+</tr>
+<tr>
+<td>1 lingură chives proaspăt tocat</td>
+</tr>
+<tr>
+<td>1 ou bătut (pentru uns)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol mare, amestecă făina, sarea și drojdia.</li>
+<li>Adaugă laptele călduț și untul topit. Amestecă până obții un aluat moale.</li>
+<li>Frământă pe o suprafață ușor înfăinată timp de 5-7 minute.</li>
+<li>Pune aluatul într-un bol uns, acoperă și lasă-l să crească într-un loc călduț timp de 30 de minute.</li>
+<li>Preîncălzește cuptorul la 180°C (350°F).</li>
+<li>Întinde aluatul într-un dreptunghi. Presară uniform șunca tocată, brânza rasă și chives-ul.</li>
+<li>Rulează aluatul strâns pe partea lungă. Taie ruloul în 10 felii.</li>
+<li>Așază feliile pe o tavă de copt unsă. Unge cu ou bătut și coace timp de 20-25 de minute, sau până devin aurii.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 280 kcal · Proteine: 10g · Carbohidrați: 30g · Grăsimi: 13g</p>
+</blockquote>
+<p><em>rulouri cu scorțișoară, sărat, șuncă, brânză</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Pizza Albă cu Spanac și Ricotta</h3>
+<p>⏱ 40 min  ·  🍽 4 Porții  ·  💪 18g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 blat de pizza pre-copt</td>
+</tr>
+<tr>
+<td>1/2 cană brânză ricotta</td>
+</tr>
+<tr>
+<td>1/4 cană parmezan ras</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi tocat</td>
+</tr>
+<tr>
+<td>1 cană spanac proaspăt</td>
+</tr>
+<tr>
+<td>Sare și piper negru după gust</td>
+</tr>
+<tr>
+<td>1 lingură ulei de măsline</td>
+</tr>
+<tr>
+<td>Opțional: fulgi de ardei iute</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălziți cuptorul conform instrucțiunilor de pe blat.</li>
+<li>Într-un bol mic, amestecați brânza ricotta, parmezanul, usturoiul tocat, sarea și piperul.</li>
+<li>Întindeți uniform acest amestec pe blatul de pizza.</li>
+<li>Distribuiți spanacul proaspăt peste stratul de ricotta.</li>
+<li>Stropiți cu ulei de măsline și, dacă doriți, adăugați fulgi de ardei iute.</li>
+<li>Coaceți conform instrucțiunilor de pe blat, sau până când este fierbinte și clocotind.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 300 kcal · Proteine: 18g · Carbohidrați: 25g · Grăsimi: 15g</p>
+</blockquote>
+<p><em>pizza, spanac, ricotta, vegetariană</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Pâine Integrală de Porumb cu Ardei Poblano și Brânză Oaxaca</h3>
+<p>⏱ 50 min · 🍽 9 Porții · 💪 9g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 1/2 căni făină integrală de porumb</td>
+</tr>
+<tr>
+<td>1 cană făină integrală de grâu</td>
+</tr>
+<tr>
+<td>2 lingurițe praf de copt</td>
+</tr>
+<tr>
+<td>1 linguriță sare</td>
+</tr>
+<tr>
+<td>2 ouă</td>
+</tr>
+<tr>
+<td>1/4 cană miere sau sirop de arțar</td>
+</tr>
+<tr>
+<td>1/3 cană ulei vegetal</td>
+</tr>
+<tr>
+<td>1 1/2 căni lapte</td>
+</tr>
+<tr>
+<td>2 ardei poblano copți, curățați de coajă, semințe și tocați</td>
+</tr>
+<tr>
+<td>1 cană brânză Oaxaca rasă</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălzește cuptorul la 190°C (375°F). Unge și tapetează cu făină o tavă de cozonac (23x13 cm).</li>
+<li>Într-un bol mare, amestecă făinurile, praful de copt și sarea.</li>
+<li>Într-un alt bol, bate ouăle, mierea, uleiul vegetal și laptele.</li>
+<li>Adaugă ingredientele lichide peste cele uscate și amestecă până la combinare. Nu amesteca excesiv.</li>
+<li>Încorporează ușor ardeii poblano tocați și brânza Oaxaca.</li>
+<li>Toarnă aluatul în tava pregătită.</li>
+<li>Coace timp de 35-40 de minute, sau până când o scobitoare introdusă în centru iese curată.</li>
+<li>Lasă să se răcească în tavă timp de 10 minute înainte de a o scoate pe un grătar.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 290 kcal · Proteine: 9g · Carbohidrați: 38g · Grăsimi: 12g</p>
+</blockquote>
+<p><em>pâine de porumb, integrală, ardei poblano, brânză oaxaca</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Biscuiți Sărați de Ovăz cu Semințe și Rozmarin</h3>
+<p>⏱ 30 min  ·  🍽 20 Porții  ·  💪 4g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 1/2 căni fulgi de ovăz</td>
+</tr>
+<tr>
+<td>1 cană făină integrală de grâu</td>
+</tr>
+<tr>
+<td>1/2 linguriță sare</td>
+</tr>
+<tr>
+<td>1/4 linguriță piper negru</td>
+</tr>
+<tr>
+<td>1/4 cană semințe de floarea-soarelui</td>
+</tr>
+<tr>
+<td>2 linguri semințe de chia</td>
+</tr>
+<tr>
+<td>1 lingură rozmarin proaspăt tocat</td>
+</tr>
+<tr>
+<td>1/2 cană unt rece tăiat cubulețe</td>
+</tr>
+<tr>
+<td>4-6 linguri apă cu gheață</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălziți cuptorul la 180°C (350°F). Acoperiți o tavă de copt cu hârtie de copt.</li>
+<li>Într-un bol mare, amestecați fulgii de ovăz, făina integrală, sarea, piperul, semințele de floarea-soarelui, semințele de chia și rozmarinul.</li>
+<li>Adăugați untul rece și amestecați cu un tăietor de patiserie sau cu vârfurile degetelor până obțineți o textură sfărâmicioasă.</li>
+<li>Adăugați apa cu gheață, câte o lingură o dată, amestecând până când aluatul începe să se lege.</li>
+<li>Transferați aluatul pe o suprafață ușor înfăinată și întindeți-l ușor până ajunge la o grosime de aproximativ 0,5 cm.</li>
+<li>Tăiați aluatul în pătrate sau dreptunghiuri.</li>
+<li>Transferați biscuiții pe tava pregătită.</li>
+<li>Coaceți timp de 15-20 de minute, sau până când marginile devin aurii.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 150 kcal · Proteine: 4g · Carbohidrați: 18g · Grăsimi: 7g</p>
+</blockquote>
+<p><em>biscuiți sărați, ovăz, semințe, rozmarin</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Quesadillas de Porumb cu Fasole Neagră și Coriandru</h3>
+<p>⏱ 20 min  ·  🍽 4 Porții  ·  💪 12g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>8 tortilla de porumb</td>
+</tr>
+<tr>
+<td>1 conservă (400g) de fasole neagră, scursă și clătită</td>
+</tr>
+<tr>
+<td>1/4 cană de ceapă roșie tocată fin</td>
+</tr>
+<tr>
+<td>1/4 cană de coriandru proaspăt tocat</td>
+</tr>
+<tr>
+<td>1/2 linguriță de chimen măcinat</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+<tr>
+<td>1 cană de brânză monterrey jack rasă</td>
+</tr>
+<tr>
+<td>Ulei vegetal pentru gătit</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, zdrobiți ușor fasolea neagră. Adăugați ceapa roșie, coriandrul, chimenul, sarea și piperul. Amestecați bine.</li>
+<li>Încălziți o tigaie mare la foc mediu. Ungeți ușor tigaia cu ulei vegetal.</li>
+<li>Puneți o tortilla în tigaie. Presărați jumătate din amestecul de fasole pe o jumătate de tortilla, apoi acoperiți cu brânză.</li>
+<li>Îndoiți cealaltă jumătate de tortilla peste umplutură pentru a forma o semilună.</li>
+<li>Gătiți timp de 2-3 minute pe fiecare parte, sau până când tortilla este rumenită și brânza s-a topit.</li>
+<li>Scoateți quesadilla din tigaie și tăiați-o în triunghiuri.</li>
+<li>Repetați procesul cu tortilla rămase.</li>
+<li>Serviți cald, opțional cu salsa sau smântână.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 280 kcal · Proteine: 12g · Carbohidrați: 35g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>quesadillas, fasole neagră, porumb, mexican</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Lipie umplută cu hummus, legume și năut crocant</h3>
+<p>⏱ 25 min  ·  🍽 2 Porții  ·  💪 14g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 lipii integrale</td>
+</tr>
+<tr>
+<td>1/2 cană hummus</td>
+</tr>
+<tr>
+<td>1/2 cană năut fiert</td>
+</tr>
+<tr>
+<td>1/4 linguriță boia dulce</td>
+</tr>
+<tr>
+<td>1/4 linguriță chimion</td>
+</tr>
+<tr>
+<td>Ulei de măsline</td>
+</tr>
+<tr>
+<td>1/4 castravete tăiat felii subțiri</td>
+</tr>
+<tr>
+<td>1/4 ardei roșu tăiat fâșii subțiri</td>
+</tr>
+<tr>
+<td>Un pumn de frunze de spanac proaspăt</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălzește cuptorul la 200°C (400°F).</li>
+<li>Într-un bol mic, amestecă năutul fiert cu o lingură de ulei de măsline, boia și chimion. Întinde pe o tavă de copt și coace timp de 15-20 de minute, până devine crocant.</li>
+<li>Între timp, încălzește ușor lipiile conform instrucțiunilor de pe ambalaj.</li>
+<li>Desfă cu grijă fiecare lipie pentru a forma un buzunar.</li>
+<li>Unge un strat generos de hummus în interiorul fiecărui buzunar de lipie.</li>
+<li>Umple buzunarele cu frunze de spanac, felii de castravete și fâșii de ardei roșu.</li>
+<li>Adaugă deasupra năutul crocant.</li>
+<li>Servește imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 310 kcal · Proteine: 14g · Carbohidrați: 40g · Grăsimi: 11g</p>
+</blockquote>
+<p><em>lipie, hummus, năut, vegetarian</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Bagels de Casă cu Semințe de Susan</h3>
+<p>⏱ 150 min  ·  🍽 8 Porții  ·  💪 10g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3 căni făină de pâine</td>
+</tr>
+<tr>
+<td>2 lingurițe sare</td>
+</tr>
+<tr>
+<td>1 plic drojdie uscată activă (7g)</td>
+</tr>
+<tr>
+<td>1 lingură zahăr</td>
+</tr>
+<tr>
+<td>1 1/2 căni apă călduță</td>
+</tr>
+<tr>
+<td>1 ou bătut (pentru uns)</td>
+</tr>
+<tr>
+<td>Semințe de susan (pentru decorat)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol mare, amestecați făina, sarea, drojdia și zahărul.</li>
+<li>Adăugați apa călduță și amestecați până se formează un aluat.</li>
+<li>Frământați pe o suprafață înfăinată timp de 8-10 minute, până devine neted și elastic.</li>
+<li>Împărțiți aluatul în 8 porții egale. Formați fiecare porție într-o bilă, apoi faceți o gaură în centru pentru a forma un inel de covrig.</li>
+<li>Așezați covrigii pe o tavă de copt acoperită cu hârtie de copt. Acoperiți și lăsați să crească timp de 20 de minute.</li>
+<li>Între timp, preîncălziți cuptorul la 220°C (425°F) și umpleți o oală mare cu apă și o lingură de zahăr.</li>
+<li>Fierbeți covrigii în apa cu zahăr timp de 1 minut pe fiecare parte.</li>
+<li>Scoateți covrigii din apă, scurgeți-i și puneți-i înapoi pe tava de copt. Ungeți cu ou bătut și presărați cu semințe de susan. Coaceți timp de 20-25 de minute.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 260 kcal · Proteine: 10g · Carbohidrați: 45g · Grăsimi: 3g</p>
+</blockquote>
+<p><em>covrigi, de casă, susan, mic dejun</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_8_feluri_principale_s_rate">Feluri Principale Sărate</h1>
+
+<div class="pagebreak"></div>
+
+
+<h3>Pui cu Usturoi și Cartofi Rustici</h3>
+<p>⏱ 45 min  ·  🍽 4 Porții  ·  💪 35g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 piepturi de pui, fără piele și os</td>
+</tr>
+<tr>
+<td>8 căței de usturoi, feliați</td>
+</tr>
+<tr>
+<td>200 ml vin alb sec</td>
+</tr>
+<tr>
+<td>100 ml supă de pui</td>
+</tr>
+<tr>
+<td>2 crenguțe de rozmarin proaspăt</td>
+</tr>
+<tr>
+<td>2 linguri ulei de măsline extra virgin</td>
+</tr>
+<tr>
+<td>500g cartofi mici, tăiați în sferturi</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper negru proaspăt măcinat după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălziți cuptorul la 200°C (400°F).</li>
+<li>Condimentați piepturile de pui cu sare și piper.</li>
+<li>Într-o tigaie mare, potrivită pentru cuptor, încălziți uleiul de măsline la foc mediu-mare.</li>
+<li>Rumeniți piepturile de pui pe ambele părți, aproximativ 3-4 minute pe fiecare parte.</li>
+<li>Scoateți puiul din tigaie și lăsați-l deoparte.</li>
+<li>Adăugați usturoiul feliat în tigaie și căliți-l până devine aromat, aproximativ 2 minute.</li>
+<li>Deglasați tigaia cu vinul alb, răzuind fundul pentru a desprinde bucățile rumenite.</li>
+<li>Adăugați supa de pui și crenguțele de rozmarin. Aduceți la fierbere.</li>
+<li>Puneți puiul înapoi în tigaie. Adăugați cartofii tăiați în jurul puiului.</li>
+<li>Coaceți timp de 25-30 de minute, sau până când puiul este gătit complet și cartofii sunt fragezi și rumeniți.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 550 kcal · Proteine: 35g · Carbohidrați: 40g · Grăsimi: 25g</p>
+</blockquote>
+<p><em>pui, usturoi, cartofi, cuptor, cină</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Somon la Cuptor cu Sparanghel și Lămâie</h3>
+<p>⏱ 25 min  ·  🍽 2 Porții  ·  💪 40g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 fileuri de somon (aproximativ 180g fiecare)</td>
+</tr>
+<tr>
+<td>300g de sparanghel verde, cu capetele tăiate</td>
+</tr>
+<tr>
+<td>1 lămâie, tăiată felii subțiri</td>
+</tr>
+<tr>
+<td>2 linguri de ulei de măsline extravirgin</td>
+</tr>
+<tr>
+<td>1 linguriță de muștar Dijon</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi, tocat</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper negru proaspăt măcinat după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălziți cuptorul la 200°C (400°F).</li>
+<li>Așezați sparanghelul pe o tavă de copt, stropiți cu 1 lingură de ulei de măsline, sare și piper.</li>
+<li>Într-un bol mic, amestecați uleiul de măsline rămas, muștarul Dijon, usturoiul tocat, sarea și piperul.</li>
+<li>Așezați fileurile de somon deasupra sparanghelului.</li>
+<li>Ungeți fiecare file de somon cu amestecul de muștar.</li>
+<li>Acoperiți somonul cu felii de lămâie.</li>
+<li>Coaceți timp de 12-15 minute, sau până când somonul este gătit și se sfărâmă ușor cu o furculiță.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 480 kcal · Proteine: 40g · Carbohidrați: 15g · Grăsimi: 30g</p>
+</blockquote>
+<p><em>somon, sparanghel, lămâie, cuptor, sănătos</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Linte Tocanite cu Legume și Chorizo</h3>
+<p>⏱ 60 min · 🍽 6 Porții · 💪 25g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>250g de linte brună, clătită</td>
+</tr>
+<tr>
+<td>1 ceapă mare, tocată</td>
+</tr>
+<tr>
+<td>2 morcovi, tocați</td>
+</tr>
+<tr>
+<td>2 tije de țelină, tocate</td>
+</tr>
+<tr>
+<td>200g de chorizo spaniol, feliat</td>
+</tr>
+<tr>
+<td>2 căței de usturoi, tocați</td>
+</tr>
+<tr>
+<td>1 conservă (400g) de roșii zdrobite</td>
+</tr>
+<tr>
+<td>1 litru de supă de legume</td>
+</tr>
+<tr>
+<td>1 frunză de dafin</td>
+</tr>
+<tr>
+<td>1 linguriță de boia dulce</td>
+</tr>
+<tr>
+<td>Ulei de măsline extra virgin</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-o oală mare, încinge puțin ulei de măsline la foc mediu.</li>
+<li>Adaugă ceapa, morcovii și țelina și sotează până devin moi, aproximativ 8-10 minute.</li>
+<li>Adaugă chorizo feliat și gătește până devine ușor auriu.</li>
+<li>Încorporează usturoiul tocat și gătește încă 1 minut, până devine aromat.</li>
+<li>Adaugă lintea clătită, roșiile zdrobite, supa de legume, frunza de dafin și boiaua dulce.</li>
+<li>Adu la fierbere, apoi redu focul, acoperă și gătește la foc mic timp de 40-45 de minute, sau până când lintea este fragedă.</li>
+<li>Scoate frunza de dafin. Asezonează cu sare și piper după gust.</li>
+<li>Servește fierbinte.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 450 kcal · Proteine: 25g · Carbohidrați: 50g · Grăsimi: 18g</p>
+</blockquote>
+<p><em>linte, chorizo, legume, tocană, lingură</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Chiftele în Sos de Roșii De Casă</h3>
+<p>⏱ 50 min  ·  🍽 4 Porții  ·  💪 30g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>500g carne de vită tocată</td>
+</tr>
+<tr>
+<td>1 ou</td>
+</tr>
+<tr>
+<td>50g pesmet</td>
+</tr>
+<tr>
+<td>2 căței de usturoi, tocați</td>
+</tr>
+<tr>
+<td>2 linguri pătrunjel proaspăt, tocat</td>
+</tr>
+<tr>
+<td>Sare și piper, după gust</td>
+</tr>
+<tr>
+<td>400g roșii pasate</td>
+</tr>
+<tr>
+<td>1 ceapă mică, tocată</td>
+</tr>
+<tr>
+<td>1 lingură ulei de măsline extra virgin</td>
+</tr>
+<tr>
+<td>1 linguriță oregano uscat</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol mare, amestecați carnea tocată, oul, pesmetul, jumătate din usturoiul tocat, pătrunjelul, sarea și piperul.</li>
+<li>Formați bile de dimensiuni uniforme din amestecul de carne.</li>
+<li>Într-o tigaie mare, încălziți uleiul de măsline la foc mediu-mare.</li>
+<li>Rumeniți chiftelele pe toate părțile. Scoateți-le și lăsați-le deoparte.</li>
+<li>În aceeași tigaie, adăugați ceapa tocată și căliți-o până devine translucidă.</li>
+<li>Adăugați restul de usturoi tocat și oregano, și gătiți încă 1 minut.</li>
+<li>Turnați roșiile pasate în tigaie și aduceți la fierbere.</li>
+<li>Puneți chiftelele înapoi în tigaie, reduceți focul, acoperiți și fierbeți la foc mic timp de 20-25 de minute, sau până când chiftelele sunt gătite complet și sosul se îngroașă.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 420 kcal · Proteine: 30g · Carbohidrați: 25g · Grăsimi: 20g</p>
+</blockquote>
+<p><em>chiftele, roșii, carne, de casă, cină</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Salată Mediteraneană de Năut cu Pui</h3>
+<p>⏱ 20 min  ·  🍽 3 Porții  ·  💪 32g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>400g de năut fiert, scurs și clătit</td>
+</tr>
+<tr>
+<td>200g de piept de pui la grătar, tăiat cuburi</td>
+</tr>
+<tr>
+<td>1 castravete, tăiat cuburi</td>
+</tr>
+<tr>
+<td>1 ardei roșu, tăiat cuburi</td>
+</tr>
+<tr>
+<td>100g de roșii cherry, tăiate pe jumătate</td>
+</tr>
+<tr>
+<td>50g de măsline Kalamata, fără sâmburi și tocate</td>
+</tr>
+<tr>
+<td>50g de brânză feta sfărâmată</td>
+</tr>
+<tr>
+<td>Pentru dressing:</td>
+</tr>
+<tr>
+<td>3 linguri de ulei de măsline extra virgin</td>
+</tr>
+<tr>
+<td>2 linguri de suc proaspăt de lămâie</td>
+</tr>
+<tr>
+<td>1 linguriță de oregano uscat</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol mare, combinați năutul, puiul la grătar, castravetele, ardeiul roșu, roșiile cherry și măslinele.</li>
+<li>Într-un bol mic, bateți uleiul de măsline, sucul de lămâie, oregano, sare și piper.</li>
+<li>Turnați dressingul peste salată și amestecați ușor pentru a acoperi toate ingredientele.</li>
+<li>Presărați brânza feta sfărâmată deasupra.</li>
+<li>Serviți imediat sau puneți la frigider până sunteți gata să serviți.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 400 kcal · Proteine: 32g · Carbohidrați: 35g · Grăsimi: 18g</p>
+</blockquote>
+<p><em>salată, năut, pui, mediteraneană, sănătoasă</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Bacalao a la Vizcaína</h3>
+<p>⏱ 70 min · 🍽 4 Porciones · 💪 38g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 fileuri de cod desărat (aproximativ 180g fiecare)</td>
+</tr>
+<tr>
+<td>2 cepe mari, tocate mărunt</td>
+</tr>
+<tr>
+<td>4 căței de usturoi, feliați subțire</td>
+</tr>
+<tr>
+<td>1 ardei choricero (sau 2 linguri de pulpă de ardei choricero)</td>
+</tr>
+<tr>
+<td>200g roșii rase</td>
+</tr>
+<tr>
+<td>500 ml supă de pește</td>
+</tr>
+<tr>
+<td>100 ml ulei de măsline extra virgin</td>
+</tr>
+<tr>
+<td>1 felie de pâine de ziua precedentă</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Dacă folosiți ardei choricero întreg, desfaceți-l, îndepărtați semințele și puneți carnea la înmuiat în apă călduță timp de 30 de minute. Apoi, răzuiți carnea.</li>
+<li>Într-o oală de lut sau o tigaie adâncă, încălziți uleiul de măsline la foc mediu.</li>
+<li>Căliți ceapa tocată la foc foarte mic până devine bine înmuiată și transparentă (aproximativ 20-25 de minute).</li>
+<li>Adăugați usturoiul feliat și căliți încă câteva minute, fără a se rumeni.</li>
+<li>Încorporați pulpa de ardei choricero și roșiile rase. Gătiți amestecând timp de aproximativ 10 minute.</li>
+<li>Adăugați felia de pâine pentru a absorbi o parte din grăsime. Gătiți câteva minute și apoi scoateți-o.</li>
+<li>Turnați supa de pește, amestecați bine și gătiți la foc mic timp de 15-20 de minute pentru ca sosul să se îngroașe.</li>
+<li>Treceți sosul printr-o sită de pasat sau bateți-l cu un mixer de mână până obțineți o textură fină. Puneți-l din nou în oală.</li>
+<li>Așezați fileurile de cod în sos, cu pielea în sus. Gătiți la foc foarte mic (fără a fierbe) timp de 8-10 minute, sau până când codul este gătit.</li>
+<li>Corectați de sare dacă este necesar.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 500 kcal · Proteine: 38g · Carbohidrați: 20g · Grăsimi: 30g</p>
+</blockquote>
+<p><em>cod, vizcaína, pește, basc, tradițional</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Tacos de Carne de Porc Carnitas</h3>
+<p>⏱ 180 min  ·  🍽 8 Porții  ·  💪 28g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 kg pulpă de porc, tăiată în bucăți mari</td>
+</tr>
+<tr>
+<td>1 ceapă, tăiată în jumătate</td>
+</tr>
+<tr>
+<td>4 căței de usturoi</td>
+</tr>
+<tr>
+<td>1 portocală, tăiată în jumătate</td>
+</tr>
+<tr>
+<td>1 linguriță chimion măcinat</td>
+</tr>
+<tr>
+<td>1 linguriță oregano uscat</td>
+</tr>
+<tr>
+<td>2 foi de dafin</td>
+</tr>
+<tr>
+<td>Apă sau supă de porc cât să acopere</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Tortillas de porumb</td>
+</tr>
+<tr>
+<td>Garnituri: ceapă tocată, coriandru tocat, lime, salsa</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-o oală mare sau Dutch oven, pune bucățile de porc, ceapa, usturoiul, jumătățile de portocală, chimionul, oregano și foile de dafin.</li>
+<li>Acoperă cu apă sau supă de porc. Adaugă sare după gust.</li>
+<li>Adu la fierbere, apoi redu focul, acoperă și lasă să fiarbă la foc mic timp de 2,5 până la 3 ore, sau până când carnea este foarte fragedă.</li>
+<li>Scoate carnea din oală și fărâmițează-o cu două furculițe.</li>
+<li>Pune carnea fărâmițată înapoi în oală cu lichidul de gătit și gătește la foc mediu-mare până când lichidul se evaporă și carnea începe să se rumenească.</li>
+<li>Încălzește tortillas de porumb.</li>
+<li>Servește carnitas pe tortillas încălzite și acompaniază cu garniturile alese.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 480 kcal · Proteine: 28g · Carbohidrați: 30g · Grăsimi: 28g</p>
+</blockquote>
+<p><em>tacos, carnitas, porc, mexican, petrecere</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Piepturi de Pui Umplute cu Spanac și Brânză</h3>
+<p>⏱ 35 min · 🍽 4 Porții · 💪 45g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 piepturi mari de pui</td>
+</tr>
+<tr>
+<td>150g spanac proaspăt</td>
+</tr>
+<tr>
+<td>100g cremă de brânză</td>
+</tr>
+<tr>
+<td>50g parmezan ras</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi, tocat</td>
+</tr>
+<tr>
+<td>2 linguri ulei de măsline extravirgin</td>
+</tr>
+<tr>
+<td>Sare și piper negru după gust</td>
+</tr>
+<tr>
+<td>Opțional: 1 ou bătut și pesmet pentru pane</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălziți cuptorul la 190°C (375°F).</li>
+<li>Într-un bol, amestecați spanacul proaspăt (tocat în prealabil dacă este mare), crema de brânză, parmezanul și usturoiul tocat. Asezonați cu sare și piper.</li>
+<li>Cu un cuțit ascuțit, faceți o tăietură orizontală pe lateralul fiecărui piept de pui pentru a crea un buzunar.</li>
+<li>Umpleți fiecare buzunar de pui cu amestecul de spanac și brânză.</li>
+<li>Sigilați marginile pieptului dacă este necesar cu scobitori.</li>
+<li>Asezonați piepturile de pui cu sare și piper pe exterior.</li>
+<li>Opțional: Treceți piepturile umplute prin ou bătut, apoi prin pesmet.</li>
+<li>Încălziți uleiul de măsline într-o tigaie potrivită pentru cuptor la foc mediu-mare.</li>
+<li>Rumeniți piepturile de pui pe ambele părți timp de 2-3 minute.</li>
+<li>Coaceți timp de 20-25 de minute, sau până când puiul este bine gătit și umplutura este sfârâitoare.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 480 kcal · Proteine: 45g · Carbohidrați: 10g · Grăsimi: 30g</p>
+</blockquote>
+<p><em>pui, umplutură, spanac, brânză, cină</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Coada de Taur Înăbușită</h3>
+<p>⏱ 240 min · 🍽 4 Porții · 💪 50g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 coadă de taur (aproximativ 1,5 kg), tăiată în bucăți</td>
+</tr>
+<tr>
+<td>2 cepe mari, tocate</td>
+</tr>
+<tr>
+<td>3 morcovi, tăiați felii</td>
+</tr>
+<tr>
+<td>4 căței de usturoi, feliați</td>
+</tr>
+<tr>
+<td>200 ml vin roșu</td>
+</tr>
+<tr>
+<td>500 ml supă de vită</td>
+</tr>
+<tr>
+<td>2 foi de dafin</td>
+</tr>
+<tr>
+<td>Cimbrubio</td>
+</tr>
+<tr>
+<td>Ulei de măsline extravirgin</td>
+</tr>
+<tr>
+<td>Făină, sare și piper după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Condimentați bucățile de coadă de taur cu sare și piper și dați-le ușor prin făină.</li>
+<li>Într-o oală mare sau cratiță, încălziți ulei de măsline la foc mediu-mare și rumeniți bucățile de coadă de taur pe toate părțile. Scoateți-le și rezervați-le.</li>
+<li>În aceeași oală, adăugați ceapa tocată, morcovii și usturoiul feliat. Căliți până când devin moi.</li>
+<li>Adăugați vinul roșu și răscoliți fundul oalei pentru a desprinde sucurile rumenite.</li>
+<li>Puneți coada de taur înapoi în oală. Adăugați supa de vită, foile de dafin și cimbrul proaspăt.</li>
+<li>Aduceți la fierbere, apoi reduceți focul, acoperiți și gătiți la foc foarte mic timp de cel puțin 3-4 ore, sau până când carnea este extrem de fragedă și se desprinde de pe os.</li>
+<li>Scoateți bucățile de coadă de taur și rezervați-le. Strecurați sosul, aruncând solidele.</li>
+<li>Reduceți sosul la foc mediu până când se îngroașă ușor.</li>
+<li>Sfărâmați carnea de coadă de taur și puneți-o înapoi în sos.</li>
+<li>Serviți fierbinte, tradițional cu piure de cartofi sau cartofi prăjiți.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 600 kcal · Proteine: 50g · Carbohidrați: 25g · Grăsimi: 35g</p>
+</blockquote>
+<p><em>coadă de taur, înăbușit, carne, tradițional, iarnă</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Fileuri de Hering în Stil Romanesc cu Alioli</h3>
+<p>⏱ 30 min  ·  🍽 3 Porții  ·  💪 30g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3 fileuri proaspete de merluciu (aproximativ 180g fiecare)</td>
+</tr>
+<tr>
+<td>100g făină de grâu</td>
+</tr>
+<tr>
+<td>1 ou mare</td>
+</tr>
+<tr>
+<td>100 ml bere rece</td>
+</tr>
+<tr>
+<td>Sare și piper negru proaspăt măcinat</td>
+</tr>
+<tr>
+<td>Ulei vegetal pentru prăjit</td>
+</tr>
+<tr>
+<td>Pentru alioli:</td>
+</tr>
+<tr>
+<td>1 ou</td>
+</tr>
+<tr>
+<td>2 căței de usturoi</td>
+</tr>
+<tr>
+<td>150 ml ulei de floarea-soarelui</td>
+</tr>
+<tr>
+<td>Sucul de la jumătate de lămâie</td>
+</tr>
+<tr>
+<td>Sare</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pregătește alioli: Într-un pahar de blender, pune oul, cățeii de usturoi decojiți, sarea și un strop de lămâie. Pasează fără a mișca blenderul.</li>
+<li>În timp ce pasezi, adaugă treptat uleiul de floarea-soarelui în fir subțire până emulgează și se îngroașă. Adaugă restul de lămâie dacă dorești și gustă de sare.</li>
+<li>Usucă bine fileurile de merluciu cu hârtie de bucătărie. Condimentează cu sare și piper.</li>
+<li>Într-un bol, amestecă făina, oul, berea rece și un praf de sare. Bate până obții o compoziție omogenă și fără cocoloașe (ar trebui să aibă consistența smântânii lichide).</li>
+<li>Încinge ulei vegetal din abundență într-o tigaie adâncă la aproximativ 170-180°C.</li>
+<li>Treci fiecare fileu de merluciu prin aluat, asigurându-te că este bine acoperit.</li>
+<li>Prăjește fileurile în uleiul încins, în tranșe dacă este necesar, până devin aurii și crocante pe ambele părți (aproximativ 3-4 minute pe fiecare parte).</li>
+<li>Scoate fileurile și pune-le pe hârtie de bucătărie pentru a absorbi excesul de ulei.</li>
+<li>Servește fileurile de merluciu în stil românesc calde, alături de alioli de casă.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 520 kcal · Proteine: 30g · Carbohidrați: 35g · Grăsimi: 30g</p>
+</blockquote>
+<p><em>merluciu, pește, prăjit, românesc, alioli</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_9_quiche_i_pl_cinte_s_rate">Quiche și Plăcinte Sărate</h1>
+
+<div class="pagebreak"></div>
+
+
+<h3>Quiche cu Spanac și Brânză de Capră</h3>
+<p>⏱ 20 min · 🍽 6 Porții · 💪 15g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 foaie aluat fraged pre-făcut</td>
+</tr>
+<tr>
+<td>200g spanac proaspăt</td>
+</tr>
+<tr>
+<td>150g brânză de capră sfărâmată</td>
+</tr>
+<tr>
+<td>3 ouă mari</td>
+</tr>
+<tr>
+<td>200ml smântână lichidă pentru gătit (35% grăsime)</td>
+</tr>
+<tr>
+<td>1 ceapă mică tocată fin</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper negru proaspăt măcinat după gust</td>
+</tr>
+<tr>
+<td>Un praf de nucșoară</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălziți cuptorul la 180°C (350°F). Tapetați o formă de quiche cu aluatul fraged.</li>
+<li>Căliți ceapa într-o tigaie cu puțin ulei până devine translucidă. Adăugați spanacul și gătiți până se înmoaie. Scurgeți excesul de apă.</li>
+<li>Într-un bol, bateți ouăle cu smântâna lichidă. Asezonați cu sare, piper și nucșoară.</li>
+<li>Distribuiți amestecul de spanac și ceapă pe baza de aluat.</li>
+<li>Presărați brânza de capră sfărâmată deasupra.</li>
+<li>Turnați amestecul de ou și smântână peste ingredientele din formă.</li>
+<li>Coaceți timp de 35-45 de minute, sau până când quiche-ul este auriu și bătut în centru.</li>
+<li>Lăsați să se răcească câteva minute înainte de a servi.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 350 kcal · Proteine: 15g · Carbohidrați: 20g · Grăsimi: 25g</p>
+</blockquote>
+<p><em>quiche, spanac, brânză de capră, sărat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Tartă Sărată de Pui și Ciuperci</h3>
+<p>⏱ 25 min  ·  🍽 6 Porții  ·  💪 20g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 aluat foietaj pre-făcut</td>
+</tr>
+<tr>
+<td>2 piepturi de pui gătite și sfâșiate</td>
+</tr>
+<tr>
+<td>200g ciuperci feliate</td>
+</tr>
+<tr>
+<td>1 ceapă mare tocată</td>
+</tr>
+<tr>
+<td>2 căței de usturoi tocați</td>
+</tr>
+<tr>
+<td>100g brânză cheddar rasă</td>
+</tr>
+<tr>
+<td>2 ouă mari</td>
+</tr>
+<tr>
+<td>150ml lapte evaporat</td>
+</tr>
+<tr>
+<td>2 linguri pătrunjel proaspăt tocat</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălziți cuptorul la 190°C (375°F). Acoperiți o formă de tartă cu aluatul foietaj.</li>
+<li>Într-o tigaie, căliți ciupercile, ceapa și usturoiul până devin moi și aurii.</li>
+<li>Într-un bol, amestecați puiul sfâșiat, legumele călite, brânza cheddar și pătrunjelul.</li>
+<li>Într-un alt bol, bateți ouăle cu laptele evaporat, sare și piper.</li>
+<li>Turnați amestecul de ouă peste umplutura de pui și ciuperci și amestecați bine.</li>
+<li>Umpleți aluatul de tartă cu amestecul.</li>
+<li>Coaceți timp de 30-40 de minute, sau până devine aurie și umplutura s-a prins.</li>
+<li>Lăsați să se răcească ușor înainte de a o scoate din formă și a o servi.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 400 kcal · Proteine: 20g · Carbohidrați: 25g · Grăsimi: 28g</p>
+</blockquote>
+<p><em>tartă sărată, pui, ciuperci, brânză</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Quiche de Praz și Pancetta</h3>
+<p>⏱ 18 min  ·  🍽 6 Porții  ·  💪 18g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 foaie de aluat fraged preambalată</td>
+</tr>
+<tr>
+<td>2 prazuri mari, partea albă și verde deschisă, tăiate felii subțiri</td>
+</tr>
+<tr>
+<td>100g pancetta tăiată cubulețe</td>
+</tr>
+<tr>
+<td>3 ouă mari</td>
+</tr>
+<tr>
+<td>200ml smântână pentru gătit (18% grăsime)</td>
+</tr>
+<tr>
+<td>100g brânză Gruyère rasă</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+<tr>
+<td>Un praf de cimbru uscat</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălziți cuptorul la 190°C (375°F). Tapetați o formă de quiche cu aluatul fraged.</li>
+<li>Într-o tigaie, rumeniți pancetta până devine crocantă. Scoateți pancetta și așezați-o pe hârtie de bucătărie.</li>
+<li>În aceeași tigaie cu grăsimea de la pancetta, căliți prazurile până devin moi și ușor rumenite.</li>
+<li>Într-un bol, bateți ouăle cu smântâna, sarea, piperul și cimbrul.</li>
+<li>Distribuiți prazurile călite și pancetta crocantă pe baza de aluat.</li>
+<li>Presărați brânza Gruyère deasupra.</li>
+<li>Turnați amestecul de ouă și smântână peste ingrediente.</li>
+<li>Coaceți timp de 30-35 de minute, sau până când quiche-ul este auriu și ferm în centru.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 380 kcal · Proteine: 18g · Carbohidrați: 18g · Grăsimi: 28g</p>
+</blockquote>
+<p><em>quiche, praz, pancetta, brânză</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Tartă Sărată Mediteraneană cu Legume și Ton</h3>
+<p>⏱ 30 min · 🍽 6 Porții · 💪 22g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 foaie de aluat fraged pre-făcut</td>
+</tr>
+<tr>
+<td>2 conserve de ton în suc propriu, scurse</td>
+</tr>
+<tr>
+<td>1 ardei roșu copt și tocat</td>
+</tr>
+<tr>
+<td>1 dovlecel mediu feliat subțire</td>
+</tr>
+<tr>
+<td>1 ceapă roșie feliată subțire</td>
+</tr>
+<tr>
+<td>50g măsline negre fără sâmburi, tăiate în jumătăți</td>
+</tr>
+<tr>
+<td>3 ouă mari</td>
+</tr>
+<tr>
+<td>100ml lapte</td>
+</tr>
+<tr>
+<td>50g brânză feta fărâmițată</td>
+</tr>
+<tr>
+<td>Oregano uscat după gust</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălziți cuptorul la 190°C (375°F). Acoperiți o formă de tartă cu aluatul fraged.</li>
+<li>Aranjați feliile de dovlecel și ceapă roșie pe baza de aluat în formă de evantai sau cerc.</li>
+<li>Distribuiți bucățile de ardei roșu copt, tonul scurs și măslinele negre.</li>
+<li>Într-un bol, bateți ouăle cu laptele, oregano, sare și piper.</li>
+<li>Turnați amestecul de ou peste legume și ton.</li>
+<li>Presărați brânza feta fărâmițată deasupra.</li>
+<li>Coaceți timp de 35-40 de minute, sau până când tarta este rumenită și umplutura este prinsă.</li>
+<li>Lăsați să se răcească înainte de servire.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 320 kcal · Proteine: 22g · Carbohidrați: 22g · Grăsimi: 18g</p>
+</blockquote>
+<p><em>tartă sărată, ton, mediteraneană, legume</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Quiche cu Somon Afumat și Mărar</h3>
+<p>⏱ 15 min  ·  🍽 6 Porții  ·  💪 20g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 aluat fraged pre-făcut</td>
+</tr>
+<tr>
+<td>150g somon afumat, tăiat bucăți</td>
+</tr>
+<tr>
+<td>3 ouă mari</td>
+</tr>
+<tr>
+<td>200ml smântână lichidă (35% grăsime)</td>
+</tr>
+<tr>
+<td>2 linguri mărar proaspăt tocat</td>
+</tr>
+<tr>
+<td>1 șalotă mică, tocată fin</td>
+</tr>
+<tr>
+<td>1 lingură suc de lămâie</td>
+</tr>
+<tr>
+<td>Sare și piper alb, după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălziți cuptorul la 180°C (350°F). Tapetați o formă de tartă cu aluatul fraged.</li>
+<li>Într-un bol, bateți ouăle cu smântâna lichidă.</li>
+<li>Adăugați șalota tocată, mazărea proaspătă, sucul de lămâie, sarea și piperul alb.</li>
+<li>Distribuiți bucățile de somon afumat pe baza de aluat.</li>
+<li>Turnați amestecul de ouă și smântână peste somon.</li>
+<li>Coaceți timp de 30-35 de minute, sau până când quiche-ul este auriu și ferm în centru.</li>
+<li>Lăsați să se răcească câteva minute înainte de a servi.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 400 kcal · Proteine: 20g · Carbohidrați: 15g · Grăsimi: 30g</p>
+</blockquote>
+<p><em>quiche, somon, mărar, afumat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Tarte Sărată de Broccoli și Brânză Albastră</h3>
+<p>⏱ 20 min  ·  🍽 6 Porții  ·  💪 17g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 aluat de plăcintă pre-făcut</td>
+</tr>
+<tr>
+<td>300g broccoli în buchețele mici</td>
+</tr>
+<tr>
+<td>100g brânză albastră sfărâmată</td>
+</tr>
+<tr>
+<td>3 ouă mari</td>
+</tr>
+<tr>
+<td>150ml lapte</td>
+</tr>
+<tr>
+<td>1 ceapă mică tocată</td>
+</tr>
+<tr>
+<td>Sare și piper negru după gust</td>
+</tr>
+<tr>
+<td>Un vârf de cuțit de nucșoară</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălziți cuptorul la 190°C (375°F). Acoperiți o tavă de tartă cu aluatul.</li>
+<li>Blanșați broccoli în apă clocotită timp de 2-3 minute. Scurgeți bine.</li>
+<li>Sotați ceapa într-o tigaie până devine fragedă.</li>
+<li>Într-un bol, bateți ouăle cu laptele, sarea, piperul și nucșoara.</li>
+<li>Distribuiți broccoli blanșat și ceapa sotată pe baza de aluat.</li>
+<li>Presărați brânza albastră sfărâmată deasupra.</li>
+<li>Turnați amestecul de ou peste ingrediente.</li>
+<li>Coaceți timp de 30-35 de minute, sau până devine aurie și prinsă.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 330 kcal · Proteine: 17g · Carbohidrați: 20g · Grăsimi: 22g</p>
+</blockquote>
+<p><em>tartă sărată, broccoli, brânză albastră, vegetariană</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Quiche de ciuperci sălbatice și cimbru</h3>
+<p>⏱ 22 min  ·  🍽 6 porții  ·  💪 16g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 blat de patiserie prefabricat</td>
+</tr>
+<tr>
+<td>300g ciuperci sălbatice variate (champignon, hribi, etc.) curățate și tocate</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi tocat</td>
+</tr>
+<tr>
+<td>2 linguri de ulei de măsline</td>
+</tr>
+<tr>
+<td>3 ouă mari</td>
+</tr>
+<tr>
+<td>200ml smântână lichidă (35% grăsime)</td>
+</tr>
+<tr>
+<td>2 linguri de cimbru proaspăt tocat</td>
+</tr>
+<tr>
+<td>Sare și piper negru după gust</td>
+</tr>
+<tr>
+<td>50g parmezan ras</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălziți cuptorul la 180°C (350°F). Tapetați o formă de quiche cu aluatul de patiserie.</li>
+<li>Într-o tigaie mare, încălziți uleiul de măsline și căliți usturoiul și ciupercile până devin aurii și și-au eliberat apa.</li>
+<li>Condimentați cu sare și piper după gust și adăugați cimbrul proaspăt.</li>
+<li>Într-un bol, bateți ouăle cu smântâna lichidă.</li>
+<li>Distribuiți ciupercile călite pe baza de aluat.</li>
+<li>Turnați amestecul de ou și smântână peste ciuperci.</li>
+<li>Presărați parmezanul ras deasupra.</li>
+<li>Coaceți timp de 35-40 de minute, sau până când quiche-ul este auriu și ferm la mijloc.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 360 kcal · Proteine: 16g · Carbohidrați: 18g · Grăsimi: 27g</p>
+</blockquote>
+<p><em>quiche, ciuperci, cimbru, sălbatic</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Plăcintă Sărată cu Curcan și Sparanghel Verde</h3>
+<p>⏱ 25 min  ·  🍽 6 Porții  ·  💪 23g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 foaie de patiserie pre-făcută</td>
+</tr>
+<tr>
+<td>200g curcan fiert cubulețe</td>
+</tr>
+<tr>
+<td>250g sparanghel verde tăiat bucăți</td>
+</tr>
+<tr>
+<td>1 ceapă mică tocată</td>
+</tr>
+<tr>
+<td>3 ouă mari</td>
+</tr>
+<tr>
+<td>150ml lapte evaporat</td>
+</tr>
+<tr>
+<td>50g brânză elvețiană rasă</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+<tr>
+<td>Un vârf de cuțit de muștar Dijon</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălziți cuptorul la 190°C (375°F). Tapetați o formă de tartă cu foaia de patiserie.</li>
+<li>Opăriți sparanghelul în apă clocotită timp de 2 minute. Scurgeți și tăiați.</li>
+<li>Căliți ceapa într-o tigaie până devine fragedă.</li>
+<li>Într-un bol, amestecați curcanul cubulețe, sparanghelul tăiat și ceapa călită.</li>
+<li>Într-un alt bol, bateți ouăle cu laptele evaporat, sare, piper și muștar Dijon.</li>
+<li>Turnați amestecul de ou peste ingredientele din bol și amestecați.</li>
+<li>Umpleți foaia de tartă cu amestecul.</li>
+<li>Presărați brânza elvețiană rasă deasupra și coaceți timp de 30-35 de minute, până devine aurie și fermă.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 350 kcal · Proteine: 23g · Carbohidrați: 18g · Grăsimi: 20g</p>
+</blockquote>
+<p><em>plăcintă sărată, curcan, sparanghel, brânză</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Quiche de Fasole Verde și Bacon</h3>
+<p>⏱ 18 min · 🍽 6 Porții · 💪 17g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 foaie de patiserie prefabricată</td>
+</tr>
+<tr>
+<td>200g fasole verde proaspătă, tăiată</td>
+</tr>
+<tr>
+<td>100g bacon tăiat cubulețe</td>
+</tr>
+<tr>
+<td>1 ceapă mică, tocată</td>
+</tr>
+<tr>
+<td>3 ouă mari</td>
+</tr>
+<tr>
+<td>200ml smântână lichidă pentru gătit (18% grăsime)</td>
+</tr>
+<tr>
+<td>50g brânză cheddar rasă</td>
+</tr>
+<tr>
+<td>Sare și piper, după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălziți cuptorul la 180°C (350°F). Acoperiți o tavă de tartă cu foaia de patiserie.</li>
+<li>Într-o tigaie, prăjiți baconul până devine crocant. Scoateți baconul și păstrați grăsimea.</li>
+<li>În grăsimea de la bacon, căliți ceapa până devine translucidă.</li>
+<li>Adăugați fasolea verde și gătiți până devine fragedă, dar încă crocantă.</li>
+<li>Într-un bol, bateți ouăle cu smântâna, sarea și piperul.</li>
+<li>Distribuiți baconul crocant, ceapa și fasolea verde pe baza de patiserie.</li>
+<li>Presărați brânza cheddar rasă deasupra.</li>
+<li>Turnați amestecul de ouă și smântână și coaceți timp de 30-35 de minute, până devine aurie și fermă.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 390 kcal · Proteine: 17g · Carbohidrați: 15g · Grăsimi: 30g</p>
+</blockquote>
+<p><em>quiche, fasole verde, bacon, brânză</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Tartă Sărată cu Vinete și Roșii Uscate</h3>
+<p>⏱ 30 min · 🍽 6 Porții · 💪 14g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 foaie de aluat fraged pre-făcută</td>
+</tr>
+<tr>
+<td>1 vânătă medie, feliată subțire</td>
+</tr>
+<tr>
+<td>50g roșii uscate în ulei, scurse și tocate</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi tocat</td>
+</tr>
+<tr>
+<td>3 ouă mari</td>
+</tr>
+<tr>
+<td>150ml lapte</td>
+</tr>
+<tr>
+<td>50g brânză mozzarella rasă</td>
+</tr>
+<tr>
+<td>Oregano uscat după gust</td>
+</tr>
+<tr>
+<td>Ulei de măsline extravirgin</td>
+</tr>
+<tr>
+<td>Sare și piper negru după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălziți cuptorul la 190°C (375°F). Acoperiți o formă de tartă cu aluatul fraged.</li>
+<li>Rumeniți feliile de vinete într-o tigaie cu puțin ulei de măsline pe ambele părți. Scoateți și puneți deoparte.</li>
+<li>Într-un bol, amestecați roșiile uscate tocate, usturoiul tocat, sarea, piperul și oregano.</li>
+<li>Așezați feliile de vinete rumenite pe baza de aluat.</li>
+<li>Distribuiți amestecul de roșii uscate peste vinete.</li>
+<li>Într-un alt bol, bateți ouăle cu laptele.</li>
+<li>Turnați amestecul de ou peste ingredientele din tartă.</li>
+<li>Presărați brânza mozzarella rasă deasupra și coaceți timp de 35-40 de minute, până devine aurie și fermă.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 310 kcal · Proteine: 14g · Carbohidrați: 25g · Grăsimi: 18g</p>
+</blockquote>
+<p><em>tartă sărată, vinete, roșii uscate, vegetariană</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_10_salsuri_proteice">Salsuri Proteice</h1>
+
+<div class="pagebreak"></div>
+
+
+<h3>Sos Cremă de Pui cu Ciuperci</h3>
+<p>⏱ 15 min  ·  🍽 4 Porții  ·  💪 25g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 piepturi de pui gătite și sfâșiate</td>
+</tr>
+<tr>
+<td>1 cană ciuperci feliate</td>
+</tr>
+<tr>
+<td>1/2 ceapă tocată fin</td>
+</tr>
+<tr>
+<td>2 căței de usturoi tocați</td>
+</tr>
+<tr>
+<td>1/2 cană supă de pui cu conținut scăzut de sodiu</td>
+</tr>
+<tr>
+<td>1/4 cană smântână degresată</td>
+</tr>
+<tr>
+<td>1 lingură ulei de măsline</td>
+</tr>
+<tr>
+<td>Sare și piper negru după gust</td>
+</tr>
+<tr>
+<td>Pătrunjel proaspăt tocat pentru garnitură</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Încălziți uleiul de măsline într-o tigaie la foc mediu.</li>
+<li>Căliți ceapa până devine transparentă, apoi adăugați usturoiul și gătiți încă 1 minut.</li>
+<li>Adăugați ciupercile și gătiți până se rumenesc și eliberează lichidul.</li>
+<li>Încorporați puiul sfâșiat și supa de pui.</li>
+<li>Fierbeți la foc mic timp de 5 minute, amestecând ocazional.</li>
+<li>Reduceți focul și adăugați smântâna, amestecând până este bine încorporată și sosul se îngroașă.</li>
+<li>Asezonați cu sare și piper după gust.</li>
+<li>Serviți fierbinte, garnisit cu pătrunjel proaspăt.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 280 kcal · Proteine: 25g · Carbohidrați: 8g · Grăsimi: 16g</p>
+</blockquote>
+<p><em>sos, pui, ciuperci, proteic, cremos</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Cremă de Ton Picantă cu iaurt grecesc</h3>
+<p>⏱ 10 min  ·  🍽 6 Porții  ·  💪 18g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 conserve de ton în apă, scurse</td>
+</tr>
+<tr>
+<td>1/4 cană iaurt grecesc natural degresat</td>
+</tr>
+<tr>
+<td>1 lingură maioneză light</td>
+</tr>
+<tr>
+<td>1 ardei jalapeño mic, tocat mărunt (fără semințe)</td>
+</tr>
+<tr>
+<td>1/4 ceapă roșie, tocată mărunt</td>
+</tr>
+<tr>
+<td>1 linguriță zeamă de lămâie proaspătă</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+<tr>
+<td>Coriandru proaspăt tocat pentru decorare</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol de mărime medie, sfărâmați tonul cu o furculiță.</li>
+<li>Adăugați iaurtul grecesc, maioneza light și zeama de lămâie.</li>
+<li>Încorporați ardeiul jalapeño tocat și ceapa roșie.</li>
+<li>Amestecați toate ingredientele până la omogenizare.</li>
+<li>Asezonați cu sare și piper după gust.</li>
+<li>Refrigerați timp de cel puțin 15 minute pentru ca aromele să se combine.</li>
+<li>Serviți rece, decorat cu coriandru proaspăt tocat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 190 kcal · Proteine: 18g · Carbohidrați: 5g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>crema, ton, picant, proteic, iaurt</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Tocăniță Picantă de Linte Roșie</h3>
+<p>⏱ 25 min · 🍽 5 Porții · 💪 15g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană linte roșie, clătită</td>
+</tr>
+<tr>
+<td>3 căni supă de legume cu conținut scăzut de sodiu</td>
+</tr>
+<tr>
+<td>1 ceapă galbenă tocată</td>
+</tr>
+<tr>
+<td>2 căței de usturoi tocați</td>
+</tr>
+<tr>
+<td>1 linguriță chimen măcinat</td>
+</tr>
+<tr>
+<td>1/2 linguriță turmeric măcinat</td>
+</tr>
+<tr>
+<td>1/4 linguriță pudră de ardei iute (opțional)</td>
+</tr>
+<tr>
+<td>1 lingură ulei de măsline</td>
+</tr>
+<tr>
+<td>Suc de la 1/2 lămâie</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Încinge uleiul de măsline într-o oală la foc mediu.</li>
+<li>Călește ceapa până devine moale, apoi adaugă usturoiul și gătește încă 1 minut.</li>
+<li>Adaugă lintea clătită, supa de legume, chimenul, turmericul și pudra de ardei iute (dacă se folosește).</li>
+<li>Adu la fierbere, apoi redu focul, acoperă și fierbe la foc mic timp de 15-20 de minute, sau până când lintea este foarte moale.</li>
+<li>Ia de pe foc și pasează parțial cu un mixer de mână sau într-un blender până obții consistența dorită.</li>
+<li>Încorporează sucul de lămâie și amestecă bine.</li>
+<li>Asezonează cu sare și piper după gust.</li>
+<li>Servește caldă ca garnitură sau sos.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 220 kcal · Proteine: 15g · Carbohidrați: 30g · Grăsimi: 5g</p>
+</blockquote>
+<p><em>sos, linte, vegan, proteic, picant</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Pesto de Spanac și Nuci cu Brânză de Vaci</h3>
+<p>⏱ 12 min · 🍽 4 Porții · 💪 12g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 căni de spanac proaspăt</td>
+</tr>
+<tr>
+<td>1/2 cană de nuci prăjite</td>
+</tr>
+<tr>
+<td>1/4 cană de parmezan ras</td>
+</tr>
+<tr>
+<td>1/4 cană de brânză de vaci slabă</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi</td>
+</tr>
+<tr>
+<td>2 linguri de ulei de măsline extra virgin</td>
+</tr>
+<tr>
+<td>Sare și piper negru proaspăt măcinat, după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un robot de bucătărie, combinați spanacul, nucile, parmezanul și usturoiul.</li>
+<li>Pulsați până când ingredientele sunt tocate grosier.</li>
+<li>Cu robotul pornit, adăugați treptat uleiul de măsline până obțineți o consistență de pesto.</li>
+<li>Încorporați brânza de vaci și amestecați până se combină.</li>
+<li>Condimentați cu sare și piper după gust.</li>
+<li>Transferați într-un bol și serviți ca garnitură, tartinabilă sau pentru paste.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 250 kcal · Proteine: 12g · Carbohidrați: 7g · Grăsimi: 20g</p>
+</blockquote>
+<p><em>pesto, spanac, nuci, proteic, vegetarian</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Sos Cremă de Năut cu Tahini</h3>
+<p>⏱ 10 min  ·  🍽 4 Porții  ·  💪 10g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 conservă (400g) de năut, clătit și scurs</td>
+</tr>
+<tr>
+<td>2 linguri de tahini</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi</td>
+</tr>
+<tr>
+<td>2 linguri de suc proaspăt de lămâie</td>
+</tr>
+<tr>
+<td>2-3 linguri de apă rece (sau mai mult, după caz)</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Boia dulce pentru decorare</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un robot de bucătărie, combinați năutul, tahini, usturoiul și sucul de lămâie.</li>
+<li>Procesați până când amestecul devine fin.</li>
+<li>Cu robotul pornit, adăugați treptat apa rece până când atingeți consistența dorită de un sos cremos.</li>
+<li>Asezonați cu sare după gust și procesați încă o dată.</li>
+<li>Serviți rece sau la temperatura camerei.</li>
+<li>Decorați cu un praf de boia dulce.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 210 kcal · Proteine: 10g · Carbohidrați: 22g · Grăsimi: 11g</p>
+</blockquote>
+<p><em>sos, năut, hummus, vegan, proteic</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Tocăniță picantă de curcan cu roșii și fasole neagră</h3>
+<p>⏱ 20 min  ·  🍽 4 Porții  ·  💪 22g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>250g carne de curcan tocată</td>
+</tr>
+<tr>
+<td>1/2 ceapă tocată</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi tocat</td>
+</tr>
+<tr>
+<td>1 conservă (400g) roșii tocate</td>
+</tr>
+<tr>
+<td>1 conservă (400g) fasole neagră, clătită și scursă</td>
+</tr>
+<tr>
+<td>1 linguriță chimion măcinat</td>
+</tr>
+<tr>
+<td>1/2 linguriță pudră de chili</td>
+</tr>
+<tr>
+<td>1 lingură ulei de măsline</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Încălzește uleiul de măsline într-o tigaie mare la foc mediu-înalt.</li>
+<li>Adaugă carnea de curcan tocată și gătește, sfărâmând-o, până se rumenește.</li>
+<li>Scurge excesul de grăsime dacă este necesar.</li>
+<li>Adaugă ceapa și usturoiul tocate în tigaie și gătește până se înmoaie.</li>
+<li>Încorporează roșiile tocate, fasolea neagră, chimionul și pudra de chili.</li>
+<li>Adu amestecul la fierbere, apoi redu focul și lasă să fiarbă la foc mic timp de 10-15 minute, permițând aromelor să se dezvolte și sosului să se îngroașe.</li>
+<li>Condimentează cu sare și piper după gust.</li>
+<li>Servește fierbinte ca fel principal cu conținut scăzut de carbohidrați sau ca sos.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 310 kcal · Proteine: 22g · Carbohidrați: 25g · Grăsimi: 12g</p>
+</blockquote>
+<p><em>sos, curcan, roșii, fasole, proteic</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Sos Cremoso de Brânză Cottage și Verdețuri</h3>
+<p>⏱ 8 min  ·  🍽 3 Porții  ·  💪 15g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cană de brânză cottage cu conținut scăzut de grăsime</td>
+</tr>
+<tr>
+<td>1/4 cană de iaurt grecesc simplu, degresat</td>
+</tr>
+<tr>
+<td>2 linguri de arpagic proaspăt tocat</td>
+</tr>
+<tr>
+<td>1 lingură de pătrunjel proaspăt tocat</td>
+</tr>
+<tr>
+<td>1/2 linguriță de pudră de usturoi</td>
+</tr>
+<tr>
+<td>Sare și piper negru, după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, combinați brânza cottage și iaurtul grecesc.</li>
+<li>Amestecați bine până obțineți o consistență cremoasă.</li>
+<li>Adăugați arpagicul tocat, pătrunjelul tocat și pudra de usturoi.</li>
+<li>Condimentați cu sare și piper negru, după gust.</li>
+<li>Amestecați ușor pentru a combina toate ingredientele.</li>
+<li>Serviți imediat ca dip sau garnitură.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 150 kcal · Proteine: 15g · Carbohidrați: 6g · Grăsimi: 7g</p>
+</blockquote>
+<p><em>sos, brânză cottage, proteic, verdețuri, rapid</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Guacamole Proteic cu Edamame</h3>
+<p>⏱ 15 min · 🍽 4 Porții · 💪 8g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 avocado coapte</td>
+</tr>
+<tr>
+<td>1/2 cană edamame fiert și curățat de coajă</td>
+</tr>
+<tr>
+<td>1/4 ceapă roșie tocată mărunt</td>
+</tr>
+<tr>
+<td>1/4 cană coriandru proaspăt tocat</td>
+</tr>
+<tr>
+<td>1 ardei jalapeño mic, fără semințe și tocat mărunt (opțional)</td>
+</tr>
+<tr>
+<td>Suc de la 1/2 lămâie</td>
+</tr>
+<tr>
+<td>Sare și piper negru după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol mediu, zdrobește avocado cu o furculiță până la consistența dorită.</li>
+<li>Adaugă edamame curățat de coajă, ceapa roșie tocată, coriandrul și jalapeño (dacă se folosește).</li>
+<li>Stropește cu suc proaspăt de lămâie.</li>
+<li>Amestecă ușor toate ingredientele până la combinarea completă, dar fără a zdrobi prea tare edamame.</li>
+<li>Condimentează cu sare și piper negru după gust.</li>
+<li>Servește imediat ca dip sau garnitură.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 240 kcal · Proteine: 8g · Carbohidrați: 15g · Grăsimi: 17g</p>
+</blockquote>
+<p><em>guacamole, edamame, proteic, vegan, sănătos</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Sos de Somon Afumat cu Cremă de Brânză</h3>
+<p>⏱ 10 min  ·  🍽 5 Porții  ·  💪 18g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>150g somon afumat tocat</td>
+</tr>
+<tr>
+<td>100g cremă de brânză degresată, înmuiată</td>
+</tr>
+<tr>
+<td>2 linguri mărar proaspăt tocat</td>
+</tr>
+<tr>
+<td>1 lingură zeamă de lămâie proaspătă</td>
+</tr>
+<tr>
+<td>1/2 linguriță hrean ras (opțional)</td>
+</tr>
+<tr>
+<td>Piper negru proaspăt măcinat după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol mediu, combinați crema de brânză înmuiată și somonul afumat tocat.</li>
+<li>Amestecați bine până când somonul este distribuit uniform.</li>
+<li>Adăugați mărarul proaspăt tocat, zeama de lămâie și hreanul (dacă este folosit).</li>
+<li>Condimentați cu piper negru după gust.</li>
+<li>Amestecați ușor pentru a combina.</li>
+<li>Răciți timp de cel puțin 10 minute pentru a permite aromelor să se amestece.</li>
+<li>Serviți rece ca tartinabilă pe biscuiți sau pâine prăjită.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 190 kcal · Proteine: 18g · Carbohidrați: 3g · Grăsimi: 12g</p>
+</blockquote>
+<p><em>sos, somon afumat, proteic, cremă de brânză, fructe de mare</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Sos Cremoso de Tofu Mătăsos cu Ierburi Mediteraneene</h3>
+<p>⏱ 15 min · 🍽 4 Porții · 💪 14g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>300g tofu mătăsos</td>
+</tr>
+<tr>
+<td>1 lingură drojdie inactivă</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi mic</td>
+</tr>
+<tr>
+<td>1 lingură ulei de măsline extra virgin</td>
+</tr>
+<tr>
+<td>1 lingură suc proaspăt de lămâie</td>
+</tr>
+<tr>
+<td>1 linguriță oregano uscat</td>
+</tr>
+<tr>
+<td>1 linguriță busuioc uscat</td>
+</tr>
+<tr>
+<td>Sare și piper negru după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Scurgeți tofu mătăsos și presați-l ușor pentru a elimina excesul de apă.</li>
+<li>Într-un blender sau robot de bucătărie, combinați tofu mătăsos, drojdia inactivă, usturoiul, uleiul de măsline și sucul de lămâie.</li>
+<li>Procesati până obțineți o cremă fină și omogenă.</li>
+<li>Adăugați oregano uscat și busuioc uscat.</li>
+<li>Procesati din nou pentru a încorpora ierburile.</li>
+<li>Condimentați cu sare și piper negru după gust.</li>
+<li>Serviți rece ca dip, dressing sau sos.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 180 kcal · Proteine: 14g · Carbohidrați: 8g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>sos, tofu, vegan, proteic, mediteranean</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_11_supe_i_creme_s_rate">Supe și Creme Sărate</h1>
+
+<div class="pagebreak"></div>
+
+
+<h3>Supă Cremă de Linte cu Chorizo</h3>
+<p>⏱ 40 min  ·  🍽 4 Porții  ·  💪 25g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>200g linte brună, înmuiată</td>
+</tr>
+<tr>
+<td>1 ceapă medie, tocată</td>
+</tr>
+<tr>
+<td>2 căței de usturoi, tocați</td>
+</tr>
+<tr>
+<td>1 morcov, tocat</td>
+</tr>
+<tr>
+<td>100g chorizo spaniol, tocat</td>
+</tr>
+<tr>
+<td>1 litru supă de pui</td>
+</tr>
+<tr>
+<td>1 linguriță boia dulce</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper negru măcinat după gust</td>
+</tr>
+<tr>
+<td>Ulei de măsline extravirgin</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-o oală mare, încinge un strop de ulei de măsline la foc mediu.</li>
+<li>Călește ceapa, usturoiul și morcovul până devin moi.</li>
+<li>Adaugă chorizo tocat și gătește timp de câteva minute până când își eliberează grăsimea.</li>
+<li>Încorporează lintea înmuiată și boiaua dulce, amestecă bine.</li>
+<li>Toarnă supa de pui, adu la fierbere, apoi redu focul.</li>
+<li>Gătește la foc mic timp de 30-35 de minute, sau până când lintea este fragedă.</li>
+<li>Pasează supa cu un blender de mână până obții o cremă fină.</li>
+<li>Ajustează de sare și piper. Servește caldă.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 450 kcal · Proteine: 25g · Carbohidrați: 40g · Grăsimi: 20g</p>
+</blockquote>
+<p><em>linte, chorizo, cremă, sărat, supă</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Supă de pui cu ghimbir și coriandru</h3>
+<p>⏱ 45 min  ·  🍽 4 Porții  ·  💪 30g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>500g piept de pui, tăiat cubulețe</td>
+</tr>
+<tr>
+<td>1 ceapă, tocată</td>
+</tr>
+<tr>
+<td>2 căței de usturoi, tocați</td>
+</tr>
+<tr>
+<td>2 cm ghimbir proaspăt, ras</td>
+</tr>
+<tr>
+<td>1 litru supă de pui</td>
+</tr>
+<tr>
+<td>100g tăiței de orez</td>
+</tr>
+<tr>
+<td>1 ardei gras roșu, tăiat julienne</td>
+</tr>
+<tr>
+<td>O legătură de coriandru proaspăt, tocat</td>
+</tr>
+<tr>
+<td>Sucul de la 1 lime</td>
+</tr>
+<tr>
+<td>Ulei de susan</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-o oală mare, încingeți puțin ulei de susan la foc mediu.</li>
+<li>Căliți ceapa, usturoiul și ghimbirul ras până devin aromate.</li>
+<li>Adăugați cubulețele de pui și rumeniți-le pe toate părțile.</li>
+<li>Turnați supa de pui și aduceți la fierbere.</li>
+<li>Adăugați tăițeii de orez și ardeiul gras roșu. Gătiți conform instrucțiunilor de pe pachetul de tăiței.</li>
+<li>Luați de pe foc și adăugați coriandrul tocat și sucul de lime.</li>
+<li>Amestecați bine și serviți fierbinte.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 400 kcal · Proteine: 30g · Carbohidrați: 35g · Grăsimi: 15g</p>
+</blockquote>
+<p><em>pui, ghimbir, supă, asiatic, sărat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Cremă de Broccoli și Brânză Albastră</h3>
+<p>⏱ 35 min · 🍽 4 Porții · 💪 18g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 cap mare de broccoli, tăiat bucăți</td>
+</tr>
+<tr>
+<td>1 cartof mediu, curățat și tăiat bucăți</td>
+</tr>
+<tr>
+<td>1 ceapă mică, tocată</td>
+</tr>
+<tr>
+<td>750ml supă de legume</td>
+</tr>
+<tr>
+<td>100g brânză albastră, fărâmițată</td>
+</tr>
+<tr>
+<td>50ml smântână lichidă (opțional)</td>
+</tr>
+<tr>
+<td>Nucșoară rasă după gust</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper negru măcinat după gust</td>
+</tr>
+<tr>
+<td>Ulei de măsline</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-o oală, încălziți puțin ulei de măsline și căliți ceapa până devine transparentă.</li>
+<li>Adăugați broccoli și cartoful tăiat bucăți. Acoperiți cu supa de legume.</li>
+<li>Aduceți la fierbere, apoi reduceți focul și fierbeți la foc mic timp de 20-25 de minute, sau până când legumele sunt fragede.</li>
+<li>Luați oala de pe foc. Adăugați brânza albastră și smântâna (dacă se folosește).</li>
+<li>Mixați supa cu un blender de mână până obțineți o cremă omogenă.</li>
+<li>Asezonați cu sare, piper negru și un praf de nucșoară.</li>
+<li>Serviți fierbinte, decorată cu puțină brânză albastră suplimentară, dacă doriți.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 320 kcal · Proteine: 18g · Carbohidrați: 25g · Grăsimi: 18g</p>
+</blockquote>
+<p><em>broccoli, brânză albastră, cremă, vegetarian, sărat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Supă Minestrone Vegană</h3>
+<p>⏱ 50 min  ·  🍽 6 Porții  ·  💪 12g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 ceapă, tocată</td>
+</tr>
+<tr>
+<td>2 morcovi, tocați</td>
+</tr>
+<tr>
+<td>2 tulpini de țelină, tocate</td>
+</tr>
+<tr>
+<td>2 căței de usturoi, tocați</td>
+</tr>
+<tr>
+<td>1 conservă (400g) roșii tocate</td>
+</tr>
+<tr>
+<td>1 conservă (400g) fasole albă, scursă</td>
+</tr>
+<tr>
+<td>1 conservă (400g) năut, scurs</td>
+</tr>
+<tr>
+<td>1 litru supă de legume</td>
+</tr>
+<tr>
+<td>100g paste mici (melcișori, stelute)</td>
+</tr>
+<tr>
+<td>1 linguriță oregano uscat</td>
+</tr>
+<tr>
+<td>1 linguriță busuioc uscat</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+<tr>
+<td>Ulei de măsline extra virgin</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-o oală mare, încălziți puțin ulei de măsline la foc mediu.</li>
+<li>Căliți ceapa, morcovii și țelina până devin moi.</li>
+<li>Adăugați usturoiul și gătiți încă un minut, până devine parfumat.</li>
+<li>Adăugați roșiile tocate, fasolea, năutul și supa de legume.</li>
+<li>Adăugați oregano și busuiocul. Aduceți la fierbere.</li>
+<li>Reduceți focul, acoperiți și lăsați să fiarbă la foc mic timp de 20 de minute.</li>
+<li>Adăugați pastele și gătiți până devin al dente, încă aproximativ 10 minute.</li>
+<li>Asezonați cu sare și piper. Serviți fierbinte.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 350 kcal · Proteine: 12g · Carbohidrați: 60g · Grăsimi: 8g</p>
+</blockquote>
+<p><em>vegan, minestrone, supă, legume, sărat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Supă Cremă de Ciuperci cu Cimbru</h3>
+<p>⏱ 30 min  ·  🍽 4 Porții  ·  💪 10g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>500g ciuperci proaspete, feliate</td>
+</tr>
+<tr>
+<td>1 ceapă mică, tocată</td>
+</tr>
+<tr>
+<td>2 căței de usturoi, tocați</td>
+</tr>
+<tr>
+<td>750ml supă de pui</td>
+</tr>
+<tr>
+<td>100ml smântână lichidă pentru gătit</td>
+</tr>
+<tr>
+<td>1 lingură cimbru proaspăt tocat</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper negru proaspăt măcinat după gust</td>
+</tr>
+<tr>
+<td>Ulei de măsline</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-o oală, încinge puțin ulei de măsline la foc mediu-mare.</li>
+<li>Adaugă ciupercile și gătește-le până când și-au lăsat apa și s-au rumenit.</li>
+<li>Adaugă ceapa și usturoiul și călește până când ceapa devine moale.</li>
+<li>Toarnă supa de pui și adu la fierbere.</li>
+<li>Redu focul și lasă să fiarbă la foc mic timp de 15 minute.</li>
+<li>Ia de pe foc. Pasează supa cu un blender de mână până devine fină.</li>
+<li>Încorporează smântâna lichidă și cimbrul tocat. Încălzește ușor, fără să fiarbă.</li>
+<li>Asezonează cu sare și piper. Servește caldă.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 280 kcal · Proteină: 10g · Carbohidrați: 15g · Grăsime: 20g</p>
+</blockquote>
+<p><em>ciuperci, cremă, cimbru, sărat, ciuperci</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Supă de Pește Mediteraneană</h3>
+<p>⏱ 40 min · 🍽 4 Porții · 💪 28g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>300g file de pește alb (merluciu, cod), bucăți</td>
+</tr>
+<tr>
+<td>1 ceapă, tocată</td>
+</tr>
+<tr>
+<td>2 căței de usturoi, tocați</td>
+</tr>
+<tr>
+<td>1 ardei verde, tocat</td>
+</tr>
+<tr>
+<td>1 conservă (400g) roșii cuburi</td>
+</tr>
+<tr>
+<td>750ml supă de pește</td>
+</tr>
+<tr>
+<td>100ml vin alb sec</td>
+</tr>
+<tr>
+<td>1 linguriță oregano uscat</td>
+</tr>
+<tr>
+<td>Câteva fire de șofran (opțional)</td>
+</tr>
+<tr>
+<td>Pătrunjel proaspăt tocat, pentru decor</td>
+</tr>
+<tr>
+<td>Ulei de măsline extravirgin</td>
+</tr>
+<tr>
+<td>Sare și piper</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-o oală mare, încălziți ulei de măsline și căliți ceapa, usturoiul și ardeiul verde până devin moi.</li>
+<li>Adăugați roșiile cuburi și oregano. Gătiți timp de 5 minute.</li>
+<li>Deglasați cu vinul alb și lăsați alcoolul să se evapore.</li>
+<li>Turnați supa de pește și firele de șofran (dacă se folosesc). Aduceți la fierbere.</li>
+<li>Reduceți focul și lăsați să fiarbă la foc mic timp de 15 minute.</li>
+<li>Adăugați bucățile de pește și gătiți ușor timp de 5-7 minute, sau până când peștele este opac.</li>
+<li>Condimentați cu sare și piper. Serviți cald, decorat cu pătrunjel proaspăt.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 380 kcal · Proteine: 28g · Carbohidrați: 20g · Grăsimi: 18g</p>
+</blockquote>
+<p><em>pește, mediteranean, supă, fructe de mare, sărat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Cremă de dovleac și ghimbir cu lapte de cocos</h3>
+<p>⏱ 40 min  ·  🍽 4 Porții  ·  💪 5g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1kg dovleac, curățat de coajă și tăiat bucăți</td>
+</tr>
+<tr>
+<td>1 ceapă mică, tocată</td>
+</tr>
+<tr>
+<td>2 cm ghimbir proaspăt, ras</td>
+</tr>
+<tr>
+<td>400ml lapte de cocos</td>
+</tr>
+<tr>
+<td>750ml supă de legume</td>
+</tr>
+<tr>
+<td>1 linguriță pudră de curry</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper alb măcinat după gust</td>
+</tr>
+<tr>
+<td>Semințe de dovleac prăjite, pentru decor</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-o oală, încălziți puțin ulei de măsline și căliți ceapa până devine translucidă.</li>
+<li>Adăugați ghimbirul ras și pudra de curry. Gătiți timp de un minut, până devin aromate.</li>
+<li>Adăugați dovleacul tăiat bucăți și supa de legume. Aduceți la fierbere.</li>
+<li>Reduceți focul și fierbeți la foc mic timp de 20-25 de minute, sau până când dovleacul este foarte fraged.</li>
+<li>Luați de pe foc. Adăugați laptele de cocos.</li>
+<li>Blendați supa cu un mixer de mână până obțineți o cremă fină și omogenă.</li>
+<li>Asezonați cu sare și piper alb. Serviți fierbinte, decorată cu semințe de dovleac prăjite.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 300 kcal · Proteine: 5g · Carbohidrați: 35g · Grăsimi: 15g</p>
+</blockquote>
+<p><em>dovleac, ghimbir, vegan, cremă, toamnă</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Supă de Fasole Neagră cu Chimion</h3>
+<p>⏱ 40 min  ·  🍽 4 Porții  ·  💪 20g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 conserve (400g fiecare) fasole neagră, scurse și clătite</td>
+</tr>
+<tr>
+<td>1 ceapă medie, tocată</td>
+</tr>
+<tr>
+<td>2 căței de usturoi, tocați</td>
+</tr>
+<tr>
+<td>1 ardei jalapeño, fără semințe și tocat (opțional)</td>
+</tr>
+<tr>
+<td>1 linguriță chimion măcinat</td>
+</tr>
+<tr>
+<td>1 linguriță oregano uscat</td>
+</tr>
+<tr>
+<td>1 litru supă de legume</td>
+</tr>
+<tr>
+<td>Sucul de la 1 lime</td>
+</tr>
+<tr>
+<td>Coriandru proaspăt tocat, pentru garnitură</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+<tr>
+<td>Ulei vegetal</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-o oală, încălziți puțin ulei vegetal la foc mediu.</li>
+<li>Căliți ceapa, usturoiul și jalapeño (dacă este folosit) până devin moi.</li>
+<li>Adăugați chimionul și oregano, gătiți timp de un minut până devin aromate.</li>
+<li>Adăugați jumătate din fasolea neagră și supa de legume. Aduceți la fierbere.</li>
+<li>Reduceți focul și fierbeți la foc mic timp de 15 minute.</li>
+<li>Amestecați supa cu un blender de mână până devine parțial fină (lăsați câteva bucăți).</li>
+<li>Adăugați restul de fasole neagră, sucul de lime. Încălziți ușor.</li>
+<li>Condimentați cu sare și piper. Serviți caldă, garnistă cu coriandru proaspăt tocat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 330 kcal · Proteine: 20g · Carbohidrați: 45g · Grăsimi: 8g</p>
+</blockquote>
+<p><em>fasole neagră, vegan, supă, latino, sărat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Cremă de Mazăre cu Mentă</h3>
+<p>⏱ 25 min · 🍽 4 Porții · 💪 12g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>500g mazăre congelată</td>
+</tr>
+<tr>
+<td>1 ceapă mică, tocată</td>
+</tr>
+<tr>
+<td>500ml supă de legume</td>
+</tr>
+<tr>
+<td>50ml smântână lichidă (crema de lapte)</td>
+</tr>
+<tr>
+<td>Frunze de mentă proaspătă, tocate</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper negru proaspăt măcinat după gust</td>
+</tr>
+<tr>
+<td>Ulei de măsline</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-o oală, încălziți puțin ulei de măsline și căliți ceapa până devine translucidă.</li>
+<li>Adăugați mazărea congelată și supa de legume. Aduceți la fierbere.</li>
+<li>Reduceți focul și lăsați să fiarbă la foc mic timp de 5-7 minute, sau până când mazărea este fragedă.</li>
+<li>Luați de pe foc. Mixați supa cu un blender de mână până obțineți o cremă fină.</li>
+<li>Încorporați smântâna lichidă și menta proaspătă tocată. Încălziți ușor, fără a da în clocot.</li>
+<li>Asezonați cu sare și piper negru.</li>
+<li>Serviți caldă sau rece, decorată cu câteva frunze de mentă suplimentare.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 250 kcal · Proteine: 12g · Carbohidrați: 20g · Grăsimi: 14g</p>
+</blockquote>
+<p><em>mazăre, mentă, cremă, vegetarian, proaspăt</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Supă de Roșii Coapte cu Busuioc</h3>
+<p>⏱ 50 min · 🍽 4 Porții · 💪 6g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 kg roșii coapte, tăiate în jumătăți</td>
+</tr>
+<tr>
+<td>1 ceapă, tăiată în sferturi</td>
+</tr>
+<tr>
+<td>3 căței de usturoi, întregi</td>
+</tr>
+<tr>
+<td>2 linguri ulei de măsline</td>
+</tr>
+<tr>
+<td>1 litru supă de legume</td>
+</tr>
+<tr>
+<td>O legătură de busuioc proaspăt</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper negru măcinat după gust</td>
+</tr>
+<tr>
+<td>Crutoane, pentru servit (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălziți cuptorul la 200°C (400°F).</li>
+<li>Așezați roșiile tăiate, ceapa în sferturi și cățeii de usturoi pe o tavă de copt.</li>
+<li>Stropiți cu ulei de măsline, sare și piper. Coaceți timp de 30-35 de minute, sau până când roșiile sunt moi și ușor arsuri.</li>
+<li>Transferați legumele coapte într-o oală mare.</li>
+<li>Adăugați supa de legume și aduceți la fierbere.</li>
+<li>Reduceți focul și lăsați să fiarbă încet timp de 10 minute.</li>
+<li>Luați de pe foc. Adăugați jumătate din frunzele de busuioc. Mixați supa cu un blender de mână până devine fină.</li>
+<li>Asezonați cu sare și piper. Serviți fierbinte, decorată cu restul de busuioc și crutoane, dacă doriți.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 200 kcal · Proteine: 6g · Carbohidrați: 25g · Grăsimi: 9g</p>
+</blockquote>
+<p><em>roșii, busuioc, copt, vegan, supă</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_12_tortillas_i_omlete">Tortillas și Omlete</h1>
+
+<div class="pagebreak"></div>
+
+
+<h3>Tortilla Spaniolă Clasică</h3>
+<p>⏱ 25 min  ·  🍽 4 Porții  ·  💪 15g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 cartofi medii</td>
+</tr>
+<tr>
+<td>1 ceapă mare</td>
+</tr>
+<tr>
+<td>6 ouă</td>
+</tr>
+<tr>
+<td>Ulei de măsline extravirgin</td>
+</tr>
+<tr>
+<td>Sare</td>
+</tr>
+<tr>
+<td>Piper negru</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Curăță și taie cartofii felii subțiri.</li>
+<li>Taie ceapa julienne.</li>
+<li>Prăjește cartofii și ceapa în mult ulei de măsline la foc mediu-spre-mic până devin moi.</li>
+<li>Scurge bine uleiul de pe cartofi și ceapă.</li>
+<li>Bate ouăle într-un bol cu sare și piper.</li>
+<li>Amestecă cartofii și ceapa cu ouăle bătute.</li>
+<li>Încălzește puțin ulei într-o tigaie antiaderentă și toarnă amestecul.</li>
+<li>Gătește la foc mediu-spre-mic până se încheagă pe o parte, întoarce și gătește pe cealaltă parte.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 350 kcal · Proteine: 15g · Carbohidrați: 25g · Grăsimi: 20g</p>
+</blockquote>
+<p><em>spaniolă, cartofi, ceapă, clasică, tortilla</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Omletă cu Ciuperci și Brânză de Capră</h3>
+<p>⏱ 15 min · 🍽 2 Porții · 💪 20g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 ouă</td>
+</tr>
+<tr>
+<td>100g ciuperci feliate</td>
+</tr>
+<tr>
+<td>50g brânză de capră sfărâmată</td>
+</tr>
+<tr>
+<td>1 lingură unt</td>
+</tr>
+<tr>
+<td>1 lingură pătrunjel proaspăt tocat</td>
+</tr>
+<tr>
+<td>Sare</td>
+</tr>
+<tr>
+<td>Piper negru</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-o tigaie, topește untul la foc mediu.</li>
+<li>Adaugă ciupercile și călește-le până devin aurii și își eliberează apa.</li>
+<li>Într-un bol, bate ouăle cu sare și piper.</li>
+<li>Toarnă ouăle bătute peste ciuperci în tigaie.</li>
+<li>Gătește la foc mediu-mic până când marginile încep să se întărească.</li>
+<li>Presară brânza de capră și pătrunjelul deasupra.</li>
+<li>Îndoaie omleta pe jumătate și mai gătește un minut, până când brânza se topește.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 280 kcal · Proteine: 20g · Carbohidrați: 8g · Grăsimi: 18g</p>
+</blockquote>
+<p><em>ciuperci, brânză de capră, rapid, mic dejun, omletă</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Tortilla Umplută cu Spanac și Ricotta</h3>
+<p>⏱ 20 min  ·  🍽 3 Porții  ·  💪 18g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>5 ouă</td>
+</tr>
+<tr>
+<td>150g spanac proaspăt</td>
+</tr>
+<tr>
+<td>100g brânză ricotta</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi tocat</td>
+</tr>
+<tr>
+<td>1 lingură ulei de măsline</td>
+</tr>
+<tr>
+<td>Sare</td>
+</tr>
+<tr>
+<td>Piper negru</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-o tigaie, încălzește uleiul de măsline la foc mediu.</li>
+<li>Călește usturoiul tocat până devine parfumat.</li>
+<li>Adaugă spanacul și gătește-l până se înmoaie.</li>
+<li>Scurge excesul de lichid din spanac.</li>
+<li>Într-un bol, bate ouăle cu sare și piper.</li>
+<li>Amestecă spanacul gătit și brânza ricotta cu ouăle bătute.</li>
+<li>Toarnă amestecul într-o tigaie antiaderentă încinsă și gătește până se încheagă.</li>
+<li>Îndoaie tortilla sau servește-o ca o omletă.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 220 kcal · Proteine: 18g · Carbohidrați: 10g · Grăsimi: 12g</p>
+</blockquote>
+<p><em>spanac, ricotta, sănătos, umplut, tortilla</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Omletă cu Roșii Uscate și Busuioc</h3>
+<p>⏱ 12 min  ·  🍽 1 Porții  ·  💪 16g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3 ouă</td>
+</tr>
+<tr>
+<td>50g roșii uscate în ulei, scurse și tocate</td>
+</tr>
+<tr>
+<td>10 frunze de busuioc proaspăt, tocate</td>
+</tr>
+<tr>
+<td>2 linguri lapte</td>
+</tr>
+<tr>
+<td>1 linguriță ulei de măsline</td>
+</tr>
+<tr>
+<td>Sare</td>
+</tr>
+<tr>
+<td>Piper negru</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, bate ouăle cu laptele, sarea și piperul.</li>
+<li>Adaugă roșiile uscate tocate și busuiocul tocat în amestecul de ouă.</li>
+<li>Încinge uleiul de măsline într-o tigaie antiaderentă la foc mediu.</li>
+<li>Toarnă amestecul de ouă în tigaie.</li>
+<li>Gătește până când marginile sunt închegate și centrul este aproape gata.</li>
+<li>Îndoaie omleta în jumătate și gătește încă un minut.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 250 kcal · Proteine: 16g · Carbohidrați: 7g · Grăsimi: 17g</p>
+</blockquote>
+<p><em>roșii uscate, busuioc, italiană, mic dejun, omletă</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Tortilla de Cartofi cu Ardei Verde</h3>
+<p>⏱ 30 min  ·  🍽 4 Porții  ·  💪 14g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3 cartofi medii</td>
+</tr>
+<tr>
+<td>1 ardei verde mare</td>
+</tr>
+<tr>
+<td>1 ceapă mică</td>
+</tr>
+<tr>
+<td>5 ouă</td>
+</tr>
+<tr>
+<td>Ulei de măsline</td>
+</tr>
+<tr>
+<td>Sare</td>
+</tr>
+<tr>
+<td>Piper</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Curăță și taie cartofii felii.</li>
+<li>Taie ardeiul verde fâșii și ceapa julienne.</li>
+<li>Călește cartofii, ardeiul și ceapa în ulei de măsline la foc mediu până devin moi, dar nu rumenite.</li>
+<li>Scurge excesul de ulei.</li>
+<li>Bate ouăle într-un bol cu sare și piper.</li>
+<li>Amestecă legumele cu ouăle.</li>
+<li>Încinge puțin ulei într-o tigaie și toarnă amestecul.</li>
+<li>Gătește până se prăjește pe ambele părți.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 320 kcal · Proteine: 14g · Carbohidrați: 22g · Grăsimi: 18g</p>
+</blockquote>
+<p><em>cartofi, ardei, ceapă, spaniolă, tortilla</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Omletă cu Somon Afumat și Avocado</h3>
+<p>⏱ 18 min  ·  🍽 2 Porții  ·  💪 22g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 ouă</td>
+</tr>
+<tr>
+<td>70g somon afumat tăiat bucăți</td>
+</tr>
+<tr>
+<td>1/2 avocado tăiat cubulețe</td>
+</tr>
+<tr>
+<td>1 lingură de arpagic proaspăt tocat</td>
+</tr>
+<tr>
+<td>1 lingură de smântână (opțional)</td>
+</tr>
+<tr>
+<td>Sare</td>
+</tr>
+<tr>
+<td>Piper negru</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, bate ouăle cu smântâna (dacă se folosește), sare și piper.</li>
+<li>Încinge o tigaie antiaderentă la foc mediu.</li>
+<li>Toarnă amestecul de ouă și gătește până începe să se închege.</li>
+<li>Așază bucățile de somon afumat și cubulețele de avocado pe jumătate din omletă.</li>
+<li>Presară arpagicul tocat.</li>
+<li>Îndoaie omleta pe jumătate și gătește încă un minut, până devine fierbinte în interior.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 300 kcal · Proteine: 22g · Carbohidrați: 9g · Grăsimi: 20g</p>
+</blockquote>
+<p><em>somon afumat, avocado, sănătos, mic dejun, omletă</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Omletă cu Cartofi și Chorizo</h3>
+<p>⏱ 28 min · 🍽 4 Porții · 💪 20g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3 cartofi medii</td>
+</tr>
+<tr>
+<td>100g chorizo spaniol, tăiat felii</td>
+</tr>
+<tr>
+<td>1 ceapă mică</td>
+</tr>
+<tr>
+<td>5 ouă</td>
+</tr>
+<tr>
+<td>Ulei de măsline</td>
+</tr>
+<tr>
+<td>Sare</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Curăță și taie cartofii felii.</li>
+<li>Taie ceapa julienne.</li>
+<li>Prăjește cartofii și ceapa în ulei de măsline până devin moi.</li>
+<li>Adaugă chorizo la cartofi și ceapă și gătește câteva minute până își eliberează grăsimea.</li>
+<li>Scurge excesul de ulei.</li>
+<li>Bate ouăle într-un bol cu sare.</li>
+<li>Amestecă cartofii, ceapa și chorizo cu ouăle bătute.</li>
+<li>Încinge puțin ulei într-o tigaie și toarnă amestecul, gătește pe ambele părți.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 400 kcal · Proteine: 20g · Carbohidrați: 20g · Grăsimi: 28g</p>
+</blockquote>
+<p><em>cartofi, chorizo, spaniol, gustoasă, omletă</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Omletă cu șuncă și brânză</h3>
+<p>⏱ 10 min · 🍽 1 Porții · 💪 18g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3 ouă</td>
+</tr>
+<tr>
+<td>50g de șuncă fiartă tăiată cubulețe</td>
+</tr>
+<tr>
+<td>50g de brânză rasă (cheddar sau gouda)</td>
+</tr>
+<tr>
+<td>1 lingură de lapte</td>
+</tr>
+<tr>
+<td>1 linguriță de unt</td>
+</tr>
+<tr>
+<td>Sare</td>
+</tr>
+<tr>
+<td>Piper</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, bate ouăle cu laptele, sarea și piperul.</li>
+<li>Topește untul într-o tigaie antiaderentă la foc mediu.</li>
+<li>Toarnă amestecul de ouă și gătește până începe să se închege.</li>
+<li>Presară șunca fiartă și brânza rasă pe jumătate din omletă.</li>
+<li>Îndoaie omleta pe jumătate și mai gătește un minut până când brânza se topește.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 280 kcal · Proteine: 18g · Carbohidrați: 5g · Grăsimi: 20g</p>
+</blockquote>
+<p><em>șuncă, brânză, rapid, clasic, omletă</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Turtă cu Legume de Sezon</h3>
+<p>⏱ 22 min  ·  🍽 3 Porții  ·  💪 12g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 ouă</td>
+</tr>
+<tr>
+<td>1 dovlecel mic, tăiat cubulețe</td>
+</tr>
+<tr>
+<td>1 morcov mic, tăiat cubulețe</td>
+</tr>
+<tr>
+<td>1/2 ardei roșu, tăiat cubulețe</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi, tocat</td>
+</tr>
+<tr>
+<td>1 lingură ulei de măsline</td>
+</tr>
+<tr>
+<td>Sare</td>
+</tr>
+<tr>
+<td>Piper</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-o tigaie, încălzește uleiul de măsline și călește usturoiul tocat.</li>
+<li>Adaugă dovlecelul, morcovul și ardeiul roșu și călește până devin fragede.</li>
+<li>Scurge excesul de lichid de la legume.</li>
+<li>Într-un bol, bate ouăle cu sare și piper.</li>
+<li>Amestecă legumele călite cu ouăle bătute.</li>
+<li>Încălzește puțin ulei într-o tigaie antiaderentă și toarnă amestecul.</li>
+<li>Gătește la foc mediu până când este închegată pe ambele părți.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 200 kcal · Proteine: 12g · Carbohidrați: 15g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>legume, sezon, sănătos, ușor, turtă</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Omletă cu Ciuperci Sălbatice și Ierburi Aromatice</h3>
+<p>⏱ 20 min · 🍽 2 Porții · 💪 17g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 ouă</td>
+</tr>
+<tr>
+<td>150g amestec de ciuperci sălbatice (bureți, hribi)</td>
+</tr>
+<tr>
+<td>1 lingură de unt</td>
+</tr>
+<tr>
+<td>1 lingură amestec de ierburi aromatice tocate mărunt (arpagic, pătrunjel, tarhon)</td>
+</tr>
+<tr>
+<td>Sare</td>
+</tr>
+<tr>
+<td>Piper negru</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Curăță și taie ciupercile sălbatice dacă este necesar.</li>
+<li>Într-o tigaie, topește untul la foc mediu.</li>
+<li>Adaugă ciupercile și sotează-le până devin aurii și eliberează apa.</li>
+<li>Într-un bol, bate ouăle cu sare și piper.</li>
+<li>Toarnă ouăle bătute peste ciuperci în tigaie.</li>
+<li>Gătește la foc mediu-mic până când marginile încep să se închege.</li>
+<li>Presară ierburile aromatice deasupra.</li>
+<li>Îndoaie omleta pe jumătate și mai gătește un minut.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 260 kcal · Proteine: 17g · Carbohidrați: 9g · Grăsimi: 17g</p>
+</blockquote>
+<p><em>ciuperci, sălbatice, ierburi, gourmet, omletă</em></p>
+
+<div class="pagebreak"></div>
+
+
+</div>
+
+</body>
+</html>

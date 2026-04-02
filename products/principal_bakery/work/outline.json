@@ -1,0 +1,4401 @@
+{
+  "bookTitle": "MI PANADERÍA SALUDABLE",
+  "subtitle": "Más de 500 recetas sin gluten para disfrutar del pan, la pizza, la pasta y la repostería sin renunciar al sabor",
+  "chapters": [
+    {
+      "n": 1,
+      "title": "Pan de molde / Sandwich Bread",
+      "description": "Variaciones irresistibles de pan de molde sin gluten, perfectas para tus sándwiches y tostadas diarias.",
+      "recipes": [
+        {
+          "name": "Pan de Molde Clásico Esponjoso",
+          "difficulty": "Fácil",
+          "time": "1h 30min",
+          "servings": 10,
+          "imagePrompt": "Fluffy gluten-free sandwich bread loaf, sliced, on a rustic wooden cutting board, with a dusting of flour, soft natural light."
+        },
+        {
+          "name": "Pan de Molde Integral Rústico",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 10,
+          "imagePrompt": "Hearty gluten-free whole wheat sandwich bread loaf, sliced, showcasing its texture, on a dark slate surface, warm kitchen lighting."
+        },
+        {
+          "name": "Pan de Molde Multicereales Dorado",
+          "difficulty": "Fácil",
+          "time": "1h 40min",
+          "servings": 10,
+          "imagePrompt": "Golden-brown gluten-free multi-grain sandwich bread loaf, sliced, with seeds visible, on a white linen cloth, bright studio lighting."
+        },
+        {
+          "name": "Pan de Molde de Avena Suave",
+          "difficulty": "Fácil",
+          "time": "1h 35min",
+          "servings": 10,
+          "imagePrompt": "Soft gluten-free oat sandwich bread loaf, sliced, with a tender crumb, on a light wooden surface, gentle morning light."
+        },
+        {
+          "name": "Pan de Molde con Semillas de Lino",
+          "difficulty": "Fácil",
+          "time": "1h 40min",
+          "servings": 10,
+          "imagePrompt": "Gluten-free sandwich bread loaf studded with flaxseeds, sliced, on a textured ceramic plate, shallow depth of field, cozy lighting."
+        },
+        {
+          "name": "Pan de Molde Dulce de Canela",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 10,
+          "imagePrompt": "Sweet gluten-free cinnamon swirl sandwich bread loaf, sliced, revealing the cinnamon pattern, on a baking sheet, with a sprinkle of cinnamon sugar."
+        },
+        {
+          "name": "Pan de Molde de Zanahoria y Nueces",
+          "difficulty": "Fácil",
+          "time": "1h 50min",
+          "servings": 10,
+          "imagePrompt": "Moist gluten-free carrot and walnut sandwich bread loaf, sliced, with visible carrot shreds and nuts, on a rustic table, dappled sunlight."
+        },
+        {
+          "name": "Pan de Molde de Calabaza Especiada",
+          "difficulty": "Fácil",
+          "time": "1h 50min",
+          "servings": 10,
+          "imagePrompt": "Spiced gluten-free pumpkin sandwich bread loaf, sliced, showing its vibrant orange hue, on a dark wooden board, autumn-themed styling."
+        },
+        {
+          "name": "Pan de Molde de Puerro y Hierbas",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 10,
+          "imagePrompt": "Savory gluten-free leek and herb sandwich bread loaf, sliced, with green specks of herbs, on a parchment-lined tray, overhead shot."
+        },
+        {
+          "name": "Pan de Molde de Oliva y Romero",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 10,
+          "imagePrompt": "Gluten-free olive and rosemary sandwich bread loaf, sliced, with Kalamata olives visible, on a rustic ceramic platter, Mediterranean style."
+        },
+        {
+          "name": "Pan de Molde de Espinacas y Queso",
+          "difficulty": "Fácil",
+          "time": "1h 50min",
+          "servings": 10,
+          "imagePrompt": "Green gluten-free spinach and cheese sandwich bread loaf, sliced, with melted cheese peeking out, on a clean white plate, food photography."
+        },
+        {
+          "name": "Pan de Molde de Ajo y Parmesano",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 10,
+          "imagePrompt": "Aromatic gluten-free garlic and parmesan sandwich bread loaf, sliced, with golden-brown crust, on a wooden cutting board, herbs scattered around."
+        },
+        {
+          "name": "Pan de Molde de Tomate Seco y Albahaca",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 10,
+          "imagePrompt": "Vibrant gluten-free sun-dried tomato and basil sandwich bread loaf, sliced, with red tomato pieces, on a terracotta tile, bright natural light."
+        },
+        {
+          "name": "Pan de Molde de Arándanos y Miel",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 10,
+          "imagePrompt": "Sweet gluten-free blueberry and honey sandwich bread loaf, sliced, with plump blueberries, on a pastel-colored plate, light and airy styling."
+        },
+        {
+          "name": "Pan de Molde de Manzana y Canela",
+          "difficulty": "Fácil",
+          "time": "1h 50min",
+          "servings": 10,
+          "imagePrompt": "Comforting gluten-free apple and cinnamon sandwich bread loaf, sliced, with apple chunks visible, on a wooden table, rustic kitchen setting."
+        },
+        {
+          "name": "Pan de Molde de Naranja y Amapola",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 10,
+          "imagePrompt": "Zesty gluten-free orange and poppy seed sandwich bread loaf, sliced, with visible poppy seeds, on a white ceramic dish, fresh and bright."
+        },
+        {
+          "name": "Pan de Molde de Coco y Limón",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 10,
+          "imagePrompt": "Tropical gluten-free coconut and lemon sandwich bread loaf, sliced, with shredded coconut, on a bamboo mat, beach-themed photography."
+        },
+        {
+          "name": "Pan de Molde de Chía y Linaza",
+          "difficulty": "Fácil",
+          "time": "1h 40min",
+          "servings": 10,
+          "imagePrompt": "Nutritious gluten-free chia and flaxseed sandwich bread loaf, sliced, showing the healthy seeds, on a minimalist grey background, clean food styling."
+        },
+        {
+          "name": "Pan de Molde de Chocolate Negro",
+          "difficulty": "Fácil",
+          "time": "1h 50min",
+          "servings": 10,
+          "imagePrompt": "Decadent gluten-free dark chocolate sandwich bread loaf, sliced, with chocolate chips, on a dark marble surface, rich and indulgent."
+        },
+        {
+          "name": "Pan de Molde de Matcha y Almendra",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 10,
+          "imagePrompt": "Earthy gluten-free matcha and almond sandwich bread loaf, sliced, with a green hue, on a wooden platter, subtle Japanese aesthetic."
+        },
+        {
+          "name": "Pan de Molde de Arroz Integral y Mijo",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 10,
+          "imagePrompt": "Wholesome gluten-free brown rice and millet sandwich bread loaf, sliced, showing its fine crumb, on a woven placemat, natural light."
+        },
+        {
+          "name": "Pan de Molde de Plátano y Cacao",
+          "difficulty": "Fácil",
+          "time": "1h 50min",
+          "servings": 10,
+          "imagePrompt": "Moist gluten-free banana and cocoa sandwich bread loaf, sliced, with dark chocolate notes, on a rustic wooden table, comfort food styling."
+        },
+        {
+          "name": "Pan de Molde de Yogur y Limón",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 10,
+          "imagePrompt": "Tender gluten-free yogurt and lemon sandwich bread loaf, sliced, with a subtle lemon zest, on a clean white surface, light and fresh."
+        },
+        {
+          "name": "Pan de Molde de Patata y Romero",
+          "difficulty": "Fácil",
+          "time": "1h 50min",
+          "servings": 10,
+          "imagePrompt": "Soft gluten-free potato and rosemary sandwich bread loaf, sliced, with a slightly golden crust, on a rustic ceramic dish, savory aroma evoked."
+        },
+        {
+          "name": "Pan de Molde de Frutos Rojos",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 10,
+          "imagePrompt": "Colorful gluten-free mixed berry sandwich bread loaf, sliced, bursting with red and blue berries, on a white background, vibrant food photography."
+        }
+      ],
+      "imagePrompt": "A variety of sliced gluten-free sandwich bread loaves, showcasing different textures and ingredients, arranged attractively on a rustic wooden table with a dusting of flour."
+    },
+    {
+      "n": 2,
+      "title": "Pan rústico y artesano",
+      "description": "Descubre la magia de los panes rústicos y artesanos sin gluten, con cortezas crujientes y migas llenas de carácter.",
+      "recipes": [
+        {
+          "name": "Pan Rústico de Masa Madre Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "24h",
+          "servings": 12,
+          "imagePrompt": "Crusty gluten-free sourdough artisan bread loaf, scored with a rustic pattern, on a wooden board, dusted with flour, warm, dramatic lighting."
+        },
+        {
+          "name": "Pan Artesano de Centeno Negro Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "20h",
+          "servings": 10,
+          "imagePrompt": "Dark, dense gluten-free rye artisan bread loaf, with a dark crust, on a metal cooling rack, set against a rustic brick wall, moody lighting."
+        },
+        {
+          "name": "Pan de Campo con Harina de Trigo Sarraceno",
+          "difficulty": "Media",
+          "time": "3h",
+          "servings": 10,
+          "simd": "Gluten-free buckwheat country bread loaf, rustic shape, sliced, showing its earthy crumb, on a linen cloth, natural window light."
+        },
+        {
+          "name": "Pan Integral de Espelta Rústico",
+          "difficulty": "Media",
+          "time": "3h 30min",
+          "servings": 10,
+          "imagePrompt": "Hearty gluten-free spelt whole wheat rustic loaf, with a cracked crust, on a wooden table, surrounded by wheat stalks, soft diffused light."
+        },
+        {
+          "name": "Pan de Campesino con Semillas y Frutos Secos",
+          "difficulty": "Media",
+          "time": "3h 15min",
+          "servings": 12,
+          "imagePrompt": "Rustic gluten-free farmer's bread loaf, packed with seeds and nuts, sliced, revealing its hearty texture, on a cast-iron pan, warm kitchen lighting."
+        },
+        {
+          "name": "Pan Artesano de Harina de Arroz Integral",
+          "difficulty": "Media",
+          "time": "3h",
+          "servings": 10,
+          "imagePrompt": "Artisan gluten-free brown rice flour bread loaf, with a smooth golden crust, on a slate board, a slice cut to show the crumb, close-up shot."
+        },
+        {
+          "name": "Pan de Molde Rústico de Maíz",
+          "difficulty": "Fácil",
+          "time": "2h 30min",
+          "servings": 10,
+          "imagePrompt": "Rustic gluten-free cornmeal bread loaf, with a slightly crumbly texture, on a checkered tablecloth, with a pat of butter, rustic charm."
+        },
+        {
+          "name": "Pan de Levadura Natural de Alforfón",
+          "difficulty": "Avanzada",
+          "time": "22h",
+          "servings": 10,
+          "imagePrompt": "Gluten-free buckwheat sourdough loaf, naturally leavened, with a dark, textured crust, on a dark wooden surface, artisanal baking presentation."
+        },
+        {
+          "name": "Pan de Campo con Aceitunas y Hierbas",
+          "difficulty": "Media",
+          "time": "3h 10min",
+          "servings": 10,
+          "imagePrompt": "Rustic gluten-free country bread loaf with olives and herbs, sliced, showing the embedded ingredients, on a white ceramic plate, fresh and aromatic."
+        },
+        {
+          "name": "Pan Artesano de Patata y Romero",
+          "difficulty": "Media",
+          "time": "3h 20min",
+          "servings": 12,
+          "imagePrompt": "Soft gluten-free potato and rosemary artisan bread, sliced, on a wooden cutting board, with fresh rosemary sprigs, warm, inviting light."
+        },
+        {
+          "name": "Pan de Hueso Rústico Integral",
+          "difficulty": "Media",
+          "time": "3h 30min",
+          "servings": 10,
+          "imagePrompt": "Crusty gluten-free whole wheat bone-shaped rustic bread, with deep scoring, on a baking sheet, reminiscent of artisanal bakeries."
+        },
+        {
+          "name": "Pan de Campo de Champiñones y Ajo",
+          "difficulty": "Media",
+          "time": "3h 15min",
+          "servings": 10,
+          "imagePrompt": "Savory gluten-free mushroom and garlic country bread loaf, sliced, with visible mushroom pieces, on a dark wooden table, cozy atmosphere."
+        },
+        {
+          "name": "Pan Artesano de Harina de Yuca y Coco",
+          "difficulty": "Media",
+          "time": "3h",
+          "servings": 10,
+          "imagePrompt": "Artisan gluten-free tapioca and coconut flour bread loaf, with a slightly chewy texture, on a tropical leaf, bright, sunny lighting."
+        },
+        {
+          "name": "Pan Rústico de Zanahoria y Nueces Pecanas",
+          "difficulty": "Media",
+          "time": "3h 25min",
+          "servings": 10,
+          "imagePrompt": "Moist gluten-free carrot and pecan rustic bread, sliced, with visible carrot shreds and nuts, on a vintage plate, autumnal feel."
+        },
+        {
+          "name": "Pan de Campo con Pimientos Asados",
+          "difficulty": "Media",
+          "time": "3h 20min",
+          "servings": 10,
+          "imagePrompt": "Smoky gluten-free roasted pepper country bread loaf, sliced, with vibrant red pepper pieces, on a rustic wooden surface, Spanish inspired."
+        },
+        {
+          "name": "Pan Artesano de Tomate Seco y Orégano",
+          "difficulty": "Media",
+          "time": "3h 10min",
+          "servings": 10,
+          "imagePrompt": "Flavorful gluten-free sun-dried tomato and oregano artisan bread, sliced, on a terracotta tile, Mediterranean vibes, overhead shot."
+        },
+        {
+          "name": "Pan Rústico de Calabaza y Semillas de Calabaza",
+          "difficulty": "Media",
+          "time": "3h 30min",
+          "servings": 10,
+          "imagePrompt": "Vibrant gluten-free pumpkin and pumpkin seed rustic bread, sliced, with a beautiful orange hue, on a dark wooden board, autumn harvest."
+        },
+        {
+          "name": "Pan de Campo de Cebolla Caramelizada",
+          "difficulty": "Media",
+          "time": "3h 25min",
+          "servings": 10,
+          "imagePrompt": "Sweet and savory gluten-free caramelized onion country bread loaf, sliced, showing the soft onions, on a baking sheet, warm, comforting light."
+        },
+        {
+          "name": "Pan Artesano de Avena y Miel",
+          "difficulty": "Media",
+          "time": "3h 15min",
+          "servings": 10,
+          "imagePrompt": "Wholesome gluten-free oat and honey artisan bread, sliced, on a rustic wooden table, with a drizzle of honey, natural lighting."
+        },
+        {
+          "name": "Pan Rústico de Puerros y Queso",
+          "difficulty": "Media",
+          "time": "3h 20min",
+          "servings": 10,
+          "imagePrompt": "Savory gluten-free leek and cheese rustic bread, sliced, with melted cheese peeking out, on a white plate, delicious food photography."
+        },
+        {
+          "name": "Pan de Campo de Limón y Semillas de Amapola",
+          "difficulty": "Media",
+          "time": "3h 15min",
+          "servings": 10,
+          "imagePrompt": "Zesty gluten-free lemon and poppy seed country bread loaf, sliced, on a light blue ceramic dish, fresh and vibrant."
+        },
+        {
+          "name": "Pan Artesano de Frutos Rojos y Naranja",
+          "difficulty": "Media",
+          "time": "3h 20min",
+          "servings": 10,
+          "imagePrompt": "Fruity gluten-free mixed berry and orange artisan bread, sliced, showing colorful berries, on a clean white background, bright lighting."
+        },
+        {
+          "name": "Pan Rústico de Remolacha y Semillas de Girasol",
+          "difficulty": "Media",
+          "time": "3h 30min",
+          "servings": 10,
+          "imagePrompt": "Vibrant gluten-free beet and sunflower seed rustic bread, sliced, showcasing its deep red color, on a dark wooden board, artistic presentation."
+        },
+        {
+          "name": "Pan de Campo de Ajo Asado y Perejil",
+          "difficulty": "Media",
+          "time": "3h 25min",
+          "servings": 10,
+          "imagePrompt": "Aromatic gluten-free roasted garlic and parsley country bread loaf, sliced, on a rustic baking sheet, garnished with fresh parsley."
+        },
+        {
+          "name": "Pan Artesano de Manzana y Canela con Nueces",
+          "difficulty": "Media",
+          "time": "3h 30min",
+          "servings": 10,
+          "imagePrompt": "Sweet gluten-free apple, cinnamon, and walnut artisan bread, sliced, with visible apple pieces and nuts, on a cozy wooden table, inviting atmosphere."
+        },
+        {
+          "name": "Pan Rústico de Chocolate y Chile",
+          "difficulty": "Media",
+          "time": "3h 20min",
+          "servings": 10,
+          "imagePrompt": "Bold gluten-free chocolate and chili rustic bread, sliced, with a hint of spice, on a dark, textured surface, sophisticated food styling."
+        }
+      ],
+      "imagePrompt": "A variety of rustic and artisan gluten-free bread loaves, with cracked crusts and hearty textures, displayed on a wooden table with natural lighting and scattered flour."
+    },
+    {
+      "n": 3,
+      "title": "Baguettes y palitos de pan",
+      "description": "Deliciosas baguettes y palitos crujientes sin gluten, perfectos para acompañar tus comidas o para picar.",
+      "recipes": [
+        {
+          "name": "Baguette Clásica Crujiente Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 30min",
+          "servings": 4,
+          "imagePrompt": "Crispy golden-brown gluten-free baguette, on a wooden board, with a dusting of flour, showing its scored surface, warm studio lighting."
+        },
+        {
+          "name": "Palitos de Pan Integrales Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 30min",
+          "servings": 12,
+          "imagePrompt": "Thin, crunchy gluten-free whole wheat breadsticks, arranged in a basket, on a rustic table, natural light."
+        },
+        {
+          "name": "Baguette Rústica con Semillas Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 45min",
+          "servings": 4,
+          "imagePrompt": "Rustic gluten-free baguette, studded with seeds, on a parchment-lined baking tray, showing its textured crust, close-up shot."
+        },
+        {
+          "name": "Palitos de Ajo y Parmesano Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 10,
+          "imagePrompt": "Golden gluten-free garlic and parmesan breadsticks, sprinkled with herbs, on a ceramic plate, enticing food photography."
+        },
+        {
+          "name": "Baguette de Harina de Arroz Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 30min",
+          "servings": 4,
+          "imagePrompt": "Gluten-free rice flour baguette, with a golden crust, on a cooling rack, next to a bowl of olive oil for dipping."
+        },
+        {
+          "name": "Palitos de Romero y Sal Marina Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 30min",
+          "servings": 12,
+          "imagePrompt": "Crispy gluten-free rosemary and sea salt breadsticks, on a dark slate background, with fresh rosemary sprigs scattered around."
+        },
+        {
+          "name": "Baguette de Espelta Blanca Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 40min",
+          "servings": 4,
+          "imagePrompt": "Light gluten-free white spelt baguette, on a clean white surface, sliced, showing its soft crumb, minimalist styling."
+        },
+        {
+          "name": "Palitos de Pan con Queso Cheddar Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 40min",
+          "servings": 10,
+          "imagePrompt": "Cheesy gluten-free cheddar breadsticks, golden brown and slightly puffed, on a baking sheet, inviting and delicious."
+        },
+        {
+          "name": "Baguette de Maíz Dulce Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 35min",
+          "servings": 4,
+          "imagePrompt": "Sweet gluten-free cornmeal baguette, on a wooden table, with a smear of butter, suggesting a sweet and savory flavor."
+        },
+        {
+          "name": "Palitos de Pan con Pimentón Ahumado Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 35min",
+          "servings": 12,
+          "imagePrompt": "Smoky gluten-free smoked paprika breadsticks, vibrant red color, on a rustic ceramic bowl, perfect for appetizers."
+        },
+        {
+          "name": "Baguette de Alforfón y Semillas de Girasol Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 50min",
+          "servings": 4,
+          "imagePrompt": "Earthy gluten-free buckwheat and sunflower seed baguette, on a linen cloth, showing its textured crust and healthy seeds."
+        },
+        {
+          "name": "Palitos de Pan con Aceitunas y Orégano Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 10,
+          "imagePrompt": "Mediterranean gluten-free olive and oregano breadsticks, with visible olive pieces, on a blue ceramic platter, summery feel."
+        },
+        {
+          "name": "Baguette de Patata y Perejil Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 40min",
+          "servings": 4,
+          "imagePrompt": "Soft gluten-free potato and parsley baguette, on a wooden cutting board, garnished with fresh parsley, inviting aroma."
+        },
+        {
+          "name": "Palitos de Pan Dulce de Canela Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 30min",
+          "servings": 12,
+          "imagePrompt": "Sweet gluten-free cinnamon sugar breadsticks, glistening with sugar, on a pastel plate, dessert-like treat."
+        },
+        {
+          "name": "Baguette de Calabaza y Semillas de Chia Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 55min",
+          "servings": 4,
+          "imagePrompt": "Vibrant gluten-free pumpkin and chia seed baguette, on a dark wooden surface, showing its orange hue and healthy seeds."
+        },
+        {
+          "name": "Palitos de Pan con Ajo Negro Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 40min",
+          "servings": 10,
+          "imagePrompt": "Umami-rich gluten-free black garlic breadsticks, dark and flavorful, on a rustic wooden board, gourmet appetizer."
+        },
+        {
+          "name": "Baguette de Yogur Griego Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 35min",
+          "servings": 4,
+          "imagePrompt": "Tender gluten-free Greek yogurt baguette, on a clean white background, sliced to show its soft texture, light and airy."
+        },
+        {
+          "name": "Palitos de Pan de Semillas de Sésamo Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 30min",
+          "servings": 12,
+          "imagePrompt": "Crunchy gluten-free sesame seed breadsticks, generously coated in seeds, on a light ceramic dish, simple and classic."
+        },
+        {
+          "name": "Baguette de Espinacas y Queso de Cabra Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 45min",
+          "servings": 4,
+          "imagePrompt": "Green gluten-free spinach and goat cheese baguette, on a wooden cutting board, with flecks of spinach and cheese, visually appealing."
+        },
+        {
+          "name": "Palitos de Pan con Chocolate Negro Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 10,
+          "imagePrompt": "Decadent gluten-free dark chocolate breadsticks, drizzled with more chocolate, on a dark marble surface, sweet indulgence."
+        },
+        {
+          "name": "Baguette de Remolacha y Amapola Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 50min",
+          "servings": 4,
+          "imagePrompt": "Vibrant gluten-free beet and poppy seed baguette, on a rustic wooden table, with a striking pink-purple hue."
+        },
+        {
+          "name": "Palitos de Pan con Tomate Seco y Albahaca Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 40min",
+          "servings": 12,
+          "imagePrompt": "Flavorful gluten-free sun-dried tomato and basil breadsticks, on a terracotta tile, bursting with Italian flavors."
+        },
+        {
+          "name": "Baguette de Arándanos y Naranja Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 40min",
+          "servings": 4,
+          "imagePrompt": "Sweet gluten-free blueberry and orange baguette, on a pastel plate, with visible blueberries and orange zest, bright and cheerful."
+        },
+        {
+          "name": "Palitos de Pan con Levadura de Cerveza Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 35min",
+          "servings": 10,
+          "imagePrompt": "Savory gluten-free brewer's yeast breadsticks, with a unique umami flavor, on a dark, textured background, artisanal breadsticks."
+        },
+        {
+          "name": "Baguette de Mango y Coco Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 55min",
+          "servings": 4,
+          "imagePrompt": "Tropical gluten-free mango and coconut baguette, on a bamboo mat, evoking a sunny beach vibe, with flecks of coconut."
+        },
+        {
+          "name": "Palitos de Pan de Chispas de Chocolate Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 10,
+          "imagePrompt": "Fun gluten-free chocolate chip breadsticks, on a white background, perfect for kids, with melted chocolate chips visible."
+        },
+        {
+          "name": "Baguette de Puerro y Cebolla Caramelizada Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 50min",
+          "servings": 4,
+          "imagePrompt": "Savory gluten-free leek and caramelized onion baguette, on a rustic wooden board, with soft, sweet onions visible."
+        },
+        {
+          "name": "Palitos de Pan de Limón y Amapola Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 30min",
+          "servings": 12,
+          "imagePrompt": "Zesty gluten-free lemon and poppy seed breadsticks, on a light blue ceramic dish, refreshing and bright."
+        }
+      ],
+      "imagePrompt": "A selection of golden-brown, crispy gluten-free baguettes and breadsticks, some sprinkled with seeds and herbs, artfully arranged on a rustic surface."
+    },
+    {
+      "n": 4,
+      "title": "Pan de hamburguesa y hot dog",
+      "description": "Prepara las hamburguesas y hot dogs más sabrosos con nuestros panes sin gluten, esponjosos y deliciosos.",
+      "recipes": [
+        {
+          "name": "Pan de Hamburguesa Esponjoso Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 8,
+          "imagePrompt": "Soft, fluffy gluten-free hamburger bun, golden brown, on a white plate, a bite taken out to show the tender crumb."
+        },
+        {
+          "name": "Pan de Hot Dog Largo Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 50min",
+          "servings": 6,
+          "imagePrompt": "Long, soft gluten-free hot dog bun, on a rustic wooden board, ready to be filled, warm kitchen lighting."
+        },
+        {
+          "name": "Mini Panes de Hamburguesa Integrales Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 55min",
+          "servings": 12,
+          "imagePrompt": "Small, hearty gluten-free whole wheat hamburger buns, arranged in a cluster, on a checkered picnic blanket."
+        },
+        {
+          "name": "Panes de Hot Dog con Semillas de Sésamo Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 6,
+          "imagePrompt": "Gluten-free hot dog buns topped with toasted sesame seeds, on a baking sheet, golden and inviting."
+        },
+        {
+          "name": "Pan de Hamburguesa Rústico Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h",
+          "servings": 8,
+          "imagePrompt": "Rustic gluten-free hamburger bun, with a slightly irregular shape and a textured crust, on a dark slate surface."
+        },
+        {
+          "name": "Panes de Hot Dog de Maíz Dulce Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 50min",
+          "servings": 6,
+          "imagePrompt": "Sweet gluten-free cornmeal hot dog buns, with a golden-yellow hue, on a light blue ceramic dish."
+        },
+        {
+          "name": "Pan de Hamburguesa con Avena Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 50min",
+          "servings": 8,
+          "imagePrompt": "Soft gluten-free oat hamburger buns, on a rustic wooden table, with a sprinkle of oats on top."
+        },
+        {
+          "name": "Panes de Hot Dog Integrales con Romero Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 55min",
+          "servings": 6,
+          "imagePrompt": "Hearty gluten-free whole wheat hot dog buns with rosemary, on a baking sheet, with fresh rosemary sprigs."
+        },
+        {
+          "name": "Pan de Hamburguesa de Arroz Integral Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 8,
+          "imagePrompt": "Gluten-free brown rice flour hamburger buns, with a delicate crumb, on a white plate, clean food styling."
+        },
+        {
+          "name": "Panes de Hot Dog de Puerro Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h",
+          "servings": 6,
+          "imagePrompt": "Savory gluten-free leek hot dog buns, with subtle green flecks, on a dark wooden surface, gourmet presentation."
+        },
+        {
+          "name": "Pan de Hamburguesa con Semillas de Chía Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 50min",
+          "servings": 8,
+          "imagePrompt": "Nutritious gluten-free chia seed hamburger buns, on a rustic wooden cutting board, with visible chia seeds."
+        },
+        {
+          "name": "Panes de Hot Dog de Tomate Seco Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 55min",
+          "servings": 6,
+          "imagePrompt": "Vibrant gluten-free sun-dried tomato hot dog buns, with red specks, on a terracotta tile, Italian inspired."
+        },
+        {
+          "name": "Pan de Hamburguesa de Patata Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h",
+          "servings": 8,
+          "imagePrompt": "Soft gluten-free potato hamburger buns, on a clean white background, showing their tender texture."
+        },
+        {
+          "name": "Panes de Hot Dog de Calabaza Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h 5min",
+          "servings": 6,
+          "imagePrompt": "Golden gluten-free pumpkin hot dog buns, with a subtle orange hue, on a rustic plate, autumnal feel."
+        },
+        {
+          "name": "Pan de Hamburguesa Integral con Lino Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 55min",
+          "servings": 8,
+          "imagePrompt": "Hearty gluten-free whole wheat and flaxseed hamburger buns, on a dark wooden surface, rich in texture."
+        },
+        {
+          "name": "Panes de Hot Dog de Espinacas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h",
+          "servings": 6,
+          "imagePrompt": "Green gluten-free spinach hot dog buns, on a light blue ceramic dish, visually interesting and healthy."
+        },
+        {
+          "name": "Pan de Hamburguesa Dulce de Canela Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h",
+          "servings": 8,
+          "imagePrompt": "Sweet gluten-free cinnamon swirl hamburger buns, on a pastel plate, perfect for a dessert burger."
+        },
+        {
+          "name": "Panes de Hot Dog de Ajo y Hierbas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 55min",
+          "servings": 6,
+          "imagePrompt": "Aromatic gluten-free garlic and herb hot dog buns, on a rustic wooden board, garnished with fresh herbs."
+        },
+        {
+          "name": "Pan de Hamburguesa de Arándanos Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h 5min",
+          "servings": 8,
+          "imagePrompt": "Fruity gluten-free blueberry hamburger buns, on a white plate, with visible blueberries, bright and cheerful."
+        },
+        {
+          "name": "Panes de Hot Dog de Cebolla Caramelizada Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h 10min",
+          "servings": 6,
+          "imagePrompt": "Sweet gluten-free caramelized onion hot dog buns, on a rustic baking sheet, delicious and savory."
+        },
+        {
+          "name": "Pan de Hamburguesa de Zanahoria y Nuez Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h 5min",
+          "servings": 8,
+          "imagePrompt": "Moist gluten-free carrot and walnut hamburger buns, on a wooden cutting board, showing visible carrot shreds and nuts."
+        },
+        {
+          "name": "Panes de Hot Dog de Pimiento Rojo Asado Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h 5min",
+          "servings": 6,
+          "imagePrompt": "Smoky gluten-free roasted red pepper hot dog buns, on a dark slate surface, with vibrant red flecks."
+        },
+        {
+          "name": "Pan de Hamburguesa de Coco y Limón Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h",
+          "servings": 8,
+          "imagePrompt": "Tropical gluten-free coconut and lemon hamburger buns, on a bamboo mat, evoking a beach vibe."
+        },
+        {
+          "name": "Panes de Hot Dog de Oliva Negra Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h",
+          "servings": 6,
+          "imagePrompt": "Savory gluten-free black olive hot dog buns, on a rustic ceramic plate, with visible olive pieces."
+        },
+        {
+          "name": "Pan de Hamburguesa de Manzana y Canela Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h 10min",
+          "servings": 8,
+          "imagePrompt": "Sweet gluten-free apple and cinnamon hamburger buns, on a cozy wooden table, comforting and delicious."
+        },
+        {
+          "name": "Panes de Hot Dog de Ajo Negro Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h 5min",
+          "servings": 6,
+          "imagePrompt": "Umami-rich gluten-free black garlic hot dog buns, on a dark, textured surface, gourmet appeal."
+        },
+        {
+          "name": "Pan de Hamburguesa de Chocolate Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h 15min",
+          "servings": 8,
+          "imagePrompt": "Decadent gluten-free chocolate hamburger buns, on a dark marble surface, perfect for a sweet burger creation."
+        },
+        {
+          "name": "Panes de Hot Dog de Chispas de Chocolate y Plátano Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h 10min",
+          "servings": 6,
+          "imagePrompt": "Moist gluten-free banana and chocolate chip hot dog buns, on a rustic wooden board, fun and flavorful."
+        },
+        {
+          "name": "Pan de Hamburguesa de Matcha y Almendra Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h",
+          "servings": 8,
+          "imagePrompt": "Earthy gluten-free matcha and almond hamburger buns, on a minimalist grey background, with a subtle green hue."
+        },
+        {
+          "name": "Panes de Hot Dog de Limón y Amapola Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h",
+          "servings": 6,
+          "imagePrompt": "Zesty gluten-free lemon and poppy seed hot dog buns, on a light blue ceramic dish, refreshing and bright."
+        }
+      ],
+      "imagePrompt": "A selection of soft, golden-brown gluten-free hamburger buns and hot dog buns, some topped with sesame seeds, arranged attractively on a rustic wooden surface."
+    },
+    {
+      "n": 5,
+      "title": "Focaccias y pan plano",
+      "description": "Explora el mundo de las focaccias y panes planos sin gluten, versátiles y llenos de sabor para cualquier ocasión.",
+      "recipes": [
+        {
+          "name": "Focaccia Clásica con Romero y Sal Marina Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h",
+          "servings": 8,
+          "imagePrompt": "Golden, dimpled gluten-free focaccia bread, topped with fresh rosemary and coarse sea salt, on a rustic wooden board, olive oil glistening."
+        },
+        {
+          "name": "Pan Plano Integral con Semillas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 30min",
+          "servings": 6,
+          "imagePrompt": "Hearty gluten-free whole wheat flatbread, studded with various seeds, on a linen cloth, natural light."
+        },
+        {
+          "name": "Focaccia de Tomate Cherry y Albahaca Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h 15min",
+          "servings": 8,
+          "imagePrompt": "Vibrant gluten-free focaccia, topped with sweet cherry tomatoes and fresh basil leaves, on a terracotta tile, Mediterranean style."
+        },
+        {
+          "name": "Pan Plano de Ajo y Perejil Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 40min",
+          "servings": 6,
+          "imagePrompt": "Aromatic gluten-free flatbread with garlic and parsley, on a dark slate surface, with fresh parsley sprigs."
+        },
+        {
+          "name": "Focaccia de Aceitunas Kalamata y Tomillo Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h 10min",
+          "servings": 8,
+          "imagePrompt": "Savory gluten-free focaccia with Kalamata olives and thyme, on a rustic ceramic platter, rich and flavorful."
+        },
+        {
+          "name": "Pan Plano de Maíz y Cilantro Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 30min",
+          "servings": 6,
+          "imagePrompt": "Sweet gluten-free cornmeal flatbread with fresh cilantro, on a light blue ceramic dish, bright and refreshing."
+        },
+        {
+          "name": "Focaccia de Cebolla Caramelizada y Queso Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h 30min",
+          "servings": 8,
+          "imagePrompt": "Sweet and savory gluten-free focaccia with caramelized onions and melted cheese, on a baking sheet, comfort food."
+        },
+        {
+          "name": "Pan Plano de Espinacas y Pimientos Asados Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 6,
+          "imagePrompt": "Colorful gluten-free flatbread with spinach and roasted red peppers, on a dark wooden board, visually appealing."
+        },
+        {
+          "name": "Focaccia de Puerro y Patata Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h 20min",
+          "servings": 8,
+          "imagePrompt": "Soft gluten-free focaccia with leeks and potatoes, on a rustic plate, showcasing tender ingredients."
+        },
+        {
+          "name": "Pan Plano de Ajo Negro y Parmesano Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 40min",
+          "servings": 6,
+          "imagePrompt": "Umami-rich gluten-free black garlic and parmesan flatbread, on a dark, textured surface, gourmet appetizer."
+        },
+        {
+          "name": "Focaccia de Calabaza y Semillas de Calabaza Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h 35min",
+          "servings": 8,
+          "imagePrompt": "Vibrant gluten-free focaccia with pumpkin and pumpkin seeds, on a rustic wooden table, autumnal colors."
+        },
+        {
+          "name": "Pan Plano de Yogur y Limón Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 35min",
+          "servings": 6,
+          "imagePrompt": "Zesty gluten-free yogurt and lemon flatbread, on a clean white background, light and refreshing."
+        },
+        {
+          "name": "Focaccia de Frutos Rojos y Naranja Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h 25min",
+          "servings": 8,
+          "imagePrompt": "Sweet gluten-free focaccia with mixed berries and orange zest, on a pastel plate, cheerful and fruity."
+        },
+        {
+          "name": "Pan Plano de Arándanos y Almendra Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 40min",
+          "servings": 6,
+          "imagePrompt": "Fruity gluten-free blueberry and almond flatbread, on a light ceramic dish, subtly sweet and nutty."
+        },
+        {
+          "name": "Focaccia de Champiñones y Tomillo Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h 20min",
+          "servings": 8,
+          "imagePrompt": "Earthy gluten-free focaccia with mushrooms and thyme, on a dark wooden board, gourmet presentation."
+        },
+        {
+          "name": "Pan Plano de Remolacha y Semillas de Girasol Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 6,
+          "imagePrompt": "Vibrant gluten-free beet and sunflower seed flatbread, on a rustic ceramic plate, striking color."
+        },
+        {
+          "name": "Focaccia de Manzana y Canela Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h 30min",
+          "servings": 8,
+          "imagePrompt": "Sweet gluten-free apple and cinnamon focaccia, on a cozy wooden table, comforting and aromatic."
+        },
+        {
+          "name": "Pan Plano de Coco y Lima Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 35min",
+          "servings": 6,
+          "imagePrompt": "Tropical gluten-free coconut and lime flatbread, on a bamboo mat, evoking a beach vibe."
+        },
+        {
+          "name": "Focaccia de Chocolate Negro y Chile Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h 40min",
+          "servings": 8,
+          "imagePrompt": "Bold gluten-free dark chocolate and chili focaccia, on a dark marble surface, sophisticated and decadent."
+        },
+        {
+          "name": "Pan Plano de Puerros y Sésamo Tostado Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 40min",
+          "servings": 6,
+          "imagePrompt": "Savory gluten-free leek and toasted sesame flatbread, on a light grey background, subtle nutty flavor."
+        },
+        {
+          "name": "Focaccia de Zanahoria y Jengibre Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h 30min",
+          "servings": 8,
+          "imagePrompt": "Moist gluten-free carrot and ginger focaccia, on a rustic wooden board, warm spices and vibrant color."
+        },
+        {
+          "name": "Pan Plano de Ajo Asado y Hierbas Frescas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 6,
+          "imagePrompt": "Aromatic gluten-free roasted garlic and fresh herb flatbread, on a baking sheet, garnished with herbs."
+        },
+        {
+          "name": "Focaccia de Arándanos y Lavanda Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h 35min",
+          "servings": 8,
+          "imagePrompt": "Floral gluten-free blueberry and lavender focaccia, on a pastel plate, delicate and unique flavor."
+        },
+        {
+          "name": "Pan Plano de Tomate Seco y Aceitunas Negras Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 40min",
+          "servings": 6,
+          "imagePrompt": "Mediterranean gluten-free sun-dried tomato and black olive flatbread, on a terracotta tile, rich and flavorful."
+        },
+        {
+          "name": "Focaccia de Pera y Nueces Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h 40min",
+          "servings": 8,
+          "imagePrompt": "Sweet gluten-free pear and walnut focaccia, on a rustic wooden table, elegant and delicious."
+        },
+        {
+          "name": "Pan Plano de Chispas de Chocolate y Plátano Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 40min",
+          "servings": 6,
+          "imagePrompt": "Moist gluten-free banana and chocolate chip flatbread, on a light blue ceramic dish, a sweet treat."
+        },
+        {
+          "name": "Focaccia de Espinacas y Queso Feta Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "2h 30min",
+          "servings": 8,
+          "imagePrompt": "Savory gluten-free spinach and feta cheese focaccia, on a dark slate surface, flavorful and satisfying."
+        },
+        {
+          "name": "Pan Plano de Semillas de Sésamo y Miel Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 35min",
+          "servings": 6,
+          "imagePrompt": "Sweet gluten-free sesame seed and honey flatbread, on a rustic wooden board, with a drizzle of honey."
+        }
+      ],
+      "imagePrompt": "A variety of golden-brown gluten-free focaccias and flatbreads, topped with herbs, tomatoes, olives, and seeds, arranged on rustic surfaces."
+    },
+    {
+      "n": 6,
+      "title": "Pizza: masas y recetas completas",
+      "description": "Crea pizzas caseras sin gluten espectaculares con nuestras masas perfectas y combinaciones de ingredientes creativas.",
+      "recipes": [
+        {
+          "name": "Masa de Pizza Clásica Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 15min",
+          "servings": 2,
+          "imagePrompt": "Round, thin gluten-free pizza crust, ready for toppings, on a pizza peel, dusted with flour, soft natural light."
+        },
+        {
+          "name": "Pizza Margherita Vegana Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 30min",
+          "servings": 2,
+          "imagePrompt": "Gluten-free vegan Margherita pizza, topped with tomato sauce, vegan mozzarella, and fresh basil, on a rustic wooden table, vibrant colors."
+        },
+        {
+          "name": "Masa de Pizza Integral Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 20min",
+          "servings": 2,
+          "imagePrompt": "Hearty gluten-free whole wheat pizza crust, slightly thicker, on a pizza stone, ready to bake."
+        },
+        {
+          "name": "Pizza con Verduras Asadas y Queso de Cabra Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 2,
+          "imagePrompt": "Gluten-free pizza topped with colorful roasted vegetables and crumbled goat cheese, on a dark slate surface, inviting presentation."
+        },
+        {
+          "name": "Masa de Pizza con Harina de Maíz Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 15min",
+          "servings": 2,
+          "imagePrompt": "Gluten-free cornmeal pizza crust, slightly yellow hue, on a pizza peel, ready for toppings."
+        },
+        {
+          "name": "Pizza de Champiñones y Trufa Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 2,
+          "imagePrompt": "Gourmet gluten-free pizza with mushrooms and truffle oil, on a rustic wooden board, elegant and flavorful."
+        },
+        {
+          "name": "Masa de Pizza de Arroz Integral Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 25min",
+          "servings": 2,
+          "imagePrompt": "Gluten-free brown rice flour pizza crust, delicate texture, on a baking sheet, ready to be topped."
+        },
+        {
+          "name": "Pizza Diavola Picante Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 40min",
+          "servings": 2,
+          "imagePrompt": "Spicy gluten-free 'Diavola' pizza with pepperoni and chili flakes, on a dark ceramic plate, bold flavors."
+        },
+        {
+          "name": "Masa de Pizza de Alforfón Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 20min",
+          "servings": 2,
+          "imagePrompt": "Earthy gluten-free buckwheat pizza crust, on a pizza stone, with a slightly darker hue."
+        },
+        {
+          "name": "Pizza Blanca con Espinacas y Ricotta Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 35min",
+          "servings": 2,
+          "imagePrompt": "Creamy gluten-free white pizza with spinach and ricotta cheese, on a white plate, elegant and delicious."
+        },
+        {
+          "name": "Masa de Pizza de Patata Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 30min",
+          "servings": 2,
+          "imagePrompt": "Soft gluten-free potato pizza crust, on a baking sheet, ready for baking."
+        },
+        {
+          "name": "Pizza Carbonara Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 2,
+          "imagePrompt": "Gluten-free pizza inspired by Carbonara, with pancetta, egg, and pecorino, on a rustic table, rich and creamy."
+        },
+        {
+          "name": "Masa de Pizza con Semillas de Chía Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 15min",
+          "servings": 2,
+          "imagePrompt": "Nutritious gluten-free chia seed pizza crust, on a pizza peel, showing visible seeds."
+        },
+        {
+          "name": "Pizza de Pollo BBQ y Cebolla Roja Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 2,
+          "imagePrompt": "Tangy gluten-free BBQ chicken pizza with red onions, on a wooden board, sweet and savory combination."
+        },
+        {
+          "name": "Masa de Pizza de Calabaza Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 35min",
+          "servings": 2,
+          "imagePrompt": "Vibrant gluten-free pumpkin pizza crust, with an orange hue, on a baking sheet, ready for autumnal toppings."
+        },
+        {
+          "name": "Pizza Cuatro Quesos Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 2,
+          "imagePrompt": "Melted gluten-free four cheese pizza, gooey and delicious, on a rustic table, appetizing close-up."
+        },
+        {
+          "name": "Masa de Pizza de Coco y Avena Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 25min",
+          "servings": 2,
+          "imagePrompt": "Tropical gluten-free coconut and oat pizza crust, on a pizza stone, with a unique texture."
+        },
+        {
+          "name": "Pizza de Pesto, Tomates Secos y Mozzarella Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 2,
+          "imagePrompt": "Flavorful gluten-free pizza with pesto, sun-dried tomatoes, and mozzarella, on a white plate, vibrant green and red."
+        },
+        {
+          "name": "Masa de Pizza de Remolacha Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 30min",
+          "servings": 2,
+          "imagePrompt": "Striking gluten-free beet pizza crust, with a deep pink-purple color, on a pizza peel."
+        },
+        {
+          "name": "Pizza Hawaiana Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 40min",
+          "servings": 2,
+          "imagePrompt": "Classic gluten-free Hawaiian pizza with ham and pineapple, on a rustic wooden board, a tropical favorite."
+        },
+        {
+          "name": "Masa de Pizza de Yogur Griego Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 20min",
+          "servings": 2,
+          "imagePrompt": "Tender gluten-free Greek yogurt pizza crust, on a baking sheet, light and soft."
+        },
+        {
+          "name": "Pizza con Salmón Ahumado y Eneldo Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 35min",
+          "servings": 2,
+          "imagePrompt": "Elegant gluten-free pizza with smoked salmon and dill, on a dark slate surface, sophisticated flavors."
+        },
+        {
+          "name": "Masa de Pizza de Espelta Blanca Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 15min",
+          "servings": 2,
+          "imagePrompt": "Light gluten-free white spelt pizza crust, on a pizza stone, delicate and airy."
+        },
+        {
+          "name": "Pizza de Cerdo Deshebrado y BBQ Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 2,
+          "imagePrompt": "Hearty gluten-free pulled pork BBQ pizza, on a rustic wooden table, rich and satisfying."
+        },
+        {
+          "name": "Masa de Pizza de Arroz Blanco Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 15min",
+          "servings": 2,
+          "imagePrompt": "Classic gluten-free white rice pizza crust, on a pizza peel, simple and versatile."
+        },
+        {
+          "name": "Pizza de Mariscos al Ajillo Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 40min",
+          "servings": 2,
+          "imagePrompt": "Flavorful gluten-free seafood pizza with garlic, on a rustic ceramic plate, evoking a coastal taste."
+        },
+        {
+          "name": "Masa de Pizza de Trigo Sarraceno y Semillas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 25min",
+          "servings": 2,
+          "imagePrompt": "Earthy gluten-free buckwheat and seed pizza crust, on a baking sheet, rustic and healthy."
+        },
+        {
+          "name": "Pizza Caprese Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 25min",
+          "servings": 2,
+          "imagePrompt": "Fresh gluten-free Caprese pizza with tomatoes, mozzarella, and basil, on a white plate, light and summery."
+        },
+        {
+          "name": "Masa de Pizza de Panettone Sin Gluten (Dulce)",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 2,
+          "imagePrompt": "Sweet gluten-free panettone pizza crust, ready for dessert toppings, on a festive plate."
+        },
+        {
+          "name": "Pizza de Pato Confitado y Arándanos Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 50min",
+          "servings": 2,
+          "imagePrompt": "Gourmet gluten-free duck confit and blueberry pizza, on a dark slate surface, unique and elegant."
+        }
+      ],
+      "imagePrompt": "A variety of delicious gluten-free pizzas, showcasing different toppings and crusts, on rustic wooden boards and pizza stones."
+    },
+    {
+      "n": 7,
+      "title": "Empanadas saladas del mundo",
+      "description": "Saborea empanadas saladas de todas partes del mundo, adaptadas sin gluten para deleitar tu paladar.",
+      "recipes": [
+        {
+          "name": "Empanada Argentina Clásica de Carne Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h",
+          "servings": 12,
+          "imagePrompt": "Golden-brown gluten-free Argentine beef empanadas, baked to perfection, on a rustic wooden board, with a side of chimichurri."
+        },
+        {
+          "name": "Empanadilla Gallega de Atún Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 10,
+          "imagePrompt": "Savory gluten-free Spanish tuna empanada, with olives and peppers, on a white ceramic plate, traditional and delicious."
+        },
+        {
+          "name": "Empanada de Pollo y Verduras Estilo Mexicano Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 15min",
+          "servings": 12,
+          "imagePrompt": "Gluten-free Mexican chicken and vegetable empanadas, baked or fried, on a rustic platter, vibrant and flavorful."
+        },
+        {
+          "name": "Empanada de Cordero y Hierbas del Mediterráneo Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 30min",
+          "servings": 10,
+          "imagePrompt": "Gluten-free Mediterranean lamb and herb empanadas, on a terracotta tile, evoking sunny flavors."
+        },
+        {
+          "name": "Empanadas de Queso y Cebolla Caramelizada Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 12,
+          "imagePrompt": "Sweet and savory gluten-free cheese and caramelized onion empanadas, golden brown, on a baking sheet."
+        },
+        {
+          "name": "Empanadillas Japonesas de Verduras (Yasai Gyoza) Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h",
+          "servings": 15,
+          "imagePrompt": "Pan-fried gluten-free vegetable gyoza, with a crispy bottom and tender filling, on a dark plate, with soy dipping sauce."
+        },
+        {
+          "name": "Empanada de Mariscos al Ajillo Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 30min",
+          "servings": 10,
+          "imagePrompt": "Gluten-free seafood empanadas with garlic, on a rustic ceramic bowl, evoking coastal flavors."
+        },
+        {
+          "name": "Empanadas de Lentejas y Especias (Estilo Indio) Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 15min",
+          "servings": 12,
+          "imagePrompt": "Spicy gluten-free lentil and spice empanadas, on a rustic platter, with a side of chutney, Indian inspired."
+        },
+        {
+          "name": "Empanada de Hongos y Trufa Negra Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 15min",
+          "servings": 10,
+          "imagePrompt": "Gourmet gluten-free mushroom and black truffle empanadas, on a dark slate surface, elegant and flavorful."
+        },
+        {
+          "name": "Empanadas de Pollo al Curry Estilo Tailandés Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 30min",
+          "servings": 12,
+          "imagePrompt": "Aromatic gluten-free Thai chicken curry empanadas, on a banana leaf, with a side of sweet chili sauce."
+        },
+        {
+          "name": "Empanada de Queso Azul y Nueces Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 12,
+          "imagePrompt": "Bold gluten-free blue cheese and walnut empanadas, golden brown, on a rustic wooden board."
+        },
+        {
+          "name": "Empanadas de Pescado Blanco y Limón Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 15min",
+          "servings": 10,
+          "imagePrompt": "Light and zesty gluten-free white fish and lemon empanadas, on a white plate, fresh and clean."
+        },
+        {
+          "name": "Empanada de Maíz Dulce y Chili Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 12,
+          "imagePrompt": "Sweet and spicy gluten-free corn and chili empanadas, on a festive platter, with a hint of heat."
+        },
+        {
+          "name": "Empanadillas de Carne Picada y Pimentón (Estilo Español) Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h",
+          "servings": 10,
+          "imagePrompt": "Savory gluten-free Spanish-style minced meat empanadas with paprika, on a rustic ceramic dish."
+        },
+        {
+          "name": "Empanada de Espinacas y Ricotta Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 12,
+          "imagePrompt": "Creamy gluten-free spinach and ricotta empanadas, golden brown, on a light blue plate."
+        },
+        {
+          "name": "Empanadas de Cerdo Deshebrado y BBQ Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 30min",
+          "servings": 12,
+          "imagePrompt": "Hearty gluten-free pulled pork BBQ empanadas, on a rustic wooden table, rich and flavorful."
+        },
+        {
+          "name": "Empanada de Verduras Mediterráneas Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 15min",
+          "servings": 10,
+          "imagePrompt": "Colorful gluten-free Mediterranean vegetable empanadas, on a terracotta tile, fresh and vibrant."
+        },
+        {
+          "name": "Empanadas de Champiñones y Cebolla Caramelizada Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 15min",
+          "servings": 12,
+          "imagePrompt": "Earthy gluten-free mushroom and caramelized onion empanadas, on a dark slate surface, savory and sweet."
+        },
+        {
+          "name": "Empanada de Pollo al Chipotle Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 15min",
+          "servings": 10,
+          "imagePrompt": "Smoky gluten-free chipotle chicken empanadas, on a rustic platter, with a hint of spice."
+        },
+        {
+          "name": "Empanadas de Pera y Queso Gorgonzola Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h",
+          "servings": 12,
+          "imagePrompt": "Elegant gluten-free pear and gorgonzola cheese empanadas, on a rustic wooden board, sweet and savory."
+        },
+        {
+          "name": "Empanada de Calabaza Asada y Salvia Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 15min",
+          "servings": 10,
+          "imagePrompt": "Warm gluten-free roasted pumpkin and sage empanadas, on a dark wooden table, autumnal flavors."
+        },
+        {
+          "name": "Empanadillas de Bacalao Desmigado y Pimientos Rojos Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 30min",
+          "servings": 12,
+          "imagePrompt": "Flavorful gluten-free shredded cod and red pepper empanadas, on a rustic ceramic dish, Spanish inspired."
+        },
+        {
+          "name": "Empanada de Setas y Castañas Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 15min",
+          "servings": 10,
+          "imagePrompt": "Earthy gluten-free mushroom and chestnut empanadas, on a dark slate surface, autumnal and comforting."
+        },
+        {
+          "name": "Empanadas de Berenjena y Tomate Seco Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 15min",
+          "servings": 12,
+          "imagePrompt": "Savory gluten-free eggplant and sun-dried tomato empanadas, on a terracotta tile, Mediterranean style."
+        },
+        {
+          "name": "Empanada de Conejo y Romesco Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 30min",
+          "servings": 10,
+          "imagePrompt": "Rich gluten-free rabbit and romesco sauce empanadas, on a rustic wooden board, Spanish flavors."
+        },
+        {
+          "name": "Empanadillas de Chorizo y Patata Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h",
+          "servings": 12,
+          "imagePrompt": "Spicy gluten-free chorizo and potato empanadillas, golden brown, on a rustic platter, popular flavor combination."
+        },
+        {
+          "name": "Empanada de Puerros y Queso de Cabra Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 15min",
+          "servings": 10,
+          "imagePrompt": "Savory gluten-free leek and goat cheese empanadas, on a light blue ceramic dish, creamy and flavorful."
+        },
+        {
+          "name": "Empanadas de Pollo y Maíz Estilo Tex-Mex Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 15min",
+          "servings": 12,
+          "imagePrompt": "Flavorful gluten-free Tex-Mex chicken and corn empanadas, on a rustic wooden table, vibrant and satisfying."
+        },
+        {
+          "name": "Empanada de Pato Confitado y Arándanos Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 30min",
+          "servings": 10,
+          "imagePrompt": "Gourmet gluten-free duck confit and cranberry empanadas, on a dark slate surface, elegant and unique."
+        },
+        {
+          "name": "Empanadillas de Salmón Ahumado y Eneldo Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h",
+          "servings": 12,
+          "imagePrompt": "Elegant gluten-free smoked salmon and dill empanadillas, on a white plate, light and fresh."
+        },
+        {
+          "name": "Empanada de Setas Shiitake y Salsa Teriyaki Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 15min",
+          "servings": 10,
+          "imagePrompt": "Umami-rich gluten-free shiitake mushroom and teriyaki sauce empanadas, on a dark, textured background, Asian inspired."
+        },
+        {
+          "name": "Empanadas de Berenjenas Fritas y Romesco Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 30min",
+          "servings": 12,
+          "imagePrompt": "Savory gluten-free fried eggplant and romesco sauce empanadas, on a rustic ceramic dish, Spanish flavors."
+        },
+        {
+          "name": "Empanada de Cordero con Especias Marroquíes Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 30min",
+          "servings": 10,
+          "imagePrompt": "Aromatic gluten-free Moroccan spiced lamb empanadas, on a traditional Moroccan tile, exotic flavors."
+        },
+        {
+          "name": "Empanadillas de Bacalao y Puerros Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h",
+          "servings": 12,
+          "imagePrompt": "Savory gluten-free cod and leek empanadillas, on a rustic wooden board, classic combination."
+        }
+      ],
+      "imagePrompt": "A collection of golden-brown gluten-free savory empanadas from various international cuisines, artfully arranged on rustic surfaces."
+    },
+    {
+      "n": 8,
+      "title": "Empanadas dulces y de postre",
+      "description": "Endulza tus momentos con deliciosas empanadas dulces y de postre sin gluten, fáciles de preparar y perfectas para cualquier ocasión.",
+      "recipes": [
+        {
+          "name": "Empanada de Manzana y Canela Clásica Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 30min",
+          "servings": 12,
+          "imagePrompt": "Golden-brown gluten-free apple and cinnamon empanadas, dusted with sugar, on a rustic wooden board, warm and inviting."
+        },
+        {
+          "name": "Empanadillas de Dulce de Leche Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 15min",
+          "servings": 15,
+          "imagePrompt": "Sweet gluten-free dulce de leche empanadillas, glistening with sugar, on a pastel ceramic plate."
+        },
+        {
+          "name": "Empanada de Membrillo y Queso Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 30min",
+          "servings": 12,
+          "imagePrompt": "Gluten-free quince paste and cheese empanadas, golden brown, on a rustic platter, a classic Spanish combination."
+        },
+        {
+          "name": "Empanadas de Chocolate y Plátano Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 12,
+          "imagePrompt": "Decadent gluten-free chocolate and banana empanadas, on a dark marble surface, rich and indulgent."
+        },
+        {
+          "name": "Empanada de Frutos Rojos y Crema Pastelera Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 10,
+          "imagePrompt": "Fruity gluten-free mixed berry and pastry cream empanadas, on a light blue ceramic dish, vibrant and delightful."
+        },
+        {
+          "name": "Empanadillas de Arroz con Leche Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 30min",
+          "servings": 15,
+          "imagePrompt": "Sweet gluten-free rice pudding empanadillas, dusted with cinnamon, on a rustic wooden board."
+        },
+        {
+          "name": "Empanada de Calabaza Especiada Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 12,
+          "imagePrompt": "Warm gluten-free spiced pumpkin empanadas, on a dark slate surface, autumnal and comforting."
+        },
+        {
+          "name": "Empanadas de Crema de Limón Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 10,
+          "imagePrompt": "Zesty gluten-free lemon cream empanadas, on a white plate, light and refreshing."
+        },
+        {
+          "name": "Empanada de Durazno y Almendras Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 30min",
+          "servings": 12,
+          "imagePrompt": "Sweet gluten-free peach and almond empanadas, golden brown, on a rustic platter."
+        },
+        {
+          "name": "Empanadillas de Coco Rallado Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 15min",
+          "servings": 15,
+          "imagePrompt": "Tropical gluten-free shredded coconut empanadillas, on a bamboo mat, evoking a beach vibe."
+        },
+        {
+          "name": "Empanada de Pera y Chocolate Blanco Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 10,
+          "imagePrompt": "Elegant gluten-free pear and white chocolate empanadas, on a dark wooden board, sophisticated sweetness."
+        },
+        {
+          "name": "Empanadas de Moras y Miel Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 30min",
+          "servings": 12,
+          "imagePrompt": "Fruity gluten-free blackberry and honey empanadas, on a rustic ceramic dish, natural sweetness."
+        },
+        {
+          "name": "Empanada de Crema de Avellanas y Cacao Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 12,
+          "imagePrompt": "Rich gluten-free hazelnut cocoa cream empanadas, on a dark marble surface, like a sweet treat."
+        },
+        {
+          "name": "Empanadillas de Mango y Lima Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 30min",
+          "servings": 15,
+          "imagePrompt": "Tropical gluten-free mango and lime empanadillas, on a light blue ceramic plate, bright and refreshing."
+        },
+        {
+          "name": "Empanada de Arándanos y Queso Crema Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 10,
+          "imagePrompt": "Tangy gluten-free blueberry and cream cheese empanadas, on a rustic wooden board, balanced sweetness."
+        },
+        {
+          "name": "Empanadas de Almendras y Naranja Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 30min",
+          "servings": 12,
+          "imagePrompt": "Aromatic gluten-free almond and orange empanadas, on a white plate, delicate citrus notes."
+        },
+        {
+          "name": "Empanada de Plátano y Caramelo Salado Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 12,
+          "imagePrompt": "Sweet gluten-free banana and salted caramel empanadas, on a dark slate surface, a delightful combination."
+        },
+        {
+          "name": "Empanadillas de Guayaba y Queso Crema Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 30min",
+          "servings": 15,
+          "imagePrompt": "Tropical gluten-free guava and cream cheese empanadillas, on a rustic platter, a popular Latin American flavor."
+        },
+        {
+          "name": "Empanada de Manzana Verde y Jengibre Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 10,
+          "imagePrompt": "Tangy gluten-free green apple and ginger empanadas, on a dark wooden table, a zesty twist."
+        },
+        {
+          "name": "Empanadas de Pistacho y Agua de Rosas Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 12,
+          "imagePrompt": "Elegant gluten-free pistachio and rosewater empanadas, on a pastel ceramic plate, delicate and aromatic."
+        },
+        {
+          "name": "Empanada de Ciruela y Canela Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 30min",
+          "servings": 12,
+          "imagePrompt": "Sweet gluten-free plum and cinnamon empanadas, golden brown, on a rustic wooden board, comforting flavors."
+        },
+        {
+          "name": "Empanadillas de Crema de Cacahuete Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 15min",
+          "servings": 15,
+          "imagePrompt": "Rich gluten-free peanut butter empanadillas, on a dark, textured background, a classic favorite."
+        },
+        {
+          "name": "Empanada de Higos y Miel Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 10,
+          "imagePrompt": "Sweet gluten-free fig and honey empanadas, on a rustic ceramic dish, natural sweetness and elegant presentation."
+        },
+        {
+          "name": "Empanadas de Naranja Sanguina y Cardamomo Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 12,
+          "imagePrompt": "Vibrant gluten-free blood orange and cardamom empanadas, on a dark wooden table, aromatic and flavorful."
+        },
+        {
+          "name": "Empanada de Piña Colada Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 45min",
+          "servings": 12,
+          "imagePrompt": "Tropical gluten-free piña colada empanadas, on a bamboo mat, evoking a vacation vibe."
+        },
+        {
+          "name": "Empanadillas de Crema de Arándanos Rojos Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 30min",
+          "servings": 15,
+          "imagePrompt": "Tart gluten-free cranberry cream empanadillas, on a light blue ceramic plate, festive and bright."
+        },
+        {
+          "name": "Empanada de Cerezas y Chocolate Negro Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 10,
+          "imagePrompt": "Decadent gluten-free cherry and dark chocolate empanadas, on a dark marble surface, rich and satisfying."
+        },
+        {
+          "name": "Empanadas de Dulce de Batata Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 30min",
+          "servings": 12,
+          "imagePrompt": "Sweet gluten-free sweet potato paste empanadas, golden brown, on a rustic wooden board, traditional flavor."
+        },
+        {
+          "name": "Empanada de Pera y Vino Tinto Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 10,
+          "imagePrompt": "Elegant gluten-free pear and red wine reduction empanadas, on a dark slate surface, sophisticated dessert."
+        },
+        {
+          "name": "Empanadillas de Limón y Amapola Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 15min",
+          "servings": 15,
+          "imagePrompt": "Zesty gluten-free lemon and poppy seed empanadillas, on a light blue ceramic plate, bright and refreshing."
+        },
+        {
+          "name": "Empanada de Manzana Verde y Caramelo Salado Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 10,
+          "imagePrompt": "Tangy gluten-free green apple and salted caramel empanadas, on a rustic wooden board, delightful combination."
+        },
+        {
+          "name": "Empanadas de Frambuesa y Lichi Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 12,
+          "imagePrompt": "Exotic gluten-free raspberry and lychee empanadas, on a pastel ceramic plate, unique and refreshing."
+        }
+      ],
+      "imagePrompt": "A delightful array of golden-brown gluten-free sweet empanadas and turnovers, filled with fruits, creams, and sweet pastes, dusted with sugar."
+    },
+    {
+      "n": 9,
+      "title": "Tartas saladas y quiches",
+      "description": "Prepara tartas saladas y quiches sin gluten irresistibles, ideales para comidas ligeras o cenas elegantes.",
+      "recipes": [
+        {
+          "name": "Quiche Lorraine Clásica Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 8,
+          "imagePrompt": "Golden gluten-free Quiche Lorraine, with a creamy filling and crispy bacon, on a rustic wooden table, inviting slice cut."
+        },
+        {
+          "name": "Tarta de Espinacas y Queso Feta Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 15min",
+          "servings": 8,
+          "imagePrompt": "Vibrant gluten-free spinach and feta cheese tart, on a white ceramic plate, fresh and savory."
+        },
+        {
+          "name": "Quiche de Champiñones y Puerros Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 8,
+          "imagePrompt": "Earthy gluten-free mushroom and leek quiche, on a dark slate surface, rich and aromatic."
+        },
+        {
+          "name": "Tarta de Tomate Seco y Albahaca Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 15min",
+          "servings": 8,
+          "imagePrompt": "Flavorful gluten-free sun-dried tomato and basil tart, on a terracotta tile, Mediterranean inspired."
+        },
+        {
+          "name": "Quiche de Salmón Ahumado y Eneldo Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 8,
+          "imagePrompt": "Elegant gluten-free smoked salmon and dill quiche, on a rustic wooden board, delicate and delicious."
+        },
+        {
+          "name": "Tarta de Cebolla Caramelizada y Queso de Cabra Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 8,
+          "imagePrompt": "Sweet and savory gluten-free caramelized onion and goat cheese tart, on a dark wooden table, rich and creamy."
+        },
+        {
+          "name": "Quiche de Pollo al Curry y Pasas Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 8,
+          "imagePrompt": "Aromatic gluten-free chicken curry and raisin quiche, on a rustic platter, exotic flavors."
+        },
+        {
+          "name": "Tarta de Puerros y Panceta Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 15min",
+          "servings": 8,
+          "imagePrompt": "Savory gluten-free leek and pancetta tart, on a white ceramic plate, classic combination."
+        },
+        {
+          "name": "Quiche de Atún y Maíz Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 15min",
+          "servings": 8,
+          "imagePrompt": "Comforting gluten-free tuna and corn quiche, on a rustic wooden board, family favorite."
+        },
+        {
+          "name": "Tarta de Champiñones y Tomillo Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 15min",
+          "servings": 8,
+          "imagePrompt": "Earthy gluten-free mushroom and thyme tart, on a dark slate surface, rich and savory."
+        },
+        {
+          "name": "Quiche de Verduras Mediterráneas Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 8,
+          "imagePrompt": "Colorful gluten-free Mediterranean vegetable quiche, on a terracotta tile, vibrant and fresh."
+        },
+        {
+          "name": "Tarta de Espárragos y Queso Gruyere Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 15min",
+          "servings": 8,
+          "imagePrompt": "Springtime gluten-free asparagus and Gruyere cheese tart, on a white plate, elegant and light."
+        },
+        {
+          "name": "Quiche de Pato Confitado y Cebolla Roja Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 8,
+          "imagePrompt": "Gourmet gluten-free duck confit and red onion quiche, on a dark wooden board, rich and sophisticated."
+        },
+        {
+          "name": "Tarta de Calabaza y Queso Azul Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 8,
+          "imagePrompt": "Autumnal gluten-free pumpkin and blue cheese tart, on a dark slate surface, unique flavor combination."
+        },
+        {
+          "name": "Quiche de Brotes de Brócoli y Queso Cheddar Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 15min",
+          "servings": 8,
+          "imagePrompt": "Hearty gluten-free broccoli sprout and cheddar cheese quiche, on a rustic ceramic dish, comforting and flavorful."
+        },
+        {
+          "name": "Tarta de Pimientos Asados y Anchoas Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 8,
+          "imagePrompt": "Smoky gluten-free roasted pepper and anchovy tart, on a terracotta tile, bold Spanish flavors."
+        },
+        {
+          "name": "Quiche de Cordero y Romero Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 8,
+          "imagePrompt": "Savory gluten-free lamb and rosemary quiche, on a rustic wooden board, aromatic and delicious."
+        },
+        {
+          "name": "Tarta de Setas Shiitake y Salsa de Soja Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 15min",
+          "servings": 8,
+          "imagePrompt": "Umami-rich gluten-free shiitake mushroom and soy sauce tart, on a dark, textured surface, Asian inspired."
+        },
+        {
+          "name": "Quiche de Berenjenas y Tomate Seco Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 8,
+          "imagePrompt": "Savory gluten-free eggplant and sun-dried tomato quiche, on a white plate, Mediterranean flavors."
+        },
+        {
+          "name": "Tarta de Pollo Deshebrado y BBQ Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 8,
+          "imagePrompt": "Hearty gluten-free pulled chicken BBQ tart, on a rustic wooden table, sweet and tangy."
+        },
+        {
+          "name": "Quiche de Salmón y Brócoli Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 15min",
+          "servings": 8,
+          "imagePrompt": "Flavorful gluten-free salmon and broccoli quiche, on a light blue ceramic dish, healthy and delicious."
+        },
+        {
+          "name": "Tarta de Puerros y Queso Azul Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 8,
+          "imagePrompt": "Bold gluten-free leek and blue cheese tart, on a dark slate surface, strong flavors."
+        },
+        {
+          "name": "Quiche de Gambas al Ajillo Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 8,
+          "imagePrompt": "Aromatic gluten-free garlic shrimp quiche, on a rustic ceramic bowl, Spanish inspired."
+        },
+        {
+          "name": "Tarta de Setas y Castañas Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 15min",
+          "servings": 8,
+          "imagePrompt": "Earthy gluten-free mushroom and chestnut tart, on a dark wooden board, autumnal and comforting."
+        },
+        {
+          "name": "Quiche de Pollo y Champiñones Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 8,
+          "imagePrompt": "Classic gluten-free chicken and mushroom quiche, on a white plate, a timeless favorite."
+        },
+        {
+          "name": "Tarta de Pimientos Verdes y Jamón Serrano Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 15min",
+          "servings": 8,
+          "imagePrompt": "Savory gluten-free green pepper and Serrano ham tart, on a terracotta tile, Spanish flavors."
+        },
+        {
+          "name": "Quiche de Caballa y Tomates Cherry Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 8,
+          "imagePrompt": "Flavorful gluten-free mackerel and cherry tomato quiche, on a rustic wooden board, vibrant and tasty."
+        },
+        {
+          "name": "Tarta de Acelgas y Piñones Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 15min",
+          "servings": 8,
+          "imagePrompt": "Healthy gluten-free Swiss chard and pine nut tart, on a white ceramic plate, nutritious and delicious."
+        },
+        {
+          "name": "Quiche de Pato Confitado y Manzana Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 8,
+          "imagePrompt": "Elegant gluten-free duck confit and apple quiche, on a dark slate surface, sweet and savory balance."
+        },
+        {
+          "name": "Tarta de Calabacín y Menta Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 15min",
+          "servings": 8,
+          "imagePrompt": "Fresh gluten-free zucchini and mint tart, on a light blue ceramic dish, light and refreshing."
+        }
+      ],
+      "imagePrompt": "A selection of golden-brown gluten-free savory tarts and quiches, showcasing various fillings like vegetables, bacon, and cheese, on rustic surfaces."
+    },
+    {
+      "n": 10,
+      "title": "Bizcochos y loaf cakes",
+      "description": "Disfruta de bizcochos y loaf cakes sin gluten esponjosos y llenos de sabor, perfectos para el desayuno, la merienda o el postre.",
+      "recipes": [
+        {
+          "name": "Bizcocho Clásico de Limón Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h",
+          "servings": 10,
+          "imagePrompt": "Moist gluten-free lemon loaf cake, sliced, with a zesty glaze, on a rustic wooden board, light and airy photography."
+        },
+        {
+          "name": "Bizcocho Integral de Plátano y Nueces Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 15min",
+          "servings": 10,
+          "imagePrompt": "Hearty gluten-free whole wheat banana nut loaf cake, sliced, showing the texture, on a cozy kitchen counter, warm lighting."
+        },
+        {
+          "name": "Bizcocho de Chocolate y Naranja Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 10min",
+          "servings": 10,
+          "imagePrompt": "Decadent gluten-free chocolate orange loaf cake, sliced, with rich chocolate ganache, on a dark marble surface, indulgent."
+        },
+        {
+          "name": "Bizcocho de Zanahoria y Especias Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 20min",
+          "servings": 10,
+          "imagePrompt": "Spiced gluten-free carrot loaf cake, sliced, with cream cheese frosting, on a rustic wooden table, autumnal feel."
+        },
+        {
+          "name": "Bizcocho de Arándanos y Yogur Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 15min",
+          "servings": 10,
+          "imagePrompt": "Tender gluten-free blueberry yogurt loaf cake, sliced, with plump blueberries, on a pastel plate, bright and cheerful."
+        },
+        {
+          "name": "Bizcocho de Manzana y Canela Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 25min",
+          "servings": 10,
+          "imagePrompt": "Comforting gluten-free apple cinnamon loaf cake, sliced, with a dusting of cinnamon sugar, on a cozy kitchen setting."
+        },
+        {
+          "name": "Bizcocho de Coco y Lima Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 10min",
+          "servings": 10,
+          "imagePrompt": "Tropical gluten-free coconut lime loaf cake, sliced, on a bamboo mat, light and refreshing photography."
+        },
+        {
+          "name": "Bizcocho de Calabaza y Jengibre Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 25min",
+          "servings": 10,
+          "imagePrompt": "Warm gluten-free pumpkin ginger loaf cake, sliced, on a rustic wooden board, autumn harvest theme."
+        },
+        {
+          "name": "Bizcocho de Cítricos y Amapola Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 10min",
+          "servings": 10,
+          "imagePrompt": "Zesty gluten-free citrus poppy seed loaf cake, sliced, with visible poppy seeds, on a clean white background."
+        },
+        {
+          "name": "Bizcocho de Pera y Cardamomo Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 20min",
+          "servings": 10,
+          "imagePrompt": "Elegant gluten-free pear cardamom loaf cake, sliced, on a dark slate surface, aromatic and sophisticated."
+        },
+        {
+          "name": "Bizcocho de Avena y Miel Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 15min",
+          "servings": 10,
+          "imagePrompt": "Wholesome gluten-free oat honey loaf cake, sliced, with a drizzle of honey, on a rustic wooden table."
+        },
+        {
+          "name": "Bizcocho de Chocolate Blanco y Frambuesa Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 15min",
+          "servings": 10,
+          "imagePrompt": "Sweet gluten-free white chocolate raspberry loaf cake, sliced, on a pastel plate, delightful combination."
+        },
+        {
+          "name": "Bizcocho de Yogur Griego y Arándanos Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 10min",
+          "servings": 10,
+          "imagePrompt": "Tender gluten-free Greek yogurt blueberry loaf cake, sliced, on a clean white background, light and airy."
+        },
+        {
+          "name": "Bizcocho de Pera y Vino Tinto Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 25min",
+          "servings": 10,
+          "imagePrompt": "Sophisticated gluten-free pear red wine loaf cake, sliced, on a dark slate surface, rich and moist."
+        },
+        {
+          "name": "Bizcocho de Espelta y Almendras Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 20min",
+          "servings": 10,
+          "imagePrompt": "Nutty gluten-free spelt almond loaf cake, sliced, on a rustic wooden board, wholesome goodness."
+        },
+        {
+          "name": "Bizcocho de Naranja Sanguina y Cardamomo Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 10min",
+          "servings": 10,
+          "imagePrompt": "Vibrant gluten-free blood orange cardamom loaf cake, sliced, on a dark wooden table, aromatic and zesty."
+        },
+        {
+          "name": "Bizcocho de Pistacho y Limón Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 20min",
+          "servings": 10,
+          "imagePrompt": "Elegant gluten-free pistachio lemon loaf cake, sliced, on a light blue ceramic dish, delicate and refreshing."
+        },
+        {
+          "name": "Bizcocho de Chispas de Chocolate y Menta Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 10min",
+          "servings": 10,
+          "imagePrompt": "Cool gluten-free chocolate chip mint loaf cake, sliced, on a clean white background, fun and refreshing."
+        },
+        {
+          "name": "Bizcocho de Manzana Verde y Nueces Pecanas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 25min",
+          "servings": 10,
+          "imagePrompt": "Tart gluten-free green apple pecan loaf cake, sliced, on a rustic kitchen counter, autumnal feel."
+        },
+        {
+          "name": "Bizcocho de Cacao Puro y Frambuesa Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 15min",
+          "servings": 10,
+          "imagePrompt": "Rich gluten-free pure cocoa raspberry loaf cake, sliced, on a dark marble surface, decadent and flavorful."
+        },
+        {
+          "name": "Bizcocho de Coco y Mango Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 10min",
+          "servings": 10,
+          "imagePrompt": "Tropical gluten-free coconut mango loaf cake, sliced, on a bamboo mat, vibrant and sweet."
+        },
+        {
+          "name": "Bizcocho de Yogur y Arándanos Rojos Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 15min",
+          "servings": 10,
+          "imagePrompt": "Tangy gluten-free yogurt cranberry loaf cake, sliced, on a light blue ceramic dish, festive and bright."
+        },
+        {
+          "name": "Bizcocho de Pera y Jengibre Confitado Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 20min",
+          "servings": 10,
+          "imagePrompt": "Sweet gluten-free pear candied ginger loaf cake, sliced, on a rustic wooden board, warm and spicy."
+        },
+        {
+          "name": "Bizcocho de Crema de Cacahuete y Mermelada Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 15min",
+          "servings": 10,
+          "imagePrompt": "Classic gluten-free peanut butter jam loaf cake, sliced, on a dark, textured background, comforting and delicious."
+        },
+        {
+          "name": "Bizcocho de Chocolate Blanco y Coco Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 10min",
+          "servings": 10,
+          "imagePrompt": "Sweet gluten-free white chocolate coconut loaf cake, sliced, on a pastel plate, tropical delight."
+        },
+        {
+          "name": "Bizcocho de Arándanos y Limón Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 15min",
+          "servings": 10,
+          "imagePrompt": "Zesty gluten-free blueberry lemon loaf cake, sliced, on a clean white background, bright and refreshing."
+        },
+        {
+          "name": "Bizcocho de Plátano y Cacao con Chips de Chocolate Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 20min",
+          "servings": 10,
+          "imagePrompt": "Moist gluten-free banana cocoa chocolate chip loaf cake, sliced, on a rustic wooden board, rich and flavorful."
+        },
+        {
+          "name": "Bizcocho de Manzana Horneada y Canela Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 25min",
+          "servings": 10,
+          "imagePrompt": "Warm gluten-free baked apple cinnamon loaf cake, sliced, on a cozy kitchen counter, comfort food."
+        },
+        {
+          "name": "Bizcocho de Naranja y Amapola Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 10min",
+          "servings": 10,
+          "imagePrompt": "Zesty gluten-free orange poppy seed loaf cake, sliced, with visible poppy seeds, on a light blue ceramic dish."
+        },
+        {
+          "name": "Bizcocho de Pera y Almendras Caramelizadas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 20min",
+          "servings": 10,
+          "imagePrompt": "Elegant gluten-free pear caramelized almond loaf cake, sliced, on a dark slate surface, sweet and nutty."
+        },
+        {
+          "name": "Bizcocho de Yogur y Frambuesa Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 15min",
+          "servings": 10,
+          "imagePrompt": "Tender gluten-free yogurt raspberry loaf cake, sliced, on a pastel plate, vibrant and delicious."
+        }
+      ],
+      "imagePrompt": "A selection of moist and fluffy gluten-free loaf cakes and bizcochos, sliced to reveal their tender crumb and flavorful ingredients like fruits and nuts."
+    },
+    {
+      "n": 11,
+      "title": "Muffins y magdalenas",
+      "description": "Descubre nuestras recetas de muffins y magdalenas sin gluten, perfectas para un bocado dulce y rápido en cualquier momento.",
+      "recipes": [
+        {
+          "name": "Muffins Clásicos de Arándanos Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "45min",
+          "servings": 12,
+          "imagePrompt": "Golden-topped gluten-free blueberry muffins, on a rustic cooling rack, with plump blueberries visible, soft natural light."
+        },
+        {
+          "name": "Magdalenas de Limón y Amapola Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "40min",
+          "servings": 12,
+          "imagePrompt": "Zesty gluten-free lemon poppy seed muffins, on a pastel ceramic plate, with a light dusting of powdered sugar."
+        },
+        {
+          "name": "Muffins de Chocolate Negro y Plátano Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "50min",
+          "servings": 12,
+          "imagePrompt": "Rich gluten-free dark chocolate banana muffins, on a dark marble surface, with melted chocolate chips, decadent."
+        },
+        {
+          "name": "Magdalenas de Zanahoria y Nueces Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "55min",
+          "servings": 12,
+          "imagePrompt": "Spiced gluten-free carrot walnut muffins, on a rustic wooden board, with visible carrot shreds and nuts, autumnal."
+        },
+        {
+          "name": "Muffins de Manzana y Canela Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "50min",
+          "servings": 12,
+          "imagePrompt": "Comforting gluten-free apple cinnamon muffins, on a cozy kitchen counter, with a sprinkle of cinnamon sugar."
+        },
+        {
+          "name": "Magdalenas de Coco y Lima Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "45min",
+          "servings": 12,
+          "imagePrompt": "Tropical gluten-free coconut lime muffins, on a bamboo mat, light and refreshing photography."
+        },
+        {
+          "name": "Muffins de Calabaza y Especias Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "55min",
+          "servings": 12,
+          "imagePrompt": "Warm gluten-free pumpkin spice muffins, on a rustic wooden table, with a hint of frosting, autumn theme."
+        },
+        {
+          "name": "Magdalenas de Yogur Griego y Frutos Rojos Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "45min",
+          "servings": 12,
+          "imagePrompt": "Tender gluten-free Greek yogurt berry muffins, on a light blue ceramic dish, vibrant and delicious."
+        },
+        {
+          "name": "Muffins de Pera y Cardamomo Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "50min",
+          "servings": 12,
+          "imagePrompt": "Elegant gluten-free pear cardamom muffins, on a dark slate surface, aromatic and sophisticated."
+        },
+        {
+          "name": "Magdalenas de Avena y Miel Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "45min",
+          "servings": 12,
+          "imagePrompt": "Wholesome gluten-free oat honey muffins, on a rustic wooden board, with a drizzle of honey, simple and sweet."
+        },
+        {
+          "name": "Muffins de Chocolate Blanco y Frambuesa Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "50min",
+          "servings": 12,
+          "imagePrompt": "Sweet gluten-free white chocolate raspberry muffins, on a pastel plate, delightful combination."
+        },
+        {
+          "name": "Magdalenas de Naranja Sanguina y Cardamomo Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "45min",
+          "servings": 12,
+          "imagePrompt": "Vibrant gluten-free blood orange cardamom muffins, on a dark wooden table, aromatic and zesty."
+        },
+        {
+          "name": "Muffins de Crema de Cacahuete y Mermelada Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "50min",
+          "servings": 12,
+          "imagePrompt": "Classic gluten-free peanut butter jam muffins, on a dark, textured background, comforting and delicious."
+        },
+        {
+          "name": "Magdalenas de Coco y Piña Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "45min",
+          "servings": 12,
+          "imagePrompt": "Tropical gluten-free coconut pineapple muffins, on a bamboo mat, evoking a vacation vibe."
+        },
+        {
+          "name": "Muffins de Arándanos Rojos y Naranja Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "50min",
+          "servings": 12,
+          "imagePrompt": "Tangy gluten-free cranberry orange muffins, on a light blue ceramic dish, festive and bright."
+        },
+        {
+          "name": "Magdalenas de Limón y Pistacho Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "45min",
+          "servings": 12,
+          "imagePrompt": "Elegant gluten-free lemon pistachio muffins, on a clean white background, delicate and refreshing."
+        },
+        {
+          "name": "Muffins de Chocolate Blanco y Macadamia Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "50min",
+          "servings": 12,
+          "imagePrompt": "Sweet gluten-free white chocolate macadamia nut muffins, on a dark marble surface, luxurious."
+        },
+        {
+          "name": "Magdalenas de Pera y Almendras Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "45min",
+          "servings": 12,
+          "imagePrompt": "Nutty gluten-free pear almond muffins, on a rustic wooden board, delicate sweetness."
+        },
+        {
+          "name": "Muffins de Cacao Puro y Frambuesa Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "50min",
+          "servings": 12,
+          "imagePrompt": "Rich gluten-free pure cocoa raspberry muffins, on a dark slate surface, vibrant and intense flavor."
+        },
+        {
+          "name": "Magdalenas de Plátano y Caramelo Salado Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "50min",
+          "servings": 12,
+          "imagePrompt": "Sweet gluten-free banana salted caramel muffins, on a rustic wooden table, delightful contrast."
+        },
+        {
+          "name": "Muffins de Arándanos y Crema de Limón Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "45min",
+          "servings": 12,
+          "imagePrompt": "Zesty gluten-free blueberry lemon cream muffins, on a pastel plate, bursting with flavor."
+        },
+        {
+          "name": "Magdalenas de Melocotón y Jengibre Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "50min",
+          "servings": 12,
+          "imagePrompt": "Fruity gluten-free peach ginger muffins, on a light blue ceramic dish, warm and spicy notes."
+        },
+        {
+          "name": "Muffins de Chocolate Blanco y Coco Tostado Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "50min",
+          "servings": 12,
+          "imagePrompt": "Tropical gluten-free white chocolate toasted coconut muffins, on a bamboo mat, sweet and crunchy texture."
+        },
+        {
+          "name": "Magdalenas de Manzana Verde y Canela Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "45min",
+          "servings": 12,
+          "imagePrompt": "Tart gluten-free green apple cinnamon muffins, on a rustic kitchen counter, comforting and delicious."
+        },
+        {
+          "name": "Muffins de Cacao y Frambuesa con Corazón de Ganache Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h",
+          "servings": 12,
+          "imagePrompt": "Gooey gluten-free cocoa raspberry muffins with a hidden ganache center, on a dark marble surface, indulgent treat."
+        },
+        {
+          "name": "Magdalenas de Limón y Arándanos Rojos Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "45min",
+          "servings": 12,
+          "imagePrompt": "Bright gluten-free lemon cranberry muffins, on a light blue ceramic dish, festive and flavorful."
+        },
+        {
+          "name": "Muffins de Zanahoria y Queso Crema Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "55min",
+          "servings": 12,
+          "imagePrompt": "Moist gluten-free carrot cream cheese muffins, on a rustic wooden board, rich and creamy frosting."
+        },
+        {
+          "name": "Magdalenas de Plátano y Chips de Chocolate Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "50min",
+          "servings": 12,
+          "imagePrompt": "Classic gluten-free banana chocolate chip muffins, on a dark, textured background, always a favorite."
+        },
+        {
+          "name": "Muffins de Coco y Mango Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "45min",
+          "servings": 12,
+          "imagePrompt": "Tropical gluten-free coconut mango muffins, on a bamboo mat, vibrant and sweet."
+        },
+        {
+          "name": "Magdalenas de Manzana Horneada y Nueces Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "50min",
+          "servings": 12,
+          "imagePrompt": "Warm gluten-free baked apple walnut muffins, on a rustic kitchen counter, comforting and wholesome."
+        }
+      ],
+      "imagePrompt": "A tempting display of golden-topped gluten-free muffins and magdalenas, showcasing various flavors and bursting with fresh ingredients."
+    },
+    {
+      "n": 12,
+      "title": "Galletas y cookies",
+      "description": "Prepara galletas y cookies sin gluten crujientes por fuera y tiernas por dentro, ideales para acompañar un café o un vaso de leche.",
+      "recipes": [
+        {
+          "name": "Galletas Clásicas de Mantequilla Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "30min",
+          "servings": 24,
+          "imagePrompt": "Golden-brown gluten-free classic butter cookies, on a white plate, with a delicate crumb, light studio lighting."
+        },
+        {
+          "name": "Cookies de Chocolate y Nueces Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "35min",
+          "servings": 24,
+          "imagePrompt": "Chewy gluten-free chocolate chip walnut cookies, on a rustic wooden board, with melted chocolate chips, inviting."
+        },
+        {
+          "name": "Galletas de Avena y Pasas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "40min",
+          "servings": 24,
+          "imagePrompt": "Hearty gluten-free oatmeal raisin cookies, on a baking sheet, with visible oats and raisins, wholesome."
+        },
+        {
+          "name": "Cookies de Limón y Almendras Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "30min",
+          "servings": 24,
+          "imagePrompt": "Zesty gluten-free lemon almond cookies, on a pastel ceramic plate, delicate and refreshing."
+        },
+        {
+          "name": "Galletas de Jengibre Especiadas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "35min",
+          "servings": 24,
+          "imagePrompt": "Spiced gluten-free gingerbread cookies, on a rustic wooden table, with festive icing, autumnal."
+        },
+        {
+          "name": "Cookies de Mantequilla de Cacahuete Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "30min",
+          "servings": 24,
+          "imagePrompt": "Classic gluten-free peanut butter cookies, with criss-cross fork marks, on a dark slate surface, timeless."
+        },
+        {
+          "name": "Galletas de Chocolate Blanco y Arándanos Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "35min",
+          "servings": 24,
+          "imagePrompt": "Sweet gluten-free white chocolate blueberry cookies, on a light blue ceramic dish, vibrant and delightful."
+        },
+        {
+          "name": "Cookies de Doble Chocolate Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "30min",
+          "servings": 24,
+          "imagePrompt": "Rich gluten-free double chocolate cookies, on a dark marble surface, intensely chocolatey."
+        },
+        {
+          "name": "Galletas de Coco Tostado Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "35min",
+          "servings": 24,
+          "imagePrompt": "Tropical gluten-free toasted coconut cookies, on a bamboo mat, crunchy and sweet."
+        },
+        {
+          "name": "Cookies de Matcha y Chocolate Blanco Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "30min",
+          "servings": 24,
+          "imagePrompt": "Earthy gluten-free matcha white chocolate cookies, on a clean white background, subtle green hue."
+        },
+        {
+          "name": "Galletas de Zanahoria y Pasas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "40min",
+          "servings": 24,
+          "imagePrompt": "Moist gluten-free carrot raisin cookies, on a rustic wooden board, with visible carrot shreds."
+        },
+        {
+          "name": "Cookies de Crema de Avellanas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "30min",
+          "servings": 24,
+          "imagePrompt": "Nutty gluten-free hazelnut spread cookies, on a dark, textured surface, rich and flavorful."
+        },
+        {
+          "name": "Galletas de Naranja y Almendras Molidas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "35min",
+          "servings": 24,
+          "imagePrompt": "Zesty gluten-free orange ground almond cookies, on a pastel ceramic plate, delicate citrus aroma."
+        },
+        {
+          "name": "Cookies de Cacao Puro y Chips de Chocolate Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "30min",
+          "servings": 24,
+          "imagePrompt": "Intense gluten-free pure cocoa chocolate chip cookies, on a dark marble surface, deep chocolate flavor."
+        },
+        {
+          "name": "Galletas de Avena y Arándanos Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "40min",
+          "servings": 24,
+          "imagePrompt": "Hearty gluten-free oatmeal blueberry cookies, on a rustic wooden board, with plump blueberries."
+        },
+        {
+          "name": "Cookies de Limón y Yogur Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "30min",
+          "servings": 24,
+          "imagePrompt": "Tangy gluten-free lemon yogurt cookies, on a light blue ceramic dish, light and refreshing."
+        },
+        {
+          "name": "Galletas de Chocolate Blanco y Macadamia Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "35min",
+          "servings": 24,
+          "imagePrompt": "Sweet gluten-free white chocolate macadamia nut cookies, on a dark slate surface, luxurious texture."
+        },
+        {
+          "name": "Cookies de Pera y Canela Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "30min",
+          "servings": 24,
+          "imagePrompt": "Delicate gluten-free pear cinnamon cookies, on a rustic wooden table, subtly sweet."
+        },
+        {
+          "name": "Galletas de Mantequilla de Maní y Chocolate Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "30min",
+          "servings": 24,
+          "imagePrompt": "Classic gluten-free peanut butter chocolate cookies, on a dark, textured background, a beloved combination."
+        },
+        {
+          "name": "Cookies de Coco Tostado y Lima Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "35min",
+          "servings": 24,
+          "imagePrompt": "Tropical gluten-free toasted coconut lime cookies, on a bamboo mat, bright and citrusy."
+        },
+        {
+          "name": "Galletas de Espelta y Almendras Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "40min",
+          "servings": 24,
+          "imagePrompt": "Nutty gluten-free spelt almond cookies, on a rustic wooden board, wholesome and satisfying."
+        },
+        {
+          "name": "Cookies de Chocolate Negro y Naranja Confitada Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "30min",
+          "servings": 24,
+          "imagePrompt": "Rich gluten-free dark chocolate candied orange cookies, on a dark marble surface, sophisticated flavor."
+        },
+        {
+          "name": "Galletas de Arroz Crujientes Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "25min",
+          "servings": 24,
+          "imagePrompt": "Crispy gluten-free puffed rice cookies, on a white plate, light and airy texture."
+        },
+        {
+          "name": "Cookies de Matcha y Almendras Laminadas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "30min",
+          "servings": 24,
+          "imagePrompt": "Elegant gluten-free matcha almond slice cookies, on a clean white background, delicate green hue."
+        },
+        {
+          "name": "Galletas de Avena y Manzana Deshidratada Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "40min",
+          "servings": 24,
+          "imagePrompt": "Chewy gluten-free oatmeal dried apple cookies, on a rustic wooden board, natural sweetness."
+        },
+        {
+          "name": "Cookies de Limón y Merengue Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "35min",
+          "servings": 24,
+          "imagePrompt": "Sweet gluten-free lemon meringue cookies, on a pastel ceramic plate, light and airy texture."
+        },
+        {
+          "name": "Galletas de Chocolate Blanco y Coco Tostado Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "30min",
+          "servings": 24,
+          "imagePrompt": "Tropical gluten-free white chocolate toasted coconut cookies, on a bamboo mat, sweet and crunchy."
+        },
+        {
+          "name": "Cookies de Pera y Jengibre Especiadas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "35min",
+          "servings": 24,
+          "imagePrompt": "Warm gluten-free pear spiced ginger cookies, on a dark slate surface, aromatic and comforting."
+        },
+        {
+          "name": "Galletas de Crema de Avellanas y Cacao Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "30min",
+          "servings": 24,
+          "imagePrompt": "Rich gluten-free hazelnut cocoa cream cookies, on a dark, textured background, indulgent flavor."
+        },
+        {
+          "name": "Cookies de Arándano Rojo y Naranja Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "35min",
+          "servings": 24,
+          "imagePrompt": "Tangy gluten-free cranberry orange cookies, on a light blue ceramic dish, festive and bright."
+        },
+        {
+          "name": "Galletas de Chocolate Negro y Sal Marina Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "30min",
+          "servings": 24,
+          "imagePrompt": "Bold gluten-free dark chocolate sea salt cookies, on a dark marble surface, sweet and salty contrast."
+        }
+      ],
+      "imagePrompt": "A delightful assortment of golden-brown gluten-free cookies and galletas, showcasing various textures and ingredients like chocolate chips, nuts, and fruits."
+    },
+    {
+      "n": 13,
+      "title": "Donas y berlinas",
+      "description": "Disfruta de donas y berlinas sin gluten esponjosas y deliciosas, cubiertas con glaseados y toppings irresistibles.",
+      "recipes": [
+        {
+          "name": "Donas Esponjosas Glaseadas Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 15min",
+          "servings": 12,
+          "imagePrompt": "Soft, golden gluten-free glazed donuts, on a white plate, with a light, sweet glaze, clean studio lighting."
+        },
+        {
+          "name": "Berlinas Rellenas de Crema Pastelera Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 10,
+          "imagePrompt": "Plump gluten-free jelly donuts filled with pastry cream, dusted with powdered sugar, on a rustic wooden board."
+        },
+        {
+          "name": "Donas de Chocolate y Chispas Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 20min",
+          "servings": 12,
+          "imagePrompt": "Decadent gluten-free chocolate donuts with chocolate chips, on a dark marble surface, rich and indulgent."
+        },
+        {
+          "name": "Berlinas de Limón Glaseadas Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 25min",
+          "servings": 10,
+          "imagePrompt": "Zesty gluten-free lemon glazed donuts, on a light blue ceramic dish, bright and refreshing."
+        },
+        {
+          "name": "Donas de Canela y Azúcar Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 10min",
+          "servings": 12,
+          "imagePrompt": "Warm gluten-free cinnamon sugar donuts, on a rustic kitchen counter, comforting and aromatic."
+        },
+        {
+          "name": "Berlinas de Crema de Cacahuete y Chocolate Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 35min",
+          "servings": 10,
+          "imagePrompt": "Rich gluten-free peanut butter chocolate filled donuts, on a dark, textured background, a classic combination."
+        },
+        {
+          "name": "Donas de Arándanos y Limón Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 20min",
+          "servings": 12,
+          "imagePrompt": "Fruity gluten-free blueberry lemon donuts, on a pastel plate, vibrant and delicious."
+        },
+        {
+          "name": "Berlinas de Manzana y Canela Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 10,
+          "imagePrompt": "Comforting gluten-free apple cinnamon filled donuts, on a rustic wooden board, autumn flavors."
+        },
+        {
+          "name": "Donas de Coco Tostado y Glaseado de Lima Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 15min",
+          "servings": 12,
+          "imagePrompt": "Tropical gluten-free toasted coconut lime glazed donuts, on a bamboo mat, sweet and crunchy."
+        },
+        {
+          "name": "Berlinas de Crema de Avellanas y Cacao Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 40min",
+          "servings": 10,
+          "imagePrompt": "Decadent gluten-free hazelnut cocoa cream filled donuts, on a dark marble surface, intensely chocolatey."
+        },
+        {
+          "name": "Donas de Chocolate Blanco y Frambuesa Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 25min",
+          "servings": 12,
+          "imagePrompt": "Sweet gluten-free white chocolate raspberry donuts, on a light blue ceramic dish, delightful contrast."
+        },
+        {
+          "name": "Berlinas de Durazno y Caramelo Salado Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 35min",
+          "servings": 10,
+          "imagePrompt": "Fruity gluten-free peach salted caramel filled donuts, on a rustic wooden table, sweet and savory."
+        },
+        {
+          "name": "Donas de Cacao Puro y Pizcas de Sal Marina Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 20min",
+          "servings": 12,
+          "imagePrompt": "Bold gluten-free pure cocoa sea salt donuts, on a dark slate surface, intense chocolate flavor with a salty twist."
+        },
+        {
+          "name": "Berlinas de Crema de Limón y Merengue Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 10,
+          "imagePrompt": "Zesty gluten-free lemon cream meringue filled donuts, on a pastel plate, light and airy."
+        },
+        {
+          "name": "Donas de Plátano y Chocolate Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 15min",
+          "servings": 12,
+          "imagePrompt": "Moist gluten-free banana chocolate donuts, on a dark, textured background, comforting and delicious."
+        },
+        {
+          "name": "Berlinas de Mermelada de Frutos Rojos Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 25min",
+          "servings": 10,
+          "imagePrompt": "Tart gluten-free mixed berry jam filled donuts, on a light blue ceramic dish, vibrant and fruity."
+        },
+        {
+          "name": "Donas de Naranja Sanguina y Cardamomo Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 20min",
+          "servings": 12,
+          "imagePrompt": "Aromatic gluten-free blood orange cardamom donuts, on a rustic wooden board, sophisticated flavor."
+        },
+        {
+          "name": "Berlinas de Crema de Avellanas y Cacao Tostado Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 35min",
+          "servings": 10,
+          "imagePrompt": "Rich gluten-free toasted hazelnut cocoa cream filled donuts, on a dark marble surface, intense flavor."
+        },
+        {
+          "name": "Donas de Arándano Rojo y Glaseado de Naranja Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 15min",
+          "servings": 12,
+          "imagePrompt": "Festive gluten-free cranberry orange glazed donuts, on a pastel plate, bright and cheerful."
+        },
+        {
+          "name": "Berlinas de Crema de Café y Chocolate Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 10,
+          "imagePrompt": "Bold gluten-free coffee chocolate filled donuts, on a dark, textured background, a perfect pick-me-up."
+        },
+        {
+          "name": "Donas de Manzana Verde y Caramelo Salado Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 20min",
+          "servings": 12,
+          "imagePrompt": "Tangy gluten-free green apple salted caramel donuts, on a rustic wooden table, delightful contrast."
+        },
+        {
+          "name": "Berlinas de Crema de Lima y Coco Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 35min",
+          "servings": 10,
+          "imagePrompt": "Tropical gluten-free lime coconut filled donuts, on a bamboo mat, bright and refreshing."
+        },
+        {
+          "name": "Donas de Chocolate Blanco y Menta Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 15min",
+          "servings": 12,
+          "imagePrompt": "Cool gluten-free white chocolate mint donuts, on a light blue ceramic dish, refreshing flavor."
+        },
+        {
+          "name": "Berlinas de Crema de Almendras y Frambuesa Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 10,
+          "imagePrompt": "Elegant gluten-free almond raspberry filled donuts, on a dark slate surface, delicate and refined."
+        },
+        {
+          "name": "Donas de Cacao Puro y Café Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 20min",
+          "servings": 12,
+          "imagePrompt": "Intense gluten-free pure cocoa coffee donuts, on a rustic wooden board, bold flavor combination."
+        },
+        {
+          "name": "Berlinas de Crema de Pistacho y Chocolate Blanco Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 35min",
+          "servings": 10,
+          "imagePrompt": "Gourmet gluten-free pistachio white chocolate filled donuts, on a dark marble surface, luxurious and unique."
+        },
+        {
+          "name": "Donas de Arándano y Yogur Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 15min",
+          "servings": 12,
+          "imagePrompt": "Tender gluten-free blueberry yogurt donuts, on a pastel plate, bright and delicious."
+        },
+        {
+          "name": "Berlinas de Crema de Pera y Canela Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 10,
+          "imagePrompt": "Comforting gluten-free pear cinnamon filled donuts, on a rustic kitchen counter, warm and inviting."
+        },
+        {
+          "name": "Donas de Chocolate Blanco y Coco Tostado Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 20min",
+          "servings": 12,
+          "imagePrompt": "Tropical gluten-free white chocolate toasted coconut donuts, on a bamboo mat, sweet and crunchy texture."
+        },
+        {
+          "name": "Berlinas de Crema de Limón y Menta Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 35min",
+          "servings": 10,
+          "imagePrompt": "Refreshing gluten-free lemon mint filled donuts, on a light blue ceramic dish, bright and invigorating."
+        }
+      ],
+      "imagePrompt": "A delightful assortment of golden-brown gluten-free donuts and berlinas, some glazed, some filled, and others topped with sweet decorations."
+    },
+    {
+      "n": 14,
+      "title": "Croissants y hojaldre",
+      "description": "Prepara hojaldres y croissants sin gluten ligeros y escamosos, perfectos para un desayuno o merienda especial.",
+      "recipes": [
+        {
+          "name": "Croissant Clásico Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "3h",
+          "servings": 8,
+          "imagePrompt": "Golden, flaky gluten-free croissant, on a rustic wooden board, showing its layers, warm morning light."
+        },
+        {
+          "name": "Palmeras de Hojaldre Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 12,
+          "imagePrompt": "Caramelized gluten-free puff pastry palmiers, on a white plate, dusted with sugar, crisp and sweet."
+        },
+        {
+          "name": "Croissant de Chocolate Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "3h 15min",
+          "servings": 8,
+          "imagePrompt": "Gluten-free chocolate croissant, with rich chocolate filling, on a dark slate surface, tempting and rich."
+        },
+        {
+          "name": "Milhojas de Crema Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 8,
+          "imagePrompt": "Elegant gluten-free millefeuille with pastry cream, on a pastel ceramic plate, layers of delicate pastry."
+        },
+        {
+          "name": "Croissant de Almendra Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "3h 30min",
+          "servings": 8,
+          "imagePrompt": "Gluten-free almond croissant, topped with sliced almonds and powdered sugar, on a rustic wooden board."
+        },
+        {
+          "name": "Volovanes Rellenos de Verduras Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 12,
+          "imagePrompt": "Savory gluten-free vol-au-vents filled with mixed vegetables, on a white plate, light and airy pastry shells."
+        },
+        {
+          "name": "Croissant de Canela y Pasas Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "3h 15min",
+          "servings": 8,
+          "imagePrompt": "Warm gluten-free cinnamon raisin croissant, on a cozy kitchen counter, aromatic and sweet."
+        },
+        {
+          "name": "Tarta de Manzana de Hojaldre Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 8,
+          "imagePrompt": "Rustic gluten-free apple tart with puff pastry, on a dark slate surface, showcasing baked apple slices."
+        },
+        {
+          "name": "Croissant Integral Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "3h",
+          "servings": 8,
+          "imagePrompt": "Hearty gluten-free whole wheat croissant, on a rustic wooden board, with a more textured appearance."
+        },
+        {
+          "name": "Volovanes Rellenos de Champiñones a la Crema Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 12,
+          "imagePrompt": "Creamy gluten-free mushroom vol-au-vents, on a dark, textured background, rich and savory."
+        },
+        {
+          "name": "Croissant de Pistacho y Agua de Rosas Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "3h 30min",
+          "servings": 8,
+          "imagePrompt": "Elegant gluten-free pistachio rosewater croissant, on a pastel ceramic plate, delicate and aromatic."
+        },
+        {
+          "name": "Tarta de Pera y Chocolate de Hojaldre Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 8,
+          "imagePrompt": "Sophisticated gluten-free pear chocolate puff pastry tart, on a dark marble surface, sweet and decadent."
+        },
+        {
+          "name": "Croissant de Arándanos y Limón Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "3h 15min",
+          "servings": 8,
+          "imagePrompt": "Fruity gluten-free blueberry lemon croissant, on a light blue ceramic dish, bright and refreshing."
+        },
+        {
+          "name": "Volovanes Rellenos de Pollo al Curry Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 12,
+          "imagePrompt": "Aromatic gluten-free chicken curry vol-au-vents, on a rustic wooden table, exotic and savory."
+        },
+        {
+          "name": "Croissant de Chocolate Blanco y Coco Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "3h 30min",
+          "servings": 8,
+          "imagePrompt": "Tropical gluten-free white chocolate coconut croissant, on a bamboo mat, sweet and light."
+        },
+        {
+          "name": "Tarta de Frambuesa y Crema de Almendras de Hojaldre Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 8,
+          "imagePrompt": "Delicate gluten-free raspberry almond cream puff pastry tart, on a dark slate surface, sweet and nutty."
+        },
+        {
+          "name": "Croissant de Matcha y Chocolate Negro Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "3h 15min",
+          "servings": 8,
+          "imagePrompt": "Earthy gluten-free matcha dark chocolate croissant, on a clean white background, unique flavor profile."
+        },
+        {
+          "name": "Volovanes Rellenos de Mariscos a la Crema Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 12,
+          "imagePrompt": "Creamy gluten-free seafood vol-au-vents, on a rustic ceramic dish, elegant appetizer."
+        },
+        {
+          "name": "Croissant de Pera y Caramelo Salado Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "3h 30min",
+          "servings": 8,
+          "imagePrompt": "Sweet gluten-free pear salted caramel croissant, on a rustic wooden board, delightful contrast."
+        },
+        {
+          "name": "Tarta de Tomate Seco y Queso de Cabra de Hojaldre Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 8,
+          "imagePrompt": "Savory gluten-free sun-dried tomato goat cheese puff pastry tart, on a terracotta tile, Mediterranean flavors."
+        },
+        {
+          "name": "Croissant de Chocolate Blanco y Macadamia Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "3h 15min",
+          "servings": 8,
+          "imagePrompt": "Luxurious gluten-free white chocolate macadamia croissant, on a dark marble surface, rich and nutty."
+        },
+        {
+          "name": "Volovanes Rellenos de Verduras Asadas Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 12,
+          "imagePrompt": "Colorful gluten-free roasted vegetable vol-au-vents, on a white plate, healthy and delicious."
+        },
+        {
+          "name": "Croissant de Manzana Horneada y Canela Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "3h 30min",
+          "servings": 8,
+          "imagePrompt": "Warm gluten-free baked apple cinnamon croissant, on a cozy kitchen counter, comforting aroma."
+        },
+        {
+          "name": "Tarta de Cebolla Caramelizada de Hojaldre Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 8,
+          "imagePrompt": "Sweet gluten-free caramelized onion puff pastry tart, on a rustic wooden table, savory and rich."
+        },
+        {
+          "name": "Croissant de Cacao Puro y Naranja Confitada Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "3h 15min",
+          "servings": 8,
+          "imagePrompt": "Intense gluten-free pure cocoa candied orange croissant, on a dark slate surface, sophisticated flavor."
+        },
+        {
+          "name": "Volovanes Rellenos de Espinacas y Queso Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 12,
+          "imagePrompt": "Creamy gluten-free spinach cheese vol-au-vents, on a light blue ceramic dish, classic and satisfying."
+        },
+        {
+          "name": "Croissant de Coco Tostado y Chocolate Blanco Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "3h 30min",
+          "servings": 8,
+          "imagePrompt": "Tropical gluten-free toasted coconut white chocolate croissant, on a bamboo mat, sweet and crunchy texture."
+        },
+        {
+          "name": "Tarta de Pera y Almendras Caramelizadas de Hojaldre Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 8,
+          "imagePrompt": "Elegant gluten-free pear caramelized almond puff pastry tart, on a dark marble surface, sweet and nutty."
+        },
+        {
+          "name": "Croissant de Arándano Rojo y Yogur Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "3h 15min",
+          "servings": 8,
+          "imagePrompt": "Tangy gluten-free cranberry yogurt croissant, on a pastel plate, bright and flavorful."
+        },
+        {
+          "name": "Volovanes Rellenos de Setas y Romero Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 12,
+          "imagePrompt": "Earthy gluten-free mushroom rosemary vol-au-vents, on a rustic wooden board, aromatic and savory."
+        },
+        {
+          "name": "Croissant de Chocolate Negro y Sal Marina Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "3h 15min",
+          "servings": 8,
+          "imagePrompt": "Bold gluten-free dark chocolate sea salt croissant, on a dark slate surface, intense flavor contrast."
+        },
+        {
+          "name": "Tarta de Puerros y Queso Azul de Hojaldre Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 8,
+          "imagePrompt": "Bold gluten-free leek blue cheese puff pastry tart, on a light blue ceramic dish, strong flavors."
+        }
+      ],
+      "imagePrompt": "A selection of golden-brown, flaky gluten-free croissants and puff pastry creations like palmiers and tarts, showcasing intricate layers."
+    },
+    {
+      "n": 15,
+      "title": "Pasta fresca: fideos y cintas",
+      "description": "Crea tu propia pasta fresca sin gluten en casa, desde fideos hasta cintas, con nuestras recetas detalladas.",
+      "recipes": [
+        {
+          "name": "Fideos de Arroz Integral Frescos Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "45min",
+          "servings": 4,
+          "imagePrompt": "Fresh, uncooked gluten-free brown rice noodles, coiled neatly, on a wooden cutting board, light natural light."
+        },
+        {
+          "name": "Cintas de Maíz Frescas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "40min",
+          "servings": 4,
+          "imagePrompt": "Bright yellow gluten-free corn fettuccine, in a nest shape, on a rustic ceramic plate, vibrant colors."
+        },
+        {
+          "name": "Fideos de Trigo Sarraceno Frescos Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "50min",
+          "servings": 4,
+          "imagePrompt": "Earthy gluten-free buckwheat noodles, neatly arranged, on a dark slate surface, appetizing texture."
+        },
+        {
+          "name": "Cintas de Espinacas Frescas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "45min",
+          "servings": 4,
+          "imagePrompt": "Vibrant green gluten-free spinach fettuccine, coiled, on a light blue ceramic dish, fresh and healthy."
+        },
+        {
+          "name": "Fideos de Patata Frescos Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h",
+          "servings": 4,
+          "imagePrompt": "Soft gluten-free potato noodles, coiled loosely, on a rustic wooden board, tender appearance."
+        },
+        {
+          "name": "Cintas de Calabaza Frescas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "50min",
+          "servings": 4,
+          "imagePrompt": "Orange gluten-free pumpkin fettuccine, in a nest shape, on a dark wooden table, autumnal colors."
+        },
+        {
+          "name": "Fideos de Arroz Blanco Frescos Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "40min",
+          "servings": 4,
+          "imagePrompt": "Classic gluten-free white rice noodles, neatly arranged, on a clean white background, simple and pure."
+        },
+        {
+          "name": "Cintas de Tomate Frescas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "45min",
+          "servings": 4,
+          "imagePrompt": "Red gluten-free tomato fettuccine, coiled, on a terracotta tile, vibrant and flavorful."
+        },
+        {
+          "name": "Fideos de Remolacha Frescos Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "50min",
+          "servings": 4,
+          "imagePrompt": "Striking pink gluten-free beet noodles, in a nest shape, on a dark slate surface, artistic presentation."
+        },
+        {
+          "name": "Cintas de Zanahoria Frescas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "45min",
+          "servings": 4,
+          "imagePrompt": "Orange gluten-free carrot fettuccine, coiled, on a light blue ceramic dish, sweet and vibrant."
+        },
+        {
+          "name": "Fideos de Yogur Griego Frescos Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h",
+          "servings": 4,
+          "imagePrompt": "Soft gluten-free Greek yogurt noodles, loosely arranged, on a rustic wooden board, tender and delicate."
+        },
+        {
+          "name": "Cintas de Espinaca y Ricotta Frescas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "50min",
+          "servings": 4,
+          "imagePrompt": "Green gluten-free spinach ricotta fettuccine, in a nest shape, on a white plate, visually appealing."
+        },
+        {
+          "name": "Fideos de Arroz Negro Frescos Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "50min",
+          "servings": 4,
+          "imagePrompt": "Dark gluten-free black rice noodles, neatly arranged, on a dark slate surface, unique color."
+        },
+        {
+          "name": "Cintas de Puerro Frescas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "45min",
+          "servings": 4,
+          "imagePrompt": "Pale green gluten-free leek fettuccine, coiled, on a rustic wooden board, subtle flavor."
+        },
+        {
+          "name": "Fideos de Quinoa Frescos Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "50min",
+          "servings": 4,
+          "imagePrompt": "Nutty gluten-free quinoa noodles, in a nest shape, on a dark wooden table, healthy and nutritious."
+        },
+        {
+          "name": "Cintas de Pimiento Rojo Frescas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "45min",
+          "servings": 4,
+          "imagePrompt": "Red gluten-free bell pepper fettuccine, coiled, on a terracotta tile, vibrant and sweet."
+        },
+        {
+          "name": "Fideos de Coco Frescos Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h",
+          "servings": 4,
+          "imagePrompt": "White gluten-free coconut noodles, loosely arranged, on a bamboo mat, tropical flavor."
+        },
+        {
+          "name": "Cintas de Calabacín Frescas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "50min",
+          "servings": 4,
+          "imagePrompt": "Green gluten-free zucchini fettuccine, in a nest shape, on a white plate, light and healthy."
+        },
+        {
+          "name": "Fideos de Alforfón Frescos Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "50min",
+          "servings": 4,
+          "imagePrompt": "Dark gluten-free buckwheat noodles, neatly arranged, on a dark slate surface, robust flavor."
+        },
+        {
+          "name": "Cintas de Avena Frescas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "45min",
+          "servings": 4,
+          "imagePrompt": "Tan gluten-free oat fettuccine, coiled, on a rustic wooden board, wholesome texture."
+        },
+        {
+          "name": "Fideos de Maíz Morado Frescos Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "50min",
+          "servings": 4,
+          "imagePrompt": "Purple gluten-free purple corn noodles, in a nest shape, on a dark wooden table, striking color."
+        },
+        {
+          "name": "Cintas de Pimiento Amarillo Frescas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "45min",
+          "servings": 4,
+          "imagePrompt": "Yellow gluten-free bell pepper fettuccine, coiled, on a light blue ceramic dish, bright and cheerful."
+        },
+        {
+          "name": "Fideos de Chía Frescos Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h",
+          "servings": 4,
+          "imagePrompt": "Pale gluten-free chia noodles, loosely arranged, on a clean white background, tiny chia seeds visible."
+        },
+        {
+          "name": "Cintas de Espárragos Frescas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "50min",
+          "servings": 4,
+          "imagePrompt": "Green gluten-free asparagus fettuccine, in a nest shape, on a rustic wooden board, spring colors."
+        },
+        {
+          "name": "Fideos de Arroz Rojo Frescos Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "50min",
+          "servings": 4,
+          "imagePrompt": "Red gluten-free red rice noodles, neatly arranged, on a dark slate surface, unique hue."
+        },
+        {
+          "name": "Cintas de Chile Poblano Frescas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "45min",
+          "servings": 4,
+          "imagePrompt": "Green gluten-free poblano pepper fettuccine, coiled, on a terracotta tile, subtle spicy notes."
+        },
+        {
+          "name": "Fideos de Pescado Frescos (Aromatizados) Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h",
+          "servings": 4,
+          "imagePrompt": "Pale gluten-free fish-flavored noodles, loosely arranged, on a rustic ceramic dish, delicate aroma."
+        },
+        {
+          "name": "Cintas de Pimiento Verde Frescas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "45min",
+          "servings": 4,
+          "imagePrompt": "Green gluten-free bell pepper fettuccine, coiled, on a light blue ceramic dish, fresh and vibrant."
+        },
+        {
+          "name": "Fideos de Cúrcuma Frescos Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "50min",
+          "servings": 4,
+          "imagePrompt": "Golden gluten-free turmeric noodles, in a nest shape, on a dark wooden table, vibrant color."
+        },
+        {
+          "name": "Cintas de Ajo Frescas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "45min",
+          "servings": 4,
+          "imagePrompt": "Pale gluten-free garlic fettuccine, coiled, on a rustic wooden board, aromatic."
+        }
+      ],
+      "imagePrompt": "A collection of fresh, uncooked gluten-free pasta strands – noodles and fettuccine – in various colors and textures, neatly arranged on rustic surfaces."
+    },
+    {
+      "n": 16,
+      "title": "Pasta rellena: raviolis y tortellini",
+      "description": "Sorprende a todos con pasta rellena sin gluten hecha en casa, desde raviolis hasta tortellini, perfectos para ocasiones especiales.",
+      "recipes": [
+        {
+          "name": "Raviolis de Ricotta y Espinacas Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h",
+          "servings": 4,
+          "imagePrompt": "Neatly formed gluten-free ricotta spinach ravioli, on a wooden board, with a dusting of flour, uncooked."
+        },
+        {
+          "name": "Tortellini de Carne Clásicos Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 30min",
+          "servings": 4,
+          "imagePrompt": "Small, classic gluten-free meat tortellini, arranged on a dark slate surface, uncooked."
+        },
+        {
+          "name": "Raviolis de Champiñones y Trufa Negra Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 15min",
+          "servings": 4,
+          "imagePrompt": "Gourmet gluten-free mushroom truffle ravioli, on a rustic ceramic plate, uncooked and artisanal."
+        },
+        {
+          "name": "Tortellini de Queso y Hierbas Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 15min",
+          "servings": 4,
+          "imagePrompt": "Gluten-free cheese and herb tortellini, neatly shaped, on a white background, uncooked pasta."
+        },
+        {
+          "name": "Raviolis de Calabaza Asada y Salvia Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 30min",
+          "servings": 4,
+          "imagePrompt": "Autumnal gluten-free roasted pumpkin sage ravioli, on a rustic wooden board, uncooked and colorful."
+        },
+        {
+          "name": "Tortellini de Pollo al Curry Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 45min",
+          "servings": 4,
+          "imagePrompt": "Aromatic gluten-free chicken curry tortellini, arranged on a dark slate surface, uncooked pasta."
+        },
+        {
+          "name": "Raviolis de Pera y Queso Azul Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 15min",
+          "servings": 4,
+          "imagePrompt": "Elegant gluten-free pear blue cheese ravioli, on a pastel ceramic plate, uncooked and sophisticated."
+        },
+        {
+          "name": "Tortellini de Tomate Seco y Mozzarella Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 30min",
+          "servings": 4,
+          "imagePrompt": "Vibrant gluten-free sun-dried tomato mozzarella tortellini, on a terracotta tile, uncooked pasta."
+        },
+        {
+          "name": "Raviolis de Cordero y Romero Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 45min",
+          "servings": 4,
+          "imagePrompt": "Savory gluten-free lamb rosemary ravioli, on a rustic wooden board, uncooked and aromatic."
+        },
+        {
+          "name": "Tortellini de Puerro y Panceta Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 30min",
+          "servings": 4,
+          "imagePrompt": "Gluten-free leek pancetta tortellini, neatly shaped, on a white background, uncooked pasta."
+        },
+        {
+          "name": "Raviolis de Salmón Ahumado y Eneldo Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 15min",
+          "servings": 4,
+          "imagePrompt": "Elegant gluten-free smoked salmon dill ravioli, on a dark slate surface, uncooked and delicate."
+        },
+        {
+          "name": "Tortellini de Hongos Shiitake y Salsa Teriyaki Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 45min",
+          "servings": 4,
+          "imagePrompt": "Umami-rich gluten-free shiitake teriyaki tortellini, on a dark wooden table, uncooked pasta."
+        },
+        {
+          "name": "Raviolis de Berenjena y Tomate Seco Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 30min",
+          "servings": 4,
+          "imagePrompt": "Savory gluten-free eggplant sun-dried tomato ravioli, on a terracotta tile, uncooked and Mediterranean."
+        },
+        {
+          "name": "Tortellini de Pollo y Verduras Estilo Asiático Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 45min",
+          "servings": 4,
+          "imagePrompt": "Gluten-free Asian chicken vegetable tortellini, arranged on a dark slate surface, uncooked and flavorful."
+        },
+        {
+          "name": "Raviolis de Setas y Castañas Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 30min",
+          "servings": 4,
+          "imagePrompt": "Earthy gluten-free mushroom chestnut ravioli, on a rustic wooden board, uncooked and autumnal."
+        },
+        {
+          "name": "Tortellini de Chocolate y Chile Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 15min",
+          "servings": 4,
+          "imagePrompt": "Bold gluten-free chocolate chili tortellini, on a dark marble surface, uncooked and decadent."
+        },
+        {
+          "name": "Raviolis de Espinacas y Queso de Cabra Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 15min",
+          "servings": 4,
+          "imagePrompt": "Creamy gluten-free spinach goat cheese ravioli, on a light blue ceramic dish, uncooked and flavorful."
+        },
+        {
+          "name": "Tortellini de Pera y Jengibre Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 30min",
+          "servings": 4,
+          "imagePrompt": "Sweet gluten-free pear ginger tortellini, on a pastel ceramic plate, uncooked and aromatic."
+        },
+        {
+          "name": "Raviolis de Pescado Blanco y Limón Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 15min",
+          "servings": 4,
+          "imagePrompt": "Light gluten-free white fish lemon ravioli, on a white background, uncooked and fresh."
+        },
+        {
+          "name": "Tortellini de Maíz Dulce y Chipotle Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 30min",
+          "servings": 4,
+          "imagePrompt": "Smoky gluten-free sweet corn chipotle tortellini, on a dark slate surface, uncooked and flavorful."
+        },
+        {
+          "name": "Raviolis de Calabacín y Albahaca Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 15min",
+          "servings": 4,
+          "imagePrompt": "Fresh gluten-free zucchini basil ravioli, on a rustic wooden board, uncooked and vibrant."
+        },
+        {
+          "name": "Tortellini de Manzana y Canela Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 30min",
+          "servings": 4,
+          "imagePrompt": "Comforting gluten-free apple cinnamon tortellini, on a dark wooden table, uncooked and sweet."
+        },
+        {
+          "name": "Raviolis de Puerro y Queso Azul Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 30min",
+          "servings": 4,
+          "imagePrompt": "Bold gluten-free leek blue cheese ravioli, on a light blue ceramic dish, uncooked and flavorful."
+        },
+        {
+          "name": "Tortellini de Crema de Avellanas y Cacao Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 15min",
+          "servings": 4,
+          "imagePrompt": "Decadent gluten-free hazelnut cocoa tortellini, on a dark marble surface, uncooked and indulgent."
+        },
+        {
+          "name": "Raviolis de Setas Shiitake y Sésamo Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 15min",
+          "servings": 4,
+          "imagePrompt": "Umami-rich gluten-free shiitake sesame ravioli, on a dark slate surface, uncooked and Asian-inspired."
+        },
+        {
+          "name": "Tortellini de Crema de Limón y Arándanos Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 30min",
+          "servings": 4,
+          "imagePrompt": "Zesty gluten-free lemon blueberry tortellini, on a pastel ceramic plate, uncooked and bright."
+        },
+        {
+          "name": "Raviolis de Brócoli y Cheddar Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 15min",
+          "servings": 4,
+          "imagePrompt": "Hearty gluten-free broccoli cheddar ravioli, on a rustic wooden board, uncooked and savory."
+        },
+        {
+          "name": "Tortellini de Crema de Mango y Lima Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 30min",
+          "servings": 4,
+          "imagePrompt": "Tropical gluten-free mango lime tortellini, on a bamboo mat, uncooked and refreshing."
+        },
+        {
+          "name": "Raviolis de Pato Confitado y Arándanos Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 45min",
+          "servings": 4,
+          "imagePrompt": "Gourmet gluten-free duck confit cranberry ravioli, on a dark slate surface, uncooked and elegant."
+        },
+        {
+          "name": "Tortellini de Crema de Pistacho y Chocolate Blanco Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h 15min",
+          "servings": 4,
+          "imagePrompt": "Luxurious gluten-free pistachio white chocolate tortellini, on a dark marble surface, uncooked and decadent."
+        }
+      ],
+      "imagePrompt": "A collection of uncooked gluten-free filled pasta shapes like ravioli and tortellini, neatly arranged on rustic surfaces, showcasing their artisanal forms."
+    },
+    {
+      "n": 17,
+      "title": "Ñoquis y pasta especial",
+      "description": "Explora texturas y formas únicas con nuestros ñoquis y pastas especiales sin gluten, para platos sorprendentes.",
+      "recipes": [
+        {
+          "name": "Ñoquis de Patata Clásicos Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h",
+          "servings": 4,
+          "imagePrompt": "Soft, delicate gluten-free potato gnocchi, on a wooden board, with ridged texture, uncooked."
+        },
+        {
+          "name": "Pasta de Colores Arcoíris Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 15min",
+          "servings": 4,
+          "imagePrompt": "Vibrant, multi-colored gluten-free pasta shapes, arranged artfully, on a white ceramic plate, uncooked."
+        },
+        {
+          "name": "Ñoquis de Calabaza Especiada Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 15min",
+          "servings": 4,
+          "imagePrompt": "Orange gluten-free spiced pumpkin gnocchi, on a rustic wooden table, with a warm autumnal hue, uncooked."
+        },
+        {
+          "name": "Fideos de Quinoa y Maíz Morado Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 10min",
+          "servings": 4,
+          "imagePrompt": "Nutty gluten-free quinoa purple corn noodles, neatly coiled, on a dark slate surface, unique color and texture."
+        },
+        {
+          "name": "Ñoquis de Espinacas Frescas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 10min",
+          "servings": 4,
+          "imagePrompt": "Vibrant green gluten-free spinach gnocchi, on a light blue ceramic dish, with delicate texture, uncooked."
+        },
+        {
+          "name": "Pasta Mariposa de Arroz Integral Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h",
+          "servings": 4,
+          "imagePrompt": "Hearty gluten-free brown rice farfalle, in a nest shape, on a rustic wooden board, uncooked pasta."
+        },
+        {
+          "name": "Ñoquis de Batata y Jengibre Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 20min",
+          "servings": 4,
+          "imagePrompt": "Sweet gluten-free sweet potato ginger gnocchi, on a dark wooden table, aromatic and warm, uncooked."
+        },
+        {
+          "name": "Fideos de Trigo Sarraceno y Remolacha Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 15min",
+          "servings": 4,
+          "imagePrompt": "Earthy pink gluten-free buckwheat beet noodles, arranged artfully, on a dark slate surface, striking color."
+        },
+        {
+          "name": "Ñoquis de Remolacha y Romero Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 10min",
+          "servings": 4,
+          "imagePrompt": "Vibrant pink gluten-free beet rosemary gnocchi, on a white ceramic plate, with fresh rosemary sprigs, uncooked."
+        },
+        {
+          "name": "Pasta de Lentejas Rojas Fresca Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h",
+          "servings": 4,
+          "imagePrompt": "Orange gluten-free red lentil pasta shapes, in a nest, on a rustic wooden board, high protein."
+        },
+        {
+          "name": "Ñoquis de Yogur Griego y Limón Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 15min",
+          "servings": 4,
+          "imagePrompt": "Zesty gluten-free Greek yogurt lemon gnocchi, on a light blue ceramic dish, delicate and refreshing, uncooked."
+        },
+        {
+          "name": "Fideos de Arroz Negro y Sésamo Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 10min",
+          "servings": 4,
+          "imagePrompt": "Dark gluten-free black rice sesame noodles, neatly coiled, on a dark slate surface, nutty flavor."
+        },
+        {
+          "name": "Ñoquis de Champiñones Portobello Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 20min",
+          "servings": 4,
+          "imagePrompt": "Earthy gluten-free portobello mushroom gnocchi, on a rustic wooden table, rich umami flavor, uncooked."
+        },
+        {
+          "name": "Pasta de Garbanzos Fresca Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h",
+          "servings": 4,
+          "imagePrompt": "Pale yellow gluten-free chickpea pasta shapes, in a nest, on a white ceramic plate, protein-rich."
+        },
+        {
+          "name": "Ñoquis de Puerro y Cebolla Caramelizada Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 15min",
+          "servings": 4,
+          "imagePrompt": "Savory gluten-free leek caramelized onion gnocchi, on a dark slate surface, sweet and aromatic, uncooked."
+        },
+        {
+          "name": "Fideos de Coco y Lima Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 10min",
+          "servings": 4,
+          "imagePrompt": "Tropical gluten-free coconut lime noodles, neatly coiled, on a bamboo mat, light and refreshing."
+        },
+        {
+          "name": "Ñoquis de Tomate Seco y Albahaca Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 10min",
+          "servings": 4,
+          "imagePrompt": "Vibrant gluten-free sun-dried tomato basil gnocchi, on a terracotta tile, uncooked and flavorful."
+        },
+        {
+          "name": "Pasta de Lentejas Verdes Fresca Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h",
+          "servings": 4,
+          "imagePrompt": "Green gluten-free green lentil pasta shapes, in a nest, on a rustic wooden board, hearty and nutritious."
+        },
+        {
+          "name": "Ñoquis de Brócoli y Queso Cheddar Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 20min",
+          "servings": 4,
+          "imagePrompt": "Green gluten-free broccoli cheddar gnocchi, on a light blue ceramic dish, cheesy and savory, uncooked."
+        },
+        {
+          "name": "Fideos de Avena y Miel Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 10min",
+          "servings": 4,
+          "imagePrompt": "Wholesome gluten-free oat honey noodles, neatly arranged, on a rustic wooden table, subtly sweet."
+        },
+        {
+          "name": "Ñoquis de Calabacín y Menta Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 10min",
+          "servings": 4,
+          "imagePrompt": "Fresh gluten-free zucchini mint gnocchi, on a white ceramic plate, light and refreshing, uncooked."
+        },
+        {
+          "name": "Pasta de Lentejas Negras Fresca Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h",
+          "servings": 4,
+          "imagePrompt": "Dark gluten-free black lentil pasta shapes, in a nest, on a dark slate surface, earthy flavor."
+        },
+        {
+          "name": "Ñoquis de Pimiento Rojo Asado Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 20min",
+          "servings": 4,
+          "imagePrompt": "Red gluten-free roasted red pepper gnocchi, on a terracotta tile, smoky and sweet, uncooked."
+        },
+        {
+          "name": "Fideos de Coco y Cúrcuma Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 10min",
+          "servings": 4,
+          "imagePrompt": "Golden gluten-free coconut turmeric noodles, coiled, on a bamboo mat, tropical and vibrant."
+        },
+        {
+          "name": "Ñoquis de Arándanos y Limón Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 10min",
+          "servings": 4,
+          "imagePrompt": "Zesty gluten-free blueberry lemon gnocchi, on a light blue ceramic dish, bright and refreshing, uncooked."
+        },
+        {
+          "name": "Pasta de Champiñones Secos Fresca Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h",
+          "servings": 4,
+          "imagePrompt": "Brown gluten-free dried mushroom pasta shapes, in a nest, on a rustic wooden board, deep umami flavor."
+        },
+        {
+          "name": "Ñoquis de Queso de Cabra y Cebollino Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 15min",
+          "servings": 4,
+          "imagePrompt": "Creamy gluten-free goat cheese chive gnocchi, on a dark slate surface, savory and herbaceous, uncooked."
+        },
+        {
+          "name": "Fideos de Pera y Jengibre Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 10min",
+          "servings": 4,
+          "imagePrompt": "Sweet gluten-free pear ginger noodles, neatly arranged, on a dark wooden table, aromatic."
+        },
+        {
+          "name": "Ñoquis de Chocolate Negro Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h 20min",
+          "servings": 4,
+          "imagePrompt": "Dark gluten-free chocolate gnocchi, on a dark marble surface, decadent and unusual, uncooked."
+        },
+        {
+          "name": "Pasta de Frambuesa Fresca Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h",
+          "servings": 4,
+          "imagePrompt": "Pink gluten-free raspberry pasta shapes, in a nest, on a pastel ceramic plate, sweet and tart."
+        }
+      ],
+      "imagePrompt": "A diverse collection of uncooked gluten-free gnocchi and special pasta shapes in various colors and textures, artfully arranged on rustic surfaces."
+    },
+    {
+      "n": 18,
+      "title": "Pan dulce navideño",
+      "description": "Celebra las fiestas con pan dulces navideños sin gluten, como panettone y stollen, llenos de frutos secos y especias.",
+      "recipes": [
+        {
+          "name": "Panettone Clásico Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "5h",
+          "servings": 12,
+          "imagePrompt": "Golden-domed gluten-free panettone, studded with candied fruits and raisins, on a festive platter, with a slice showing the fluffy crumb."
+        },
+        {
+          "name": "Stollen Navideño Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "4h",
+          "servings": 10,
+          "imagePrompt": "Gluten-free Christmas stollen, with a marzipan filling and dusted with powdered sugar, on a rustic wooden table, festive."
+        },
+        {
+          "name": "Pan de Pascua Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "4h 30min",
+          "servings": 10,
+          "imagePrompt": "Gluten-free Easter bread, braided with colorful eggs and glazed, on a white ceramic plate, celebratory."
+        },
+        {
+          "name": "Rosca de Reyes Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "4h 15min",
+          "servings": 12,
+          "imagePrompt": "Gluten-free King's Cake, decorated with fruits and sugar, on a festive cloth, with a hidden figurine, traditional."
+        },
+        {
+          "name": "Panettone de Chocolate Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "5h 15min",
+          "servings": 12,
+          "imagePrompt": "Dark gluten-free chocolate panettone, loaded with chocolate chips, on a dark marble surface, indulgent festive treat."
+        },
+        {
+          "name": "Stollen de Frutos Rojos y Almendras Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "4h 15min",
+          "servings": 10,
+          "imagePrompt": "Gluten-free red berry almond stollen, on a rustic wooden board, festive and fruity."
+        },
+        {
+          "name": "Pan de Muerto Clásico Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "4h",
+          "servings": 10,
+          "imagePrompt": "Traditional gluten-free Pan de Muerto, decorated with bone-shaped dough, on a festive altar setting, Day of the Dead."
+        },
+        {
+          "name": "Panettone de Limoncello Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "5h 30min",
+          "servings": 12,
+          "imagePrompt": "Bright gluten-free Limoncello panettone, with a citrus glaze, on a sunny yellow plate, festive and zesty."
+        },
+        {
+          "name": "Stollen de Frutas Confitadas y Pasas Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "4h 30min",
+          "servings": 10,
+          "imagePrompt": "Classic gluten-free candied fruit raisin stollen, on a rustic wooden table, packed with festive ingredients."
+        },
+        {
+          "name": "Panettone de Pistacho y Naranja Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "5h 15min",
+          "servings": 12,
+          "imagePrompt": "Elegant gluten-free pistachio orange panettone, on a light blue ceramic dish, sophisticated festive flavors."
+        },
+        {
+          "name": "Christstollen de Mazapán Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "4h 45min",
+          "servings": 10,
+          "imagePrompt": "Authentic gluten-free Christstollen with marzipan, on a festive red cloth, traditional German Christmas bread."
+        },
+        {
+          "name": "Panettone de Arándanos y Almendras Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "5h",
+          "servings": 12,
+          "imagePrompt": "Fruity gluten-free blueberry almond panettone, on a rustic wooden board, vibrant and nutty."
+        },
+        {
+          "name": "Stollen de Cerveza Negra Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "4h 30min",
+          "servings": 10,
+          "imagePrompt": "Rich gluten-free stout beer stollen, on a dark slate surface, deep and complex flavor."
+        },
+        {
+          "name": "Panettone de Chocolate Blanco y Frutos Secos Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "5h 30min",
+          "servings": 12,
+          "imagePrompt": "Sweet gluten-free white chocolate nut panettone, on a festive platter, luxurious and festive."
+        },
+        {
+          "name": "Hefekranz (Corona de Levadura) Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "4h",
+          "servings": 10,
+          "imagePrompt": "Gluten-free German yeast wreath (Hefekranz), decorated with festive elements, on a rustic wooden table."
+        },
+        {
+          "name": "Panettone de Café y Cardamomo Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "5h 15min",
+          "servings": 12,
+          "imagePrompt": "Aromatic gluten-free coffee cardamom panettone, on a dark marble surface, sophisticated festive flavors."
+        },
+        {
+          "name": "Stollen de Naranja Confitada y Especias Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "4h 15min",
+          "servings": 10,
+          "imagePrompt": "Classic gluten-free candied orange spice stollen, on a rustic wooden board, full of festive spices."
+        },
+        {
+          "name": "Pan Dulce de Canela y Nueces Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "4h",
+          "servings": 10,
+          "imagePrompt": "Comforting gluten-free cinnamon nut sweet bread, on a cozy kitchen counter, warm and inviting."
+        },
+        {
+          "name": "Panettone de Pera y Vino Tinto Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "5h 30min",
+          "servings": 12,
+          "imagePrompt": "Sophisticated gluten-free pear red wine panettone, on a dark slate surface, elegant festive flavor."
+        },
+        {
+          "name": "Christstollen de Almendras y Frutas Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "4h 30min",
+          "servings": 10,
+          "imagePrompt": "Gluten-free Christstollen with almonds and fruits, on a festive red cloth, traditional German delight."
+        },
+        {
+          "name": "Panettone de Coco y Piña Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "5h",
+          "servings": 12,
+          "imagePrompt": "Tropical gluten-free coconut pineapple panettone, on a bamboo mat, festive and exotic."
+        },
+        {
+          "name": "Stollen de Frutos Secos y Miel Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "4h 15min",
+          "servings": 10,
+          "imagePrompt": "Hearty gluten-free nut and honey stollen, on a rustic wooden board, natural sweetness and texture."
+        },
+        {
+          "name": "Pan Dulce de Frutos Rojos y Cítricos Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "4h 30min",
+          "servings": 10,
+          "imagePrompt": "Vibrant gluten-free mixed berry citrus sweet bread, on a light blue ceramic dish, festive and bright."
+        },
+        {
+          "name": "Panettone de Manzana y Canela Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "5h 15min",
+          "servings": 12,
+          "imagePrompt": "Comforting gluten-free apple cinnamon panettone, on a rustic wooden table, warm festive flavors."
+        },
+        {
+          "name": "Stollen de Chocolate Blanco y Arándanos Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "4h 30min",
+          "servings": 10,
+          "imagePrompt": "Sweet gluten-free white chocolate blueberry stollen, on a festive platter, delightful festive treat."
+        },
+        {
+          "name": "Panettone de Naranja y Cardamomo Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "5h",
+          "servings": 12,
+          "imagePrompt": "Aromatic gluten-free orange cardamom panettone, on a dark slate surface, sophisticated festive notes."
+        },
+        {
+          "name": "Pan de Pascua con Frutos Secos Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "4h",
+          "servings": 10,
+          "imagePrompt": "Gluten-free Easter bread with nuts, decorated festively, on a rustic wooden board, traditional celebration."
+        },
+        {
+          "name": "Stollen de Pera y Almendras Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "4h 15min",
+          "servings": 10,
+          "imagePrompt": "Elegant gluten-free pear almond stollen, on a pastel ceramic plate, sophisticated festive flavors."
+        },
+        {
+          "name": "Panettone de Pistacho y Arándanos Rojos Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "5h 15min",
+          "servings": 12,
+          "imagePrompt": "Vibrant gluten-free pistachio cranberry panettone, on a festive red cloth, festive and bright."
+        },
+        {
+          "name": "Rosca de Reyes con Frutas Cristalizadas Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "4h",
+          "servings": 12,
+          "imagePrompt": "Gluten-free King's Cake with candied fruits, on a festive setting, traditional Epiphany dessert."
+        }
+      ],
+      "imagePrompt": "A festive assortment of golden-brown gluten-free Christmas sweet breads like panettone and stollen, adorned with candied fruits, nuts, and powdered sugar."
+    },
+    {
+      "n": 19,
+      "title": "Bases, masas madre y mezclas",
+      "description": "Crea tus propias bases de pan, mezclas y panes con masa madre sin gluten, personalizando tus creaciones.",
+      "recipes": [
+        {
+          "name": "Masa Madre de Arroz Integral Activa Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "Indefinido",
+          "servings": 1,
+          "imagePrompt": "Active gluten-free brown rice sourdough starter, bubbly and alive, in a glass jar, close-up shot."
+        },
+        {
+          "name": "Mezcla Base para Pan Sin Gluten Casera",
+          "difficulty": "Fácil",
+          "time": "15min",
+          "servings": 1,
+          "imagePrompt": "A dry blend of gluten-free flours in a bowl, ready for baking, with ingredients like rice flour and psyllium husk visible."
+        },
+        {
+          "name": "Masa Madre de Trigo Sarraceno Activa Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "Indefinido",
+          "servings": 1,
+          "imagePrompt": "Earthy gluten-free buckwheat sourdough starter, in a glass container, showing its natural fermentation bubbles."
+        },
+        {
+          "name": "Base de Harina de Almendras para Repostería Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "10min",
+          "servings": 1,
+          "imagePrompt": "Finely ground gluten-free almond flour in a bowl, ready for baking cakes and cookies."
+        },
+        {
+          "name": "Masa Madre de Quinoa Activa Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "Indefinido",
+          "servings": 1,
+          "imagePrompt": "Nutty gluten-free quinoa sourdough starter, showing active fermentation, in a jar."
+        },
+        {
+          "name": "Mezcla para Galletas Sin Gluten Lista para Usar",
+          "difficulty": "Fácil",
+          "time": "10min",
+          "servings": 1,
+          "imagePrompt": "A pre-made gluten-free cookie mix in a resealable bag, with visible flour and sugar."
+        },
+        {
+          "name": "Masa Madre de Patata Activa Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "Indefinido",
+          "servings": 1,
+          "imagePrompt": "Soft gluten-free potato sourdough starter, in a glass jar, showing its creamy texture."
+        },
+        {
+          "name": "Base de Harina de Coco para Repostería Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "10min",
+          "servings": 1,
+          "imagePrompt": "Fine gluten-free coconut flour in a bowl, with a tropical hint, for baking low-carb treats."
+        },
+        {
+          "name": "Masa Madre de Maíz Activa Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "Indefinido",
+          "servings": 1,
+          "imagePrompt": "Golden gluten-free corn sourdough starter, showing active fermentation, in a glass container."
+        },
+        {
+          "name": "Mezcla para Muffins Sin Gluten Instantánea",
+          "difficulty": "Fácil",
+          "time": "10min",
+          "servings": 1,
+          "imagePrompt": "A convenient gluten-free muffin mix in a packet, with fruit pieces visible."
+        },
+        {
+          "name": "Masa Madre de Remolacha Activa Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "Indefinido",
+          "servings": 1,
+          "imagePrompt": "Vibrant pink gluten-free beet sourdough starter, in a jar, showing its unique color and activity."
+        },
+        {
+          "name": "Base de Harina de Arroz Integral para Todo Uso Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "10min",
+          "servings": 1,
+          "imagePrompt": "Nutritious gluten-free brown rice flour in a bowl, a staple for gluten-free baking."
+        },
+        {
+          "name": "Masa Madre de Zanahoria Activa Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "Indefinido",
+          "servings": 1,
+          "imagePrompt": "Orange gluten-free carrot sourdough starter, in a glass jar, showing its natural sweetness."
+        },
+        {
+          "name": "Mezcla para Pan Rápido Sin Gluten Casera",
+          "difficulty": "Fácil",
+          "time": "15min",
+          "servings": 1,
+          "imagePrompt": "A blend of gluten-free flours and leavening agents for quick bread, in a bowl."
+        },
+        {
+          "name": "Masa Madre de Espinaca Activa Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "Indefinido",
+          "servings": 1,
+          "imagePrompt": "Green gluten-free spinach sourdough starter, in a glass container, showing its vibrant color."
+        },
+        {
+          "name": "Base de Harina de Alforfón para Pan Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "10min",
+          "servings": 1,
+          "imagePrompt": "Earthy gluten-free buckwheat flour in a bowl, perfect for rustic breads."
+        },
+        {
+          "name": "Masa Madre de Puerro Activa Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "Indefinido",
+          "servings": 1,
+          "imagePrompt": "Pale green gluten-free leek sourdough starter, in a jar, showing its subtle aroma."
+        },
+        {
+          "name": "Mezcla para Pizza Sin Gluten Lista para Usar",
+          "difficulty": "Fácil",
+          "time": "10min",
+          "servings": 1,
+          "imagePrompt": "A pre-made gluten-free pizza crust mix in a bag, with dried herbs visible."
+        },
+        {
+          "name": "Masa Madre de Yogur Activa Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "Indefinido",
+          "servings": 1,
+          "imagePrompt": "Creamy gluten-free yogurt sourdough starter, in a glass jar, showing its tender texture."
+        },
+        {
+          "name": "Base de Harina de Cocosette para Repostería Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "10min",
+          "servings": 1,
+          "imagePrompt": "Light gluten-free coconut flour blend for baking, in a bowl."
+        },
+        {
+          "name": "Masa Madre de Coco Activa Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "Indefinido",
+          "servings": 1,
+          "imagePrompt": "Tropical gluten-free coconut sourdough starter, in a glass container, with a hint of coconut aroma."
+        },
+        {
+          "name": "Mezcla para Pan Dulce Sin Gluten Casera",
+          "difficulty": "Fácil",
+          "time": "15min",
+          "servings": 1,
+          "imagePrompt": "A blend of gluten-free flours, sugars, and dried fruits for sweet bread, in a bowl."
+        },
+        {
+          "name": "Masa Madre de Avena Activa Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "Indefinido",
+          "servings": 1,
+          "imagePrompt": "Wholesome gluten-free oat sourdough starter, in a jar, showing its rustic texture."
+        },
+        {
+          "name": "Base de Harina de Arroz Blanco para Repostería Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "10min",
+          "servings": 1,
+          "imagePrompt": "Classic gluten-free white rice flour in a bowl, a versatile baking ingredient."
+        },
+        {
+          "name": "Masa Madre de Tomate Seco Activa Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "Indefinido",
+          "servings": 1,
+          "imagePrompt": "Red gluten-free sun-dried tomato sourdough starter, in a glass jar, showing flecks of tomato."
+        },
+        {
+          "name": "Mezcla para Galletas de Chocolate Sin Gluten Lista para Usar",
+          "difficulty": "Fácil",
+          "time": "10min",
+          "servings": 1,
+          "imagePrompt": "A pre-made gluten-free chocolate cookie mix in a packet, with chocolate chips visible."
+        },
+        {
+          "name": "Masa Madre de Romero Activa Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "Indefinido",
+          "servings": 1,
+          "imagePrompt": "Aromatic gluten-free rosemary sourdough starter, in a glass container, with subtle herb aroma."
+        },
+        {
+          "name": "Base de Harina de Espelta para Pan Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "10min",
+          "servings": 1,
+          "imagePrompt": "Light gluten-free spelt flour in a bowl, for baking delicate breads."
+        },
+        {
+          "name": "Masa Madre de Pimiento Rojo Activa Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "Indefinido",
+          "servings": 1,
+          "imagePrompt": "Orange gluten-free red pepper sourdough starter, in a jar, showing its vibrant color."
+        },
+        {
+          "name": "Mezcla para Panqueques Sin Gluten Casera",
+          "difficulty": "Fácil",
+          "time": "15min",
+          "servings": 1,
+          "imagePrompt": "A blend of gluten-free flours and leavening agents for pancakes, in a bowl."
+        },
+        {
+          "name": "Masa Madre de Ajo Activa Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "Indefinido",
+          "servings": 1,
+          "imagePrompt": "Pale gluten-free garlic sourdough starter, in a glass jar, with a hint of garlic aroma."
+        },
+        {
+          "name": "Base de Harina de Maíz para Tortillas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "10min",
+          "servings": 1,
+          "imagePrompt": "Golden gluten-free corn flour in a bowl, for making tortillas and flatbreads."
+        }
+      ],
+      "imagePrompt": "A collection of gluten-free sourdough starters in jars, bags of flour mixes, and bowls of various gluten-free flours, representing the foundation of gluten-free baking."
+    },
+    {
+      "n": 20,
+      "title": "Panes del mundo: naan, tortillas, pita, etc.",
+      "description": "Viaja por el mundo con panes planos y redondos sin gluten: naan, tortillas, pitas y más, para experiencias culinarias globales.",
+      "recipes": [
+        {
+          "name": "Pan Naan Esponjoso Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 6,
+          "imagePrompt": "Soft, fluffy gluten-free naan bread, slightly charred from cooking, on a rustic wooden board, with a hint of yogurt."
+        },
+        {
+          "name": "Tortillas de Maíz Clásicas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "45min",
+          "servings": 10,
+          "imagePrompt": "Golden gluten-free corn tortillas, stacked on a plate, slightly pliable, ready for filling."
+        },
+        {
+          "name": "Pan Pita Esponjoso Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 6,
+          "imagePrompt": "Puffed gluten-free pita bread, with a visible pocket, on a rustic basket, warm and inviting."
+        },
+        {
+          "name": "Chapati Integral Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h",
+          "servings": 8,
+          "imagePrompt": "Thin, rustic gluten-free whole wheat chapati, on a linen cloth, with slight char marks."
+        },
+        {
+          "name": "Pan Naan de Ajo y Cilantro Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 6,
+          "imagePrompt": "Aromatic gluten-free garlic cilantro naan, on a dark slate surface, with fresh cilantro sprigs."
+        },
+        {
+          "name": "Tortillas de Harina de Arroz Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h",
+          "servings": 10,
+          "imagePrompt": "Soft gluten-free rice flour tortillas, stacked neatly, on a white ceramic plate, pliable and versatile."
+        },
+        {
+          "name": "Pan Pita Integral con Semillas Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 6,
+          "imagePrompt": "Hearty gluten-free whole wheat pita bread, studded with seeds, on a rustic wooden board, puffed and golden."
+        },
+        {
+          "name": "Roti Canai Especiado Sin Gluten",
+          "difficulty": "Avanzada",
+          "time": "2h",
+          "servings": 4,
+          "imagePrompt": "Flaky, layered gluten-free roti canai, on a banana leaf, with curry sauce on the side, Malaysian inspired."
+        },
+        {
+          "name": "Pan Naan de Cebolla Caramelizada Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 6,
+          "imagePrompt": "Sweet gluten-free caramelized onion naan, on a dark wooden table, soft and flavorful."
+        },
+        {
+          "name": "Tortillas de Maíz Morado Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h",
+          "servings": 10,
+          "imagePrompt": "Vibrant purple gluten-free corn tortillas, stacked on a plate, unique color and flavor."
+        },
+        {
+          "name": "Pan Pita de Ajo Asado Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 6,
+          "imagePrompt": "Aromatic gluten-free roasted garlic pita bread, on a white ceramic dish, with roasted garlic cloves."
+        },
+        {
+          "name": "Focaccia Cubana Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 8,
+          "imagePrompt": "Slightly sweet gluten-free Cuban focaccia, on a rustic wooden board, with a shiny crust."
+        },
+        {
+          "name": "Pan Naan de Queso Fundido Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 6,
+          "imagePrompt": "Cheesy gluten-free naan bread, with melted cheese visible, on a dark slate surface, gooey and delicious."
+        },
+        {
+          "name": "Tortillas de Maíz Amarillo Clásicas Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "45min",
+          "servings": 10,
+          "imagePrompt": "Classic yellow gluten-free corn tortillas, stacked neatly, on a white plate, soft and pliable."
+        },
+        {
+          "name": "Pan Pita de Romero y Aceite de Oliva Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 6,
+          "imagePrompt": "Fragrant gluten-free rosemary olive oil pita bread, on a rustic basket, with fresh rosemary sprigs."
+        },
+        {
+          "name": "Papadum Crujiente Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "30min",
+          "servings": 10,
+          "imagePrompt": "Thin, crispy gluten-free papadums, on a white plate, light and airy texture."
+        },
+        {
+          "name": "Pan Naan de Puerro y Sésamo Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 6,
+          "imagePrompt": "Savory gluten-free leek sesame naan, on a dark wooden table, subtle nutty flavor."
+        },
+        {
+          "name": "Tortillas de Papa y Romero Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h",
+          "servings": 10,
+          "imagePrompt": "Soft gluten-free potato rosemary tortillas, stacked on a plate, with visible herbs."
+        },
+        {
+          "name": "Pan Pita de Ajo Negro Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 6,
+          "imagePrompt": "Umami-rich gluten-free black garlic pita bread, on a rustic wooden board, sophisticated flavor."
+        },
+        {
+          "name": "Matzah Crujiente Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "30min",
+          "servings": 12,
+          "imagePrompt": "Thin, crispy gluten-free matzah crackers, on a white plate, simple and unleavened."
+        },
+        {
+          "name": "Pan Naan de Calabaza y Jengibre Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 6,
+          "imagePrompt": "Warm gluten-free pumpkin ginger naan, on a dark slate surface, autumnal and aromatic."
+        },
+        {
+          "name": "Tortillas de Arroz Blanco Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h",
+          "servings": 10,
+          "imagePrompt": "Light gluten-free white rice tortillas, stacked neatly, on a white ceramic plate, delicate texture."
+        },
+        {
+          "name": "Pan Pita Integral con Hierbas Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 6,
+          "imagePrompt": "Hearty gluten-free whole wheat herb pita bread, on a rustic basket, with visible dried herbs."
+        },
+        {
+          "name": "Lavash Crujiente Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "40min",
+          "servings": 8,
+          "imagePrompt": "Thin, crisp gluten-free lavash crackers, on a white plate, large and flat."
+        },
+        {
+          "name": "Pan Naan de Queso Feta y Espinacas Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 6,
+          "imagePrompt": "Savory gluten-free feta spinach naan, on a dark wooden table, flavorful and satisfying."
+        },
+        {
+          "name": "Tortillas de Maíz Azul Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h",
+          "servings": 10,
+          "imagePrompt": "Deep blue gluten-free corn tortillas, stacked on a plate, visually striking and unique."
+        },
+        {
+          "name": "Pan Pita de Puerro Asado Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 6,
+          "imagePrompt": "Sweet gluten-free roasted leek pita bread, on a rustic wooden board, with soft leek pieces."
+        },
+        {
+          "name": "Arepas Venezolanas Clásicas Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h",
+          "servings": 8,
+          "imagePrompt": "Golden gluten-free arepas, slightly puffed, on a white plate, ready to be filled."
+        },
+        {
+          "name": "Pan Naan de Tomate Seco y Albahaca Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 6,
+          "imagePrompt": "Vibrant gluten-free sun-dried tomato basil naan, on a terracotta tile, Mediterranean flavors."
+        },
+        {
+          "name": "Tortillas de Maíz Rojo Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h",
+          "servings": 10,
+          "imagePrompt": "Red gluten-free corn tortillas, stacked neatly, on a dark slate surface, earthy flavor."
+        },
+        {
+          "name": "Pan Pita de Aceitunas Negras Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 6,
+          "imagePrompt": "Savory gluten-free black olive pita bread, on a rustic basket, with visible olive pieces."
+        },
+        {
+          "name": "Pan de Tigre (Tiger Bread) Sin Gluten",
+          "difficulty": "Media",
+          "time": "2h",
+          "servings": 8,
+          "imagePrompt": "Gluten-free tiger bread, with a distinctive cracked crust pattern, on a wooden board, visually striking."
+        },
+        {
+          "name": "Pan Naan de Chocolate Negro Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 30min",
+          "servings": 6,
+          "imagePrompt": "Decadent gluten-free dark chocolate naan, on a dark marble surface, unusually sweet and rich."
+        },
+        {
+          "name": "Tortillas de Camarones Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h",
+          "servings": 10,
+          "imagePrompt": "Delicate gluten-free shrimp tortillas, stacked neatly, on a white plate, seafood inspired."
+        },
+        {
+          "name": "Pan Pita Dulce de Canela Sin Gluten",
+          "difficulty": "Media",
+          "time": "1h 45min",
+          "servings": 6,
+          "imagePrompt": "Sweet gluten-free cinnamon pita bread, on a pastel ceramic dish, a festive treat."
+        },
+        {
+          "name": "Piadina Italiana Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "1h",
+          "servings": 4,
+          "imagePrompt": "Thin, round gluten-free piadina, on a rustic wooden board, ready for filling, Italian flatbread."
+        }
+      ],
+      "imagePrompt": "A vibrant and diverse collection of gluten-free flatbreads and round breads from around the world, including naan, tortillas, and pitas, artfully arranged."
+    }
+  ]
+}

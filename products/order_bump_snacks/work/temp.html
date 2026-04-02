@@ -1,0 +1,2045 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>건강 스낵 가이드</title>
+  <style>
+/* ======================================================= */
+/* TEMA FITNESS PREMIUM - 12 WEEK WORKOUT (LANDSCAPE)      */
+/* ======================================================= */
+
+/* Importar fuentes de Google */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:ital,wght@0,700;0,900;1,900&display=swap');
+
+@page {
+  size: A4 landscape;
+  margin: 18mm 22mm; /* Márgenes amplios para respirar */
+}
+
+:root {
+  --bg: #ffffff;
+  --ink: #0F172A;        /* Negro carbón premium */
+  --muted: #64748B;      /* Gris técnico */
+  --accent: #FF4F00;     /* Naranja Neón Deportivo */
+  --accent-soft: rgba(255, 79, 0, 0.08);
+  --line: #E2E8F0;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--ink);
+  background-color: var(--bg);
+}
+
+.book {
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+/* ======================================================= */
+/* PORTADA (COVER)                                         */
+/* ======================================================= */
+h1.cover-title {
+  font-family: "Montserrat", sans-serif;
+  font-size: 72px;
+  font-weight: 900;
+  text-align: center;
+  text-transform: uppercase;
+  color: var(--ink);
+  letter-spacing: -0.03em;
+  line-height: 1;
+  margin: 18vh 0 10px 0;
+  border-bottom: none; /* Quita la raya de los h1 normales */
+  padding-bottom: 0;
+}
+
+/* La palabra "2026" o parte del título en color acento (si aplica) */
+h1.cover-title::after {
+  content: "";
+  display: block;
+  width: 120px;
+  height: 8px;
+  background-color: var(--accent);
+  margin: 25px auto 0 auto;
+}
+
+h2.cover-subtitle {
+  font-family: "Montserrat", sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  text-align: center;
+  color: var(--accent);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-top: 0;
+  background: none; /* Quita el fondo negro de los h2 normales */
+  transform: none;  /* Quita la inclinación de los h2 normales */
+  padding: 0;
+  display: block;
+}
+
+p.cover-author {
+  text-align: center;
+  font-family: "Montserrat", sans-serif;
+  font-size: 16px;
+  color: var(--muted);
+  margin-top: 40px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ======================================================= */
+/* UTILIDADES                                              */
+/* ======================================================= */
+.pagebreak {
+  break-before: page;
+  page-break-before: always;
+  clear: both; /* Vital para limpiar las imágenes flotantes */
+}
+
+/* ======================================================= */
+/* TÍTULOS DE CONTENIDO                                    */
+/* ======================================================= */
+
+/* H1: Título de la Semana */
+h1 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 48px;
+  font-weight: 900;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin: 0 0 30px 0;
+  padding-bottom: 15px;
+  border-bottom: 4px solid var(--ink);
+  letter-spacing: -0.02em;
+}
+
+/* H2: Título de los Días (Ej. DÍA 1: PECHO Y TRÍCEPS) */
+h2 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  background-color: var(--ink);
+  color: #ffffff;
+  display: inline-block;
+  padding: 8px 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin: 40px 0 25px 0;
+  transform: skewX(-10deg); /* Toque de velocidad/deporte */
+}
+
+/* Enderezar el texto dentro de la caja inclinada */
+h2::before {
+  content: '';
+  display: inline-block;
+}
+
+/* H3: Nombre del Ejercicio */
+h3 {
+  clear: both; /* Asegura que el siguiente ejercicio baje si la imagen anterior es muy alta */
+  font-family: "Montserrat", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--accent);
+  text-transform: uppercase;
+  margin: 30px 0 15px 0;
+  display: flex;
+  align-items: center;
+}
+
+/* Pequeño cuadrado decorativo antes del nombre del ejercicio */
+h3::before {
+  content: "";
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  background-color: var(--accent);
+  margin-right: 12px;
+}
+
+/* ======================================================= */
+/* LAYOUT DE EJERCICIOS (IMAGEN IZQ, TEXTO DER)            */
+/* ======================================================= */
+
+/* Magia para que la imagen se quede a la izquierda y el texto fluya */
+p > img[src*="images/"] {
+  float: left;
+  width: 240px;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 16px;
+  margin: 0 30px 20px 0;
+  border: 1px solid var(--line);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+  background-color: #FAFAFA;
+}
+
+/* ======================================================= */
+/* LISTAS Y TEXTO (Series, Repeticiones, Tips)             */
+/* ======================================================= */
+
+ul, ol {
+  margin: 0 0 20px 0;
+  padding: 0 0 0 24px;
+  list-style: none;
+}
+
+/* Solo empujar listas cuando están justo después de una imagen flotante */
+p > img[src*="images/"] + ul,
+p > img[src*="images/"] + ol {
+  margin-left: 270px;
+  padding-left: 0;
+}
+
+/* Si hay texto normal (como la descripción del ejercicio) */
+p {
+  margin-bottom: 12px;
+}
+
+/* Viñetas personalizadas para las series/reps */
+ul li {
+  margin-bottom: 10px;
+  padding-left: 25px;
+  position: relative;
+  font-size: 15px;
+  color: var(--ink);
+}
+
+ul li::before {
+  content: "⚡"; /* Icono de energía */
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 14px;
+}
+
+/* Resaltar números (Series/Reps) automáticamente si van en negrita */
+strong {
+  font-weight: 600;
+  color: var(--ink);
+  background-color: var(--accent-soft);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+/* ======================================================= */
+/* BLOQUES DE NOTAS / TIPS DE ENTRENADOR                   */
+/* ======================================================= */
+blockquote {
+  clear: both; /* Limpia por si la imagen de arriba es larga */
+  background: var(--bg);
+  border: 2px solid var(--line);
+  border-left: 6px solid var(--accent);
+  padding: 18px 24px;
+  margin: 30px 0;
+  font-style: normal;
+  font-weight: 600;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+}
+
+blockquote p {
+  margin: 0;
+}
+
+/* ======================================================= */
+/* ESTILOS PARA TABLAS (RUTINAS Y NUTRICIÓN)               */
+/* ======================================================= */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 30px 0;
+  font-size: 14px;
+  text-align: left;
+  border-radius: 8px;
+  overflow: hidden; /* Esencial para que las esquinas redondeadas funcionen */
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.04); /* Sombra elegante */
+}
+
+/* El encabezado de la tabla (Headers) */
+table thead tr {
+  background-color: var(--ink); /* Negro carbón */
+  color: #ffffff;
+  text-transform: uppercase;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+/* Espaciado interno de las celdas */
+table th, 
+table td {
+  padding: 14px 18px;
+}
+
+/* Filas del cuerpo */
+table tbody tr {
+  border-bottom: 1px solid var(--line);
+  background-color: var(--bg);
+}
+
+/* Efecto cebra (filas alternas en gris súper claro) para no perderse leyendo */
+table tbody tr:nth-of-type(even) {
+  background-color: #F8FAFC; 
+}
+
+/* Borde naranja de acento al final de la tabla para cerrarla con fuerza */
+table tbody tr:last-of-type {
+  border-bottom: 3px solid var(--accent);
+}
+
+/* Resaltar la primera columna (el nombre del ejercicio) */
+table tbody td:first-child {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* ======================================================= */
+/* ÍNDICE (TOC)                                            */
+/* ======================================================= */
+.toc {
+  padding: 10px 0;
+}
+
+.toc h1 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 48px;
+  font-weight: 900;
+  text-transform: uppercase;
+  color: var(--ink);
+  border-bottom: 4px solid var(--ink);
+  padding-bottom: 15px;
+  margin-bottom: 30px;
+  letter-spacing: -0.02em;
+}
+
+.toc-list {
+  margin-top: 20px;
+}
+
+.toc-item {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+}
+
+/* Línea de puntos entre título y número */
+.toc-item::after {
+  content: "";
+  flex: 1;
+  border-bottom: 2px dotted var(--line);
+  margin: 0 14px;
+  order: 2;
+}
+
+.toc-item a {
+  font-family: "Montserrat", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  order: 1;
+}
+
+.toc-item a:hover {
+  color: var(--accent);
+}
+
+/* Barra naranja de acento al primer ítem del índice */
+.toc-item:first-child {
+  border-top: 3px solid var(--accent);
+  padding-top: 20px;
+}
+</style>
+</head>
+<body>
+
+<div class="book">
+  <h1 id="sec_1_" class="cover-title">건강 스낵 가이드</h1>
+<h2 id="sec_2_100" class="cover-subtitle">결과를 방해하지 않으면서 에너지를 유지하는 100가지 빠른 스낵</h2>
+<p class="cover-author"><strong>Kim Min-su</strong></p>
+
+<div class="pagebreak"></div>
+
+  <div class="toc">
+    <h1>목차</h1>
+    <div class="toc-list">
+      
+          <div class="toc-item">
+            <a href="#sec_3_part_i_why_the_right_snacks_change_everything">PART I: WHY THE RIGHT SNACKS CHANGE EVERYTHING</a>
+          </div>
+        
+          <div class="toc-item">
+            <a href="#sec_8_ii_4">파트 II: 완벽한 간식 4가지 카테고리</a>
+          </div>
+        
+          <div class="toc-item">
+            <a href="#sec_13_iii">파트 III: 나만의 주간 간식 플랜</a>
+          </div>
+        
+          <div class="toc-item">
+            <a href="#sec_17_iv">파트 IV: 빠른 참조 가이드</a>
+          </div>
+        
+    </div>
+  </div>
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_3_part_i_why_the_right_snacks_change_everything">PART I: WHY THE RIGHT SNACKS CHANGE EVERYTHING</h1>
+<h2 id="sec_4_the_impact_of_incorrect_snacking">The impact of incorrect snacking</h2>
+<p>The path to a stronger, more defined body is not only built with training, but, crucially, with what you eat between meals. A poorly chosen &quot;snack&quot; is the silent saboteur of your goals. Imagine this: you&#39;ve just given your all in a home HIIT training session, burning about 400 calories. However, minutes later, you reach for some processed cookies or a handful of potato chips. You will have easily consumed 250-300 &quot;empty&quot; calories, rich in refined sugars and trans fats, that do not nourish you and leave you hungrier.</p>
+<p><strong>Concrete data and real-life examples:</strong></p>
+<ul>
+<li><strong>Fat loss sabotage:</strong> Snacks high in sugar quickly raise your blood glucose, causing a massive insulin release. This hormone, in addition to storing glucose, blocks fat burning and promotes its accumulation, especially in the abdominal area. A single 100g pack of cookies can contain 25-30g of sugar, equivalent to 5-6 teaspoons, which your body processes as quick energy and, if not used, stores.</li>
+<li><strong>Sports performance plummets:</strong> Feeling an energy slump in the mid-afternoon, even after a good breakfast? It&#39;s probably due to a morning snack loaded with simple carbohydrates. The energy &quot;high&quot; is ephemeral, followed by a sharp drop (the famous &quot;sugar crash&quot;) that leaves you fatigued, unfocused, and less inclined to train. Think of the athlete who opts for a sugary soda post-workout instead of a natural electrolyte drink with some protein: their recovery will be slow and their next session will be affected.</li>
+<li><strong>Increased cravings and vicious cycle:</strong> Ultra-processed snacks, designed to be hyper-palatable, activate the brain&#39;s reward centers. This creates dependence and constant cravings. Studies show that people who regularly consume these types of foods have more difficulty controlling their appetite and tend to eat more overall, creating a vicious cycle of sugar spikes, energy drops, and the need for more food.</li>
+</ul>
+<p>Your body is a high-performance engine that needs quality fuel. Choosing the wrong snack is like putting low-quality gasoline in a sports car. It might run for a while, but performance, efficiency, and durability will be seriously compromised.</p>
+<h2 id="sec_5_the_science_of_hunger_between_meals">The science of hunger between meals</h2>
+<p>Hunger between meals is not a whim; it&#39;s a complex biological signal from your body. Understanding it empowers you to choose wisely.</p>
+<h3>Blood Glucose</h3>
+<p>Your blood glucose, or blood sugar, is the main energy source for your cells. When you eat, carbohydrates break down into glucose, raising your levels. The pancreas releases insulin for your cells to absorb that glucose. If your levels drop too low (hypoglycemia), your brain, which needs a constant supply of glucose, sends urgent hunger signals. If your snack is a handful of candies, glucose will spike and then drop sharply, causing more hunger shortly after. A balanced snack, with fiber, protein, and healthy fats, releases glucose gradually and sustainedly.</p>
+<h3>Satiety</h3>
+<p>Satiety is that feeling of fullness and satisfaction that stops you from eating more. It doesn&#39;t just depend on the amount of food, but on its composition. Protein and fiber are the satiety champions. Proteins take longer to digest and stimulate the release of hormones like peptide YY (PYY) and cholecystokinin (CCK), which tell your brain you&#39;re full. Fiber adds bulk to your stomach and slows digestion, prolonging the feeling of fullness. A snack rich in fiber (like fruits and vegetables) and protein (like Greek yogurt or nuts) will keep you full longer than, for example, a pastry.</p>
+<h3>Cortisol</h3>
+<p>Cortisol is the &quot;stress hormone.&quot; If you are chronically stressed (due to work, lack of sleep, excessive training without adequate recovery), your cortisol levels can rise. High cortisol can increase appetite, especially for foods rich in sugars and fats, as an evolutionary &quot;fight or flight&quot; mechanism that prepares the body to expend a lot of energy. In these situations, the body can mistake the need for energy due to stress for real hunger, leading you to snack without true physiological need.</p>
+<h3>Why the body asks for snacks and when to listen to it</h3>
+<p>Your body asks for snacks for several reasons:</p>
+<ol>
+<li><strong>Low glucose levels:</strong> This is a genuine signal that you need energy.</li>
+<li><strong>Lack of nutrients in main meals:</strong> If your meals are not complete, your body will look for what&#39;s missing.</li>
+<li><strong>Emotional hunger/stress:</strong> Boredom, sadness, or stress can trigger the desire to eat. Here, the body is not asking for energy, but for comfort.</li>
+<li><strong>Dehydration:</strong> We sometimes confuse thirst with hunger. Drinking water is crucial.</li>
+<li><strong>Intense training:</strong> After physical exertion, your muscles need to replenish glycogen and repair fibers.</li>
+</ol>
+<p><strong>When to listen?</strong> Listen to your body. If the hunger is real (stomach sensation, lack of energy, difficulty concentrating) and you don&#39;t plan to eat for another 2-3 hours, it&#39;s time for a snack. If it&#39;s emotional or you just ate, reconsider.</p>
+<h2 id="sec_6_the_5_most_common_mistakes">The 5 most common mistakes</h2>
+<h3>1. Not planning</h3>
+<ul>
+<li><strong>The mistake:</strong> Opening the fridge or pantry &quot;to see what&#39;s there&quot; when hunger strikes. This almost always leads to choosing the quickest and least healthy option (processed foods, sweets, etc.) on impulse.</li>
+<li><strong>The solution:</strong> Dedicate 10 minutes on Sunday to plan your snacks for the week. Have pre-prepared or easy-to-grab options on hand: washed fruit, yogurts, a measured handful of nuts. Improvisation is the enemy of good nutrition.</li>
+</ul>
+<h3>2. Confusing thirst with hunger</h3>
+<ul>
+<li><strong>The mistake:</strong> Feeling a slight sensation of &quot;emptiness&quot; or craving and assuming it&#39;s hunger, when in reality your body is asking for water.</li>
+<li><strong>The solution:</strong> Before eating a snack, drink a large glass of water (or unsweetened herbal tea). Wait 15-20 minutes. If the &quot;hunger&quot; persists, then it&#39;s likely real. Stay hydrated throughout the day.</li>
+</ul>
+<h3>3. Choosing snacks without protein or fiber</h3>
+<ul>
+<li><strong>The mistake:</strong> Opting for snacks that are only simple carbohydrates (crackers, white bread, packaged juices, sweets). These provide a quick energy boost but leave you hungry shortly after.</li>
+<li><strong>The solution:</strong> Make sure each snack contains at least one source of protein and/or fiber. Protein and fiber are key for satiety and for keeping glucose levels stable. Examples: apple with peanut butter, Greek yogurt with berries, hard-boiled egg.</li>
+</ul>
+<h3>4. Eating snacks directly from the package/bag</h3>
+<ul>
+<li><strong>The mistake:</strong> Sitting down with a whole bag of chips, cookies, or nuts and eating uncontrollably, losing track of the quantity. Portion sizes on packages are often misleading or too large for a snack.</li>
+<li><strong>The solution:</strong> Serve your snack on a plate or in a bowl and put the package away. Measure portions if necessary (e.g., 1 handful of nuts, 20-30g). This helps you be mindful of what you&#39;re eating and avoid caloric excess.</li>
+</ul>
+<h3>5. Snacking out of boredom or stress</h3>
+<ul>
+<li><strong>The mistake:</strong> Using food as a mechanism to deal with negative emotions or simply to fill time when you have nothing to do.</li>
+<li><strong>The solution:</strong> Identify the real reason. If it&#39;s not physical hunger, find a non-food alternative: take a walk, read, make a call, drink tea, meditate. Training your mind to differentiate real hunger from emotional hunger is a muscle that strengthens with practice.</li>
+</ul>
+<h2 id="sec_7_when_and_how_to_take_your_snack_break">When and how to take your snack break</h2>
+<p>Optimizing your snacks isn&#39;t just about choosing what to eat, but when and how to integrate them into your routine to maximize your energy and recovery.</p>
+<h3>Timetable guide: when to eat between meals according to your training</h3>
+<p>The ideal time for your snack depends on your training schedule and your main meals.</p>
+<table>
+<thead>
+<tr>
+<th align="left">Training Schedule</th>
+<th align="left">Snack Time</th>
+<th align="left">Snack Choice (Examples)</th>
+<th align="left">Key Benefit</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>Early morning</strong> (before breakfast)</td>
+<td align="left"><strong>Pre-workout</strong> (30-60 min before)</td>
+<td align="left">Quick-digesting carbohydrate (half banana, dates, rice cake)</td>
+<td align="left">Quick energy to start without heaviness.</td>
+</tr>
+<tr>
+<td align="left"><strong>Mid-morning</strong> (e.g., 10:00-11:00)</td>
+<td align="left"><strong>Post-workout</strong> (30-60 min after)</td>
+<td align="left">Protein + Carbohydrate (Greek yogurt with fruit, protein shake with milk, hard-boiled eggs)</td>
+<td align="left">Muscle recovery and glycogen replenishment.</td>
+</tr>
+<tr>
+<td align="left"><strong>Midday/Early afternoon</strong> (e.g., 14:00-15:00)</td>
+<td align="left"><strong>Mid-afternoon</strong> (2-3 hours after lunch)</td>
+<td align="left">Protein + Healthy Fat + Fiber (handful of almonds, cottage cheese with cucumber, avocado with salt)</td>
+<td align="left">Prolonged satiety until dinner, stabilizes sugar.</td>
+</tr>
+<tr>
+<td align="left"><strong>Late afternoon/Evening</strong> (e.g., 17:00-19:00)</td>
+<td align="left"><strong>Pre-workout</strong> (30-60 min before)</td>
+<td align="left">Light carbohydrate + some protein (apple with nut butter, rice cakes with turkey)</td>
+<td align="left">Energy supply without nighttime indigestion.</td>
+</tr>
+<tr>
+<td align="left"><strong>Anytime</strong> (If your last meal was &gt;3-4h ago)</td>
+<td align="left"><strong>Emergency / Gap</strong></td>
+<td align="left">Balanced option (fruit, nuts, yogurt)</td>
+<td align="left">Avoid extreme hunger that leads to bad decisions.</td>
+</tr>
+</tbody></table>
+<p><strong>Important:</strong> Always adjust these guidelines to your individual sensations and the intensity of your training. Not every day requires the same snack.</p>
+<h3>Body signals indicating you need a snack</h3>
+<p>Learning to interpret your body&#39;s signals is fundamental for conscious and effective snacking.</p>
+<ul>
+<li><strong>Stomach rumbles or a feeling of emptiness:</strong> The most obvious sign. Your stomach starts to &quot;roar&quot; or you feel a slight contraction.</li>
+<li><strong>Loss of energy and fatigue:</strong> You feel sluggish, unmotivated, and concentration decreases. This is especially common in the mid-afternoon.</li>
+<li><strong>Bad mood or irritability (&quot;hanger&quot;):</strong> When your blood glucose drops, your brain can react with mood swings. Being &quot;cranky&quot; or overly irritable can be a sign that you need fuel.</li>
+<li><strong>Difficulty concentrating:</strong> Your brain needs glucose to function optimally. If you&#39;re struggling to maintain focus, a snack can help.</li>
+<li><strong>Mild headache:</strong> Sometimes, a drop in glucose levels can manifest as a dull headache.</li>
+<li><strong>Specific cravings (non-emotional):</strong> If you suddenly have an intense desire for a food that is not due to an emotional trigger (boredom, stress), it may be your body asking for nutrients.</li>
+</ul>
+<p><strong>Remember:</strong> Always differentiate physical hunger from emotional hunger. Physical hunger appears gradually, is felt in the stomach, and is satisfied by any nutritious food. Emotional hunger is usually sudden, felt in the mouth or mind, and craves a very specific food (usually sweet or ultra-processed), and often isn&#39;t fully satisfied. Listen to your body, but also to your mind!</p>
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_8_ii_4">파트 II: 완벽한 간식 4가지 카테고리</h1>
+<h2 id="sec_9_">⚡ 빠른 에너지 간식</h2>
+<p>운동 전이나 아침 중간에 에너지가 필요할 때. 이 간식들은 즉각적인 에너지를 제공하고 소화가 잘 되며, 부담 없이 최고의 성과를 낼 수 있도록 준비시켜 줍니다.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>간식 이름</th>
+<th>재료</th>
+<th>준비 방법</th>
+<th>단백질</th>
+<th>탄수화물</th>
+<th>지방</th>
+<th>칼로리</th>
+<th>시간</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>중간 크기 바나나</td>
+<td>바나나 1개</td>
+<td>껍질을 벗기고 먹기</td>
+<td>1g</td>
+<td>27g</td>
+<td>0g</td>
+<td>105</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>2</td>
+<td>땅콩버터와 사과</td>
+<td>사과 1개, 천연 땅콩버터 1큰술</td>
+<td>사과를 썰어 땅콩버터 바르기</td>
+<td>2g</td>
+<td>25g</td>
+<td>8g</td>
+<td>190</td>
+<td>2분</td>
+</tr>
+<tr>
+<td>3</td>
+<td>잼을 바른 통밀 토스트</td>
+<td>통밀빵 1조각 (30g), 라이트 잼 1큰술</td>
+<td>빵을 굽고 잼 바르기</td>
+<td>3g</td>
+<td>28g</td>
+<td>1g</td>
+<td>130</td>
+<td>3분</td>
+</tr>
+<tr>
+<td>4</td>
+<td>간단한 과일 스무디</td>
+<td>바나나 1개, 물/식물성 우유 100ml</td>
+<td>믹서에 갈기</td>
+<td>2g</td>
+<td>30g</td>
+<td>1g</td>
+<td>130</td>
+<td>3분</td>
+</tr>
+<tr>
+<td>5</td>
+<td>꿀을 바른 라이스 케이크</td>
+<td>라이스 케이크 2개, 꿀 1큰술</td>
+<td>꿀 바르기</td>
+<td>1g</td>
+<td>25g</td>
+<td>0g</td>
+<td>100</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>6</td>
+<td>대추야자</td>
+<td>메드줄 대추야자 3개</td>
+<td>먹기</td>
+<td>1g</td>
+<td>48g</td>
+<td>0g</td>
+<td>180</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>7</td>
+<td>건포도 한 줌</td>
+<td>건포도 1/4컵 (40g)</td>
+<td>먹기</td>
+<td>1g</td>
+<td>30g</td>
+<td>0g</td>
+<td>110</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>8</td>
+<td>아보카도를 곁들인 라이스 케이크</td>
+<td>라이스 케이크 2개, 아보카도 1/4개</td>
+<td>아보카도 으깨서 바르기</td>
+<td>2g</td>
+<td>20g</td>
+<td>5g</td>
+<td>130</td>
+<td>2분</td>
+</tr>
+<tr>
+<td>9</td>
+<td>큰 오렌지</td>
+<td>오렌지 1개</td>
+<td>껍질을 벗기고 먹기</td>
+<td>1g</td>
+<td>19g</td>
+<td>0g</td>
+<td>80</td>
+<td>2분</td>
+</tr>
+<tr>
+<td>10</td>
+<td>포도</td>
+<td>포도 1컵 (150g)</td>
+<td>씻어서 먹기</td>
+<td>1g</td>
+<td>27g</td>
+<td>0g</td>
+<td>100</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>11</td>
+<td>통곡물 시리얼 바</td>
+<td>통곡물 시리얼 바 1개 (30g, 예: 귀리, 무설탕)</td>
+<td>포장 뜯어 먹기</td>
+<td>3g</td>
+<td>25g</td>
+<td>5g</td>
+<td>160</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>12</td>
+<td>무설탕 사과 소스</td>
+<td>사과 소스 1컵 (200g)</td>
+<td>먹기</td>
+<td>0g</td>
+<td>25g</td>
+<td>0g</td>
+<td>100</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>13</td>
+<td>작은 삶은 감자</td>
+<td>작은 감자 1개 (100g)</td>
+<td>미리 삶아 데우거나 차갑게 먹기</td>
+<td>2g</td>
+<td>20g</td>
+<td>0g</td>
+<td>80</td>
+<td>15분</td>
+</tr>
+<tr>
+<td>14</td>
+<td>프레첼</td>
+<td>프레첼 한 줌 (30g)</td>
+<td>먹기</td>
+<td>3g</td>
+<td>23g</td>
+<td>1g</td>
+<td>110</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>15</td>
+<td>천연 오렌지 주스</td>
+<td>오렌지 주스 1잔 (150ml)</td>
+<td>짜서 따르기</td>
+<td>1g</td>
+<td>18g</td>
+<td>0g</td>
+<td>70</td>
+<td>2분</td>
+</tr>
+<tr>
+<td>16</td>
+<td>라이트 과일 젤리</td>
+<td>설탕 없는 젤리 1컵에 과일 조각</td>
+<td>미리 준비해서 담기</td>
+<td>2g</td>
+<td>10g</td>
+<td>0g</td>
+<td>50</td>
+<td>5분</td>
+</tr>
+<tr>
+<td>17</td>
+<td>망고 조각</td>
+<td>중간 크기 망고 1/2개</td>
+<td>썰어서 먹기</td>
+<td>1g</td>
+<td>25g</td>
+<td>0g</td>
+<td>100</td>
+<td>3분</td>
+</tr>
+<tr>
+<td>18</td>
+<td>신선한 파인애플</td>
+<td>파인애플 조각 1컵</td>
+<td>썰어서 먹기</td>
+<td>1g</td>
+<td>22g</td>
+<td>0g</td>
+<td>80</td>
+<td>3분</td>
+</tr>
+<tr>
+<td>19</td>
+<td>시리얼을 곁들인 저지방 요거트</td>
+<td>저지방 요거트 100g, 귀리 시리얼 2큰술</td>
+<td>섞기</td>
+<td>6g</td>
+<td>20g</td>
+<td>1g</td>
+<td>120</td>
+<td>2분</td>
+</tr>
+<tr>
+<td>20</td>
+<td>깍둑썰기한 수박</td>
+<td>수박 1컵</td>
+<td>썰어서 먹기</td>
+<td>1g</td>
+<td>12g</td>
+<td>0g</td>
+<td>50</td>
+<td>2분</td>
+</tr>
+<tr>
+<td>21</td>
+<td>시나몬 라이스 크림</td>
+<td>라이스 크림 30g, 물, 시나몬</td>
+<td>뜨거운 물에 섞고 시나몬 넣기</td>
+<td>2g</td>
+<td>25g</td>
+<td>0g</td>
+<td>110</td>
+<td>2분</td>
+</tr>
+<tr>
+<td>22</td>
+<td>토마토를 곁들인 호밀빵</td>
+<td>호밀빵 1조각 (30g), 토마토 1/2개</td>
+<td>토마토 썰어 빵 위에 올리기</td>
+<td>3g</td>
+<td>20g</td>
+<td>1g</td>
+<td>100</td>
+<td>3분</td>
+</tr>
+<tr>
+<td>23</td>
+<td>찐 고구마</td>
+<td>작은 고구마 1개 (80g)</td>
+<td>미리 쪄서 데우거나 차갑게 먹기</td>
+<td>1g</td>
+<td>18g</td>
+<td>0g</td>
+<td>75</td>
+<td>15분</td>
+</tr>
+<tr>
+<td>24</td>
+<td>작은 통밀 머핀</td>
+<td>작은 통밀 머핀 1개 (40g, 저당)</td>
+<td>먹기</td>
+<td>4g</td>
+<td>30g</td>
+<td>5g</td>
+<td>180</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>25</td>
+<td>홈메이드 과일 콤포트</td>
+<td>콤포트 1/2컵 (사과, 배), 무설탕</td>
+<td>미리 준비해서 담기</td>
+<td>1g</td>
+<td>20g</td>
+<td>0g</td>
+<td>80</td>
+<td>5분</td>
+</tr>
+</tbody></table>
+<h2 id="sec_10_">💪 단백질 간식</h2>
+<p>운동 후 근육 회복과 성장에 단백질이 필요합니다. 이 간식들은 빠른 회복을 돕고 포만감을 오래 유지시켜 주는 완벽한 동반자입니다.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>간식 이름</th>
+<th>재료</th>
+<th>준비 방법</th>
+<th>단백질</th>
+<th>탄수화물</th>
+<th>지방</th>
+<th>칼로리</th>
+<th>시간</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>플레인 그릭 요거트</td>
+<td>플레인 저지방 그릭 요거트 150g</td>
+<td>담아서 먹기</td>
+<td>15g</td>
+<td>6g</td>
+<td>0g</td>
+<td>90</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>2</td>
+<td>코티지 치즈</td>
+<td>저지방 코티지 치즈 100g</td>
+<td>담아서 먹기</td>
+<td>11g</td>
+<td>3g</td>
+<td>1g</td>
+<td>70</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>3</td>
+<td>유청 단백질 쉐이크</td>
+<td>유청 단백질 1스쿱, 물/식물성 우유 200ml</td>
+<td>쉐이커에 섞기</td>
+<td>25g</td>
+<td>5g</td>
+<td>2g</td>
+<td>130</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>4</td>
+<td>삶은 계란</td>
+<td>큰 계란 2개</td>
+<td>미리 삶아 껍질 벗기고 먹기</td>
+<td>13g</td>
+<td>1g</td>
+<td>10g</td>
+<td>160</td>
+<td>7분</td>
+</tr>
+<tr>
+<td>5</td>
+<td>칠면조 가슴살 슬라이스</td>
+<td>칠면조 가슴살 75g</td>
+<td>먹기</td>
+<td>18g</td>
+<td>1g</td>
+<td>1g</td>
+<td>90</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>6</td>
+<td>삶은 에다마메</td>
+<td>에다마메 1컵 (150g, 꼬투리 또는 알맹이)</td>
+<td>삶거나 전자레인지에 데워 소금 약간 첨가</td>
+<td>17g</td>
+<td>14g</td>
+<td>8g</td>
+<td>190</td>
+<td>5분</td>
+</tr>
+<tr>
+<td>7</td>
+<td>물에 담긴 참치 통조림</td>
+<td>작은 참치 통조림 1개 (80g 무게)</td>
+<td>물기 빼고 먹기</td>
+<td>20g</td>
+<td>0g</td>
+<td>1g</td>
+<td>90</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>8</td>
+<td>견과류와 씨앗류</td>
+<td>아몬드/호두/호박씨 30g</td>
+<td>먹기</td>
+<td>6g</td>
+<td>6g</td>
+<td>15g</td>
+<td>180</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>9</td>
+<td>크루디테와 함께 먹는 후무스</td>
+<td>후무스 3큰술, 당근/오이 스틱</td>
+<td>후무스와 채소 함께 담기</td>
+<td>6g</td>
+<td>15g</td>
+<td>8g</td>
+<td>150</td>
+<td>2분</td>
+</tr>
+<tr>
+<td>10</td>
+<td>휘핑 크림 치즈</td>
+<td>플레인 저지방 휘핑 크림 치즈 150g</td>
+<td>담아서 먹기</td>
+<td>18g</td>
+<td>6g</td>
+<td>0g</td>
+<td>100</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>11</td>
+<td>구운 병아리콩</td>
+<td>삶은 병아리콩 1/2컵 (100g), 향신료</td>
+<td>팬/오븐에 굽기</td>
+<td>8g</td>
+<td>25g</td>
+<td>3g</td>
+<td>160</td>
+<td>10분</td>
+</tr>
+<tr>
+<td>12</td>
+<td>상업용 단백질 바</td>
+<td>단백질 바 1개 (예: 50g, 저당)</td>
+<td>포장 뜯어 먹기</td>
+<td>20g</td>
+<td>20g</td>
+<td>5g</td>
+<td>200</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>13</td>
+<td>양념한 단단한 두부</td>
+<td>단단한 두부 100g, 간장</td>
+<td>두부 썰어 짧게 양념한 후 먹기</td>
+<td>8g</td>
+<td>2g</td>
+<td>5g</td>
+<td>80</td>
+<td>5분</td>
+</tr>
+<tr>
+<td>14</td>
+<td>저지방 우유</td>
+<td>저지방 우유 250ml</td>
+<td>따라 마시기</td>
+<td>8g</td>
+<td>12g</td>
+<td>0g</td>
+<td>80</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>15</td>
+<td>플레인 케피어</td>
+<td>플레인 케피어 200ml</td>
+<td>따라 마시기</td>
+<td>7g</td>
+<td>8g</td>
+<td>2g</td>
+<td>90</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>16</td>
+<td>찢은 닭 가슴살</td>
+<td>익힌 닭 가슴살 75g</td>
+<td>찢어서 먹기</td>
+<td>23g</td>
+<td>0g</td>
+<td>2g</td>
+<td>120</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>17</td>
+<td>프랑스식 오믈렛 (계란 1개)</td>
+<td>계란 1개, 소금 약간</td>
+<td>풀어서 팬에 굽기</td>
+<td>6g</td>
+<td>0g</td>
+<td>5g</td>
+<td>80</td>
+<td>3분</td>
+</tr>
+<tr>
+<td>18</td>
+<td>치아 씨드 요거트</td>
+<td>플레인 요거트 100g, 치아 씨드 1큰술</td>
+<td>섞고 5분간 그대로 두기</td>
+<td>8g</td>
+<td>10g</td>
+<td>5g</td>
+<td>120</td>
+<td>5분</td>
+</tr>
+<tr>
+<td>19</td>
+<td>훈제 연어</td>
+<td>훈제 연어 50g</td>
+<td>먹기</td>
+<td>10g</td>
+<td>0g</td>
+<td>7g</td>
+<td>100</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>20</td>
+<td>신선한 염소 치즈</td>
+<td>저지방 신선한 염소 치즈 50g</td>
+<td>먹기</td>
+<td>8g</td>
+<td>1g</td>
+<td>4g</td>
+<td>70</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>21</td>
+<td>렌틸 수프</td>
+<td>작은 수프 1볼 (200ml)</td>
+<td>데우기</td>
+<td>10g</td>
+<td>20g</td>
+<td>2g</td>
+<td>140</td>
+<td>3분</td>
+</tr>
+<tr>
+<td>22</td>
+<td>셀러리에 곁들인 땅콩버터</td>
+<td>셀러리 줄기 2개, 천연 땅콩버터 2큰술</td>
+<td>셀러리에 땅콩버터 바르기</td>
+<td>8g</td>
+<td>10g</td>
+<td>15g</td>
+<td>200</td>
+<td>2분</td>
+</tr>
+<tr>
+<td>23</td>
+<td>대두 단백질 (TVP)</td>
+<td>대두 단백질 50g (수화됨), 향신료</td>
+<td>수화 후 짧게 볶기</td>
+<td>15g</td>
+<td>5g</td>
+<td>1g</td>
+<td>90</td>
+<td>5분</td>
+</tr>
+<tr>
+<td>24</td>
+<td>코코아 단백질 쉐이크</td>
+<td>초코맛 단백질 1스쿱, 식물성 우유 200ml</td>
+<td>쉐이커에 섞기</td>
+<td>25g</td>
+<td>10g</td>
+<td>3g</td>
+<td>160</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>25</td>
+<td>치즈 판넬라</td>
+<td>저지방 판넬라/신선 치즈 50g</td>
+<td>썰어서 먹기</td>
+<td>10g</td>
+<td>1g</td>
+<td>3g</td>
+<td>70</td>
+<td>1분</td>
+</tr>
+</tbody></table>
+<h2 id="sec_11_">🥗 배고픔 방지 간식</h2>
+<p>식사 사이에 배고픔을 느낄 때, 칼로리 추가 없이 허기를 달래줄 가벼운 것을 찾고 있다면 이 간식들이 해결책입니다. 섬유질과 부피가 높아 갈망을 조절하고 목표 달성을 돕습니다.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>간식 이름</th>
+<th>재료</th>
+<th>준비 방법</th>
+<th>단백질</th>
+<th>탄수화물</th>
+<th>지방</th>
+<th>칼로리</th>
+<th>시간</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>오이 슬라이스</td>
+<td>중간 크기 오이 1개</td>
+<td>썰어서 먹기</td>
+<td>1g</td>
+<td>5g</td>
+<td>0g</td>
+<td>20</td>
+<td>2분</td>
+</tr>
+<tr>
+<td>2</td>
+<td>베이비 당근</td>
+<td>베이비 당근 1컵</td>
+<td>씻어서 먹기</td>
+<td>1g</td>
+<td>10g</td>
+<td>0g</td>
+<td>40</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>3</td>
+<td>셀러리 줄기</td>
+<td>셀러리 줄기 2-3개</td>
+<td>씻어서 먹기</td>
+<td>1g</td>
+<td>5g</td>
+<td>0g</td>
+<td>15</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>4</td>
+<td>방울 토마토</td>
+<td>방울 토마토 1컵</td>
+<td>씻어서 먹기</td>
+<td>1g</td>
+<td>5g</td>
+<td>0g</td>
+<td>25</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>5</td>
+<td>피망 스틱</td>
+<td>중간 크기 피망 1개</td>
+<td>썰어서 먹기</td>
+<td>1g</td>
+<td>8g</td>
+<td>0g</td>
+<td>30</td>
+<td>2분</td>
+</tr>
+<tr>
+<td>6</td>
+<td>따뜻한 채소 육수</td>
+<td>저나트륨 채소 육수 1컵</td>
+<td>데우기</td>
+<td>1g</td>
+<td>5g</td>
+<td>0g</td>
+<td>30</td>
+<td>3분</td>
+</tr>
+<tr>
+<td>7</td>
+<td>라이트 젤리</td>
+<td>설탕 없는 젤리 1컵</td>
+<td>미리 준비해서 담기</td>
+<td>2g</td>
+<td>0g</td>
+<td>0g</td>
+<td>10</td>
+<td>5분</td>
+</tr>
+<tr>
+<td>8</td>
+<td>딸기</td>
+<td>딸기 1컵 (150g)</td>
+<td>씻어서 먹기</td>
+<td>1g</td>
+<td>12g</td>
+<td>0g</td>
+<td>50</td>
+<td>2분</td>
+</tr>
+<tr>
+<td>9</td>
+<td>깍둑썰기한 수박</td>
+<td>수박 1컵</td>
+<td>썰어서 먹기</td>
+<td>1g</td>
+<td>12g</td>
+<td>0g</td>
+<td>50</td>
+<td>2분</td>
+</tr>
+<tr>
+<td>10</td>
+<td>작은 사과</td>
+<td>작은 사과 1개</td>
+<td>씻어서 먹기</td>
+<td>0g</td>
+<td>15g</td>
+<td>0g</td>
+<td>60</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>11</td>
+<td>탄산수와 레몬</td>
+<td>탄산수 250ml, 레몬 슬라이스</td>
+<td>따르기</td>
+<td>0g</td>
+<td>0g</td>
+<td>0g</td>
+<td>0</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>12</td>
+<td>허브차 (무설탕)</td>
+<td>차 1컵 (캐모마일, 민트 등)</td>
+<td>준비하기</td>
+<td>0g</td>
+<td>0g</td>
+<td>0g</td>
+<td>0</td>
+<td>3분</td>
+</tr>
+<tr>
+<td>13</td>
+<td>생 버섯</td>
+<td>버섯 1컵</td>
+<td>씻어서 먹기</td>
+<td>2g</td>
+<td>3g</td>
+<td>0g</td>
+<td>20</td>
+<td>2분</td>
+</tr>
+<tr>
+<td>14</td>
+<td>피클</td>
+<td>오이 피클 3-4개</td>
+<td>먹기</td>
+<td>1g</td>
+<td>3g</td>
+<td>0g</td>
+<td>15</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>15</td>
+<td>알파파 새싹</td>
+<td>알파파 새싹 1/2컵</td>
+<td>담아서 먹기</td>
+<td>1g</td>
+<td>2g</td>
+<td>0g</td>
+<td>10</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>16</td>
+<td>찐 아스파라거스</td>
+<td>아스파라거스 1컵</td>
+<td>찌기</td>
+<td>3g</td>
+<td>5g</td>
+<td>0g</td>
+<td>25</td>
+<td>5분</td>
+</tr>
+<tr>
+<td>17</td>
+<td>기름/소금 없는 팝콘</td>
+<td>팝콘 1컵 (공기 튀김)</td>
+<td>뜨거운 공기 튀김기 사용</td>
+<td>2g</td>
+<td>10g</td>
+<td>0g</td>
+<td>40</td>
+<td>3분</td>
+</tr>
+<tr>
+<td>18</td>
+<td>생 아기 시금치</td>
+<td>아기 시금치 1컵</td>
+<td>씻어서 먹기</td>
+<td>1g</td>
+<td>2g</td>
+<td>0g</td>
+<td>10</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>19</td>
+<td>무</td>
+<td>무 5-6개</td>
+<td>씻어 썰어 먹기</td>
+<td>1g</td>
+<td>2g</td>
+<td>0g</td>
+<td>10</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>20</td>
+<td>멜론 조각</td>
+<td>멜론 1컵</td>
+<td>썰어서 먹기</td>
+<td>1g</td>
+<td>10g</td>
+<td>0g</td>
+<td>40</td>
+<td>2분</td>
+</tr>
+<tr>
+<td>21</td>
+<td>천연 토마토 주스</td>
+<td>토마토 주스 1잔 (150ml)</td>
+<td>따르기</td>
+<td>2g</td>
+<td>8g</td>
+<td>0g</td>
+<td>40</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>22</td>
+<td>구운 김</td>
+<td>구운 김 작은 봉지 (5g)</td>
+<td>포장 뜯어 먹기</td>
+<td>1g</td>
+<td>2g</td>
+<td>0g</td>
+<td>20</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>23</td>
+<td>찐 브로콜리</td>
+<td>브로콜리 1컵</td>
+<td>찌기</td>
+<td>3g</td>
+<td>6g</td>
+<td>0g</td>
+<td>30</td>
+<td>5분</td>
+</tr>
+<tr>
+<td>24</td>
+<td>생 호박 슬라이스</td>
+<td>호박 1/2개</td>
+<td>썰어서 먹기</td>
+<td>1g</td>
+<td>4g</td>
+<td>0g</td>
+<td>20</td>
+<td>2분</td>
+</tr>
+<tr>
+<td>25</td>
+<td>블랙 커피 또는 식물성 우유를 넣은 커피</td>
+<td>커피 1잔, 설탕 없는 식물성 우유 50ml</td>
+<td>준비하기</td>
+<td>1g</td>
+<td>1g</td>
+<td>1g</td>
+<td>20</td>
+<td>3분</td>
+</tr>
+</tbody></table>
+<h2 id="sec_12_">🧠 밤 간식</h2>
+<p>잠자기 전에 먹는다고 해서 수면이나 운동 성과를 망칠 필요는 없습니다. 이 간식들은 가볍고 소화가 잘 되어 숙면과 최적의 회복을 돕습니다.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>간식 이름</th>
+<th>재료</th>
+<th>준비 방법</th>
+<th>단백질</th>
+<th>탄수화물</th>
+<th>지방</th>
+<th>칼로리</th>
+<th>시간</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>따뜻한 저지방 우유</td>
+<td>저지방 우유 150ml</td>
+<td>데우기</td>
+<td>5g</td>
+<td>7g</td>
+<td>0g</td>
+<td>60</td>
+<td>2분</td>
+</tr>
+<tr>
+<td>2</td>
+<td>플레인 저지방 요거트</td>
+<td>플레인 저지방 요거트 100g</td>
+<td>담아서 먹기</td>
+<td>5g</td>
+<td>6g</td>
+<td>0g</td>
+<td>50</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>3</td>
+<td>신선한 체리</td>
+<td>체리 1/2컵 (75g)</td>
+<td>씻어서 먹기</td>
+<td>1g</td>
+<td>10g</td>
+<td>0g</td>
+<td>40</td>
+<td>2분</td>
+</tr>
+<tr>
+<td>4</td>
+<td>작은 바나나</td>
+<td>작은 바나나 1개</td>
+<td>껍질을 벗기고 먹기</td>
+<td>1g</td>
+<td>20g</td>
+<td>0g</td>
+<td>80</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>5</td>
+<td>캐모마일 차</td>
+<td>캐모마일 차 1컵</td>
+<td>준비하기</td>
+<td>0g</td>
+<td>0g</td>
+<td>0g</td>
+<td>0</td>
+<td>3분</td>
+</tr>
+<tr>
+<td>6</td>
+<td>물로 익힌 오트밀</td>
+<td>오트밀 30g, 물 150ml</td>
+<td>전자레인지/냄비에 익히기</td>
+<td>4g</td>
+<td>20g</td>
+<td>2g</td>
+<td>110</td>
+<td>3분</td>
+</tr>
+<tr>
+<td>7</td>
+<td>저지방 코티지 치즈</td>
+<td>저지방 코티지 치즈 50g</td>
+<td>담아서 먹기</td>
+<td>6g</td>
+<td>2g</td>
+<td>0g</td>
+<td>40</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>8</td>
+<td>천연 아몬드</td>
+<td>아몬드 7-8개 (10g)</td>
+<td>먹기</td>
+<td>3g</td>
+<td>3g</td>
+<td>7g</td>
+<td>90</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>9</td>
+<td>칠면조 슬라이스</td>
+<td>칠면조 가슴살 30g</td>
+<td>먹기</td>
+<td>7g</td>
+<td>0g</td>
+<td>0g</td>
+<td>35</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>10</td>
+<td>키위</td>
+<td>키위 1개</td>
+<td>껍질 벗기고 먹기</td>
+<td>1g</td>
+<td>10g</td>
+<td>0g</td>
+<td>60</td>
+<td>2분</td>
+</tr>
+<tr>
+<td>11</td>
+<td>보리차</td>
+<td>보리차 1컵</td>
+<td>준비하기</td>
+<td>0g</td>
+<td>0g</td>
+<td>0g</td>
+<td>0</td>
+<td>3분</td>
+</tr>
+<tr>
+<td>12</td>
+<td>삶은 계란</td>
+<td>삶은 계란 1개</td>
+<td>미리 삶아 껍질 벗기고 먹기</td>
+<td>6g</td>
+<td>0g</td>
+<td>5g</td>
+<td>70</td>
+<td>7분</td>
+</tr>
+<tr>
+<td>13</td>
+<td>호박씨</td>
+<td>호박씨 1큰술 (10g)</td>
+<td>먹기</td>
+<td>3g</td>
+<td>1g</td>
+<td>4g</td>
+<td>50</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>14</td>
+<td>시나몬을 곁들인 식물성 우유 쉐이크</td>
+<td>설탕 없는 아몬드 우유 150ml, 시나몬 약간</td>
+<td>섞기</td>
+<td>1g</td>
+<td>2g</td>
+<td>1g</td>
+<td>30</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>15</td>
+<td>통곡물 라이스 케이크</td>
+<td>통곡물 라이스 케이크 1개</td>
+<td>먹기</td>
+<td>1g</td>
+<td>8g</td>
+<td>0g</td>
+<td>35</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>16</td>
+<td>다크 초콜릿 (&gt;70%) 1조각</td>
+<td>초콜릿 1조각 (10g)</td>
+<td>먹기</td>
+<td>1g</td>
+<td>5g</td>
+<td>4g</td>
+<td>60</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>17</td>
+<td>작은 통밀 토스트</td>
+<td>통밀빵 1/2조각 (15g, 토핑 없음)</td>
+<td>굽고 먹기</td>
+<td>2g</td>
+<td>10g</td>
+<td>0g</td>
+<td>50</td>
+<td>2분</td>
+</tr>
+<tr>
+<td>18</td>
+<td>구운 사과</td>
+<td>작은 구운 사과 1개 (무설탕)</td>
+<td>미리 굽고 먹기</td>
+<td>0g</td>
+<td>15g</td>
+<td>0g</td>
+<td>60</td>
+<td>15분</td>
+</tr>
+<tr>
+<td>19</td>
+<td>저지방 신선 치즈</td>
+<td>저지방 신선 치즈 30g</td>
+<td>썰어서 먹기</td>
+<td>5g</td>
+<td>1g</td>
+<td>1g</td>
+<td>40</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>20</td>
+<td>팝콘 (기름/소금 없음)</td>
+<td>팝콘 1컵 (공기 튀김)</td>
+<td>뜨거운 공기 튀김기 사용</td>
+<td>2g</td>
+<td>10g</td>
+<td>0g</td>
+<td>40</td>
+<td>3분</td>
+</tr>
+<tr>
+<td>21</td>
+<td>라이트 코코넛 밀크 (무설탕)</td>
+<td>라이트 코코넛 밀크 100ml</td>
+<td>따라 마시기</td>
+<td>0g</td>
+<td>1g</td>
+<td>2g</td>
+<td>30</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>22</td>
+<td>오이 슬라이스</td>
+<td>오이 1/2개</td>
+<td>썰어서 먹기</td>
+<td>1g</td>
+<td>3g</td>
+<td>0g</td>
+<td>15</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>23</td>
+<td>불가리안 요거트</td>
+<td>불가리안 요거트 100g</td>
+<td>담아서 먹기</td>
+<td>4g</td>
+<td>5g</td>
+<td>2g</td>
+<td>60</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>24</td>
+<td>대추야자 (1개)</td>
+<td>메드줄 대추야자 1개</td>
+<td>먹기</td>
+<td>0g</td>
+<td>16g</td>
+<td>0g</td>
+<td>60</td>
+<td>1분</td>
+</tr>
+<tr>
+<td>25</td>
+<td>아몬드 버터 (1작은술)</td>
+<td>천연 아몬드 버터 1작은술</td>
+<td>먹기</td>
+<td>2g</td>
+<td>2g</td>
+<td>5g</td>
+<td>60</td>
+<td>1분</td>
+</tr>
+</tbody></table>
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_13_iii">파트 III: 나만의 주간 간식 플랜</h1>
+<h2 id="sec_14_">주간 표</h2>
+<table>
+<thead>
+<tr>
+<th>요일</th>
+<th>오전 간식</th>
+<th>오후 간식</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>월요일</td>
+<td>플레인 그릭 요거트와 베리류, 아몬드 한 줌.</td>
+<td>사과 슬라이스에 천연 땅콩버터 2 테이블스푼.</td>
+</tr>
+<tr>
+<td>화요일</td>
+<td>통밀 토스트에 아보카도 반 개, 칠리 파우더 약간.</td>
+<td>삶거나 찐 에다마메 한 줌.</td>
+</tr>
+<tr>
+<td>수요일</td>
+<td>에너지 스무디: 단백질 파우더, 바나나 1개, 시금치 한 줌, 식물성 우유.</td>
+<td>베이비 당근에 홈메이드 또는 구매한 후무스 3 테이블스푼.</td>
+</tr>
+<tr>
+<td>목요일</td>
+<td>코티지 치즈에 신선한 파인애플 조각과 치아씨드.</td>
+<td>통밀 라이스 크래커 2개에 홈메이드 참치 페이스트 (참치, 그릭 요거트, 피클).</td>
+</tr>
+<tr>
+<td>금요일</td>
+<td>호두 한 줌과 메디율 대추야자 1개.</td>
+<td>슬라이스 오이와 0% 지방 생치즈, 신선한 허브.</td>
+</tr>
+<tr>
+<td>토요일</td>
+<td>플레인 요거트 볼, 설탕 무첨가 홈메이드 그래놀라, 견과류 한 줌.</td>
+<td>삶은 계란 1개와 올리브 5-6개.</td>
+</tr>
+<tr>
+<td>일요일</td>
+<td>치아 푸딩 (전날 밤 식물성 우유와 신선한 과일로 준비).</td>
+<td>작은 통밀 팬케이크 2개 (밀프랩으로 준비)에 아몬드 크림.</td>
+</tr>
+</tbody></table>
+<h2 id="sec_15_">일요일 밀프랩 전략</h2>
+<p>시간을 최적화하는 것이 꾸준함을 유지하는 열쇠입니다. 일요일에 45분을 할애하여 대부분의 간식을 미리 준비하면 한 주를 더 적은 스트레스와 더 건강하게 보낼 수 있습니다.</p>
+<h3>45분 안에 간식 준비하기</h3>
+<ol>
+<li><strong>삶은 계란 준비:</strong> 계란 6-8개를 삶으세요. 삶는 동안 다른 작업을 할 수 있습니다. 다 삶아지면 식힌 후 껍질째 보관하세요. (12분)</li>
+<li><strong>채소 씻고 자르기:</strong> 당근, 오이, 피망을 씻으세요. 당근은 스틱 모양으로 썰거나 베이비 당근을 사용하고, 오이는 슬라이스합니다. 신선한 파인애플을 사용한다면 큐브 모양으로 썰 수 있습니다. (10분)</li>
+<li><strong>후무스 또는 페이스트 준비:</strong> 홈메이드 후무스를 만든다면 빠르게 믹서에 갈아주세요. 참치 페이스트를 선택했다면, 물기를 뺀 참치와 그릭 요거트, 다진 피클, 양념을 섞으세요. (8분)</li>
+<li><strong>치아 푸딩 만들기:</strong> 밀폐 용기에 치아씨드와 식물성 우유를 섞고 냉장고에 두세요. 몇 시간 후 또는 다음 날이면 준비될 것입니다. (3분)</li>
+<li><strong>견과류 및 씨앗 소분:</strong> 아몬드, 호두, 치아씨드를 작은 재사용 가능한 봉투나 개별 용기에 나누세요. (5분)</li>
+<li><strong>오트밀 팬케이크 준비:</strong> 오트밀, 계란, 약간의 식물성 우유를 섞으세요. 팬에 작은 팬케이크를 만들어 식힌 후 밀폐 용기에 보관하세요. (7분)</li>
+<li><strong>스무디용 재료 준비:</strong> 스무디를 만들 경우, 시금치와 바나나 (껍질 벗기고 썬 것)를 개별 냉동 봉투에 소분할 수 있습니다. 이렇게 하면 사용할 때 단백질 파우더와 식물성 우유만 추가하면 됩니다. (냉동 과일을 사용하면 더욱 빠릅니다.)</li>
+</ol>
+<h3>냉장고 용기 및 정리</h3>
+<ul>
+<li><strong>유리 밀폐 용기:</strong> 썬 채소, 후무스, 페이스트, 치아 푸딩, 오트밀 팬케이크에 이상적입니다. 재사용 가능하며 신선도를 유지합니다.</li>
+<li><strong>재사용 가능한 실리콘 백:</strong> 견과류, 씨앗 또는 에다마메를 소분하기에 완벽합니다.</li>
+<li><strong>작은 병:</strong> 휴대할 땅콩버터 또는 아몬드 크림, 또는 요거트 소량에 사용합니다.</li>
+<li><strong>정리:</strong><ul>
+<li><strong>냉장고 상단 구역:</strong> 바로 먹을 간식 또는 눈에 잘 띄게 보관해야 하는 것 (요거트, 신선한 과일).</li>
+<li><strong>중간 선반:</strong> 썬 채소, 후무스, 페이스트, 삶은 계란이 담긴 용기.</li>
+<li><strong>냉장고 문:</strong> 식물성 음료.</li>
+</ul>
+</li>
+</ul>
+<h3>며칠 동안 보관 가능한 간식 vs. 바로 만들어 먹어야 하는 간식</h3>
+<ul>
+<li><strong>잘 보관됨 (냉장고에서 3-5일):</strong><ul>
+<li>삶은 계란 (껍질째).</li>
+<li>썬 생채소 (당근, 오이, 피망, 셀러리) - 밀폐 용기에 보관, 더 아삭하게 보관하려면 바닥에 물을 약간 담아두세요.</li>
+<li>홈메이드 또는 구매한 후무스.</li>
+<li>참치 페이스트.</li>
+<li>치아 푸딩.</li>
+<li>견과류 및 씨앗 (시원하고 어두운 곳 또는 냉장고에서 보관하여 오래 보관).</li>
+<li>오트밀 팬케이크.</li>
+</ul>
+</li>
+<li><strong>신선하게 또는 즉석에서 만드는 것이 좋음:</strong><ul>
+<li>아보카도 (썰면 빨리 산화됨).</li>
+<li>사과 (먹기 직전에 썰거나 산화를 막기 위해 레몬즙을 뿌리세요).</li>
+<li>스무디 (영양소가 더 신선하고 분리되는 것을 방지).</li>
+<li>요거트 및 생치즈 (먹을 때 포장을 여세요).</li>
+</ul>
+</li>
+</ul>
+<h2 id="sec_16_">주간 쇼핑 목록</h2>
+<table>
+<thead>
+<tr>
+<th>섹션</th>
+<th>품목</th>
+<th>수량</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>과일 및 채소</strong></td>
+<td>사과</td>
+<td>4-5개</td>
+</tr>
+<tr>
+<td></td>
+<td>바나나</td>
+<td>3-4개</td>
+</tr>
+<tr>
+<td></td>
+<td>베리류 (신선 또는 냉동)</td>
+<td>1-2 팩/봉지</td>
+</tr>
+<tr>
+<td></td>
+<td>아보카도</td>
+<td>2개</td>
+</tr>
+<tr>
+<td></td>
+<td>베이비 당근</td>
+<td>1 큰 봉지</td>
+</tr>
+<tr>
+<td></td>
+<td>오이</td>
+<td>1-2개</td>
+</tr>
+<tr>
+<td></td>
+<td>파인애플 (신선 또는 설탕 무첨가 통조림)</td>
+<td>1개 또는 1캔</td>
+</tr>
+<tr>
+<td></td>
+<td>신선한 시금치</td>
+<td>1 큰 봉지</td>
+</tr>
+<tr>
+<td></td>
+<td>메디율 대추야자</td>
+<td>1 팩</td>
+</tr>
+<tr>
+<td></td>
+<td>에다마메 (냉동)</td>
+<td>1 봉지</td>
+</tr>
+<tr>
+<td><strong>유제품 및 냉장 식품</strong></td>
+<td>플레인 그릭 요거트 무설탕</td>
+<td>1kg (큰 통)</td>
+</tr>
+<tr>
+<td></td>
+<td>코티지 치즈</td>
+<td>1 팩</td>
+</tr>
+<tr>
+<td></td>
+<td>0% 지방 생치즈</td>
+<td>1 팩</td>
+</tr>
+<tr>
+<td></td>
+<td>계란 (M/L)</td>
+<td>1 다스</td>
+</tr>
+<tr>
+<td></td>
+<td>식물성 우유 (아몬드, 귀리, 두유)</td>
+<td>1 리터</td>
+</tr>
+<tr>
+<td></td>
+<td>후무스</td>
+<td>1 팩 (홈메이드 안 할 경우)</td>
+</tr>
+<tr>
+<td><strong>식료품</strong></td>
+<td>오트 플레이크</td>
+<td>1 큰 팩</td>
+</tr>
+<tr>
+<td></td>
+<td>치아씨드</td>
+<td>1 팩</td>
+</tr>
+<tr>
+<td></td>
+<td>천연 아몬드</td>
+<td>1 봉지 (200-250g)</td>
+</tr>
+<tr>
+<td></td>
+<td>천연 호두</td>
+<td>1 봉지 (200-250g)</td>
+</tr>
+<tr>
+<td></td>
+<td>천연 땅콩버터 (100% 땅콩)</td>
+<td>1 병</td>
+</tr>
+<tr>
+<td></td>
+<td>천연 아몬드 버터</td>
+<td>1 병</td>
+</tr>
+<tr>
+<td></td>
+<td>통조림 참치 (플레인 또는 올리브 오일)</td>
+<td>2-3 캔</td>
+</tr>
+<tr>
+<td></td>
+<td>통밀빵 (토스트용)</td>
+<td>1 덩어리 또는 슬라이스 팩</td>
+</tr>
+<tr>
+<td></td>
+<td>통밀 라이스 크래커</td>
+<td>1 팩</td>
+</tr>
+<tr>
+<td></td>
+<td>단백질 파우더 (무향 또는 바닐라)</td>
+<td>필요에 따라 (사용 시)</td>
+</tr>
+<tr>
+<td></td>
+<td>올리브</td>
+<td>1 작은 병</td>
+</tr>
+<tr>
+<td></td>
+<td>향신료 (칠리 파우더, 말린 허브)</td>
+<td>기호에 따라</td>
+</tr>
+</tbody></table>
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_17_iv">파트 IV: 빠른 참조 가이드</h1>
+<h2 id="sec_18_10">바로 구매 가능한 상위 10가지 간식</h2>
+<p>집에서 하는 운동에 완벽하게 적합한, 슈퍼마켓 어디에서나 찾을 수 있는 실용적이고 영양가 있는 옵션을 소개합니다.</p>
+<table>
+<thead>
+<tr>
+<th>간식</th>
+<th>브랜드/종류</th>
+<th>대략적인 매크로 (1회 제공량당)</th>
+<th>좋은 선택인 이유</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>플레인 그릭 요거트 (무설탕)</td>
+<td>Fage Total 0%, Oikos Triple Zero, 또는 PB 브랜드</td>
+<td>150g: 단백질: 15-18g, 탄수화물: 5-8g, 지방: 0-5g</td>
+<td>근육 회복을 위한 훌륭한 단백질 공급원이며 포만감을 주고 활용도가 높습니다.</td>
+</tr>
+<tr>
+<td>플레인 우유 케피어 (무설탕)</td>
+<td>Kéfir Pastoret, 좋아하는 브랜드의 케피어</td>
+<td>200ml: 단백질: 6-8g, 탄수화물: 8-10g, 지방: 2-4g</td>
+<td>요거트와 비슷하지만 장 건강을 위한 프로바이오틱스가 추가되었습니다. 상쾌합니다.</td>
+</tr>
+<tr>
+<td>천연 견과류 (무염, 무가공)</td>
+<td>아몬드, 호두, 캐슈넛 (벌크 또는 포장)</td>
+<td>30g: 단백질: 5-7g, 탄수화물: 5-8g, 지방: 15-20g</td>
+<td>필수적인 건강 지방, 섬유질, 단백질. 지속적인 에너지를 공급합니다. 섭취량을 조절하세요.</td>
+</tr>
+<tr>
+<td>단백질 바 (저당)</td>
+<td>Quest Bar, Barebells, 또는 유사 제품 (&gt;15g 단백질, &lt;5g 설탕)</td>
+<td>1 바: 단백질: 15-20g, 탄수화물: 15-25g, 지방: 5-10g</td>
+<td>휴대하기 매우 편리하고 단백질 함량이 높으며 운동 후 또는 포만감을 주는 간식으로 이상적입니다.</td>
+</tr>
+<tr>
+<td>코티지 치즈</td>
+<td>Larsa, Casa Vella, El Pastoret 또는 지역 브랜드</td>
+<td>150g: 단백질: 18-20g, 탄수화물: 4-6g, 지방: 2-5g</td>
+<td>천천히 방출되는 단백질인 카세인이 풍부합니다. 취침 전 또는 장시간 포만감을 유지하는 데 완벽합니다.</td>
+</tr>
+<tr>
+<td>익힌 에다마메 (껍질 포함 또는 미포함)</td>
+<td>냉동 또는 냉장 (Hacendado, Bonduelle)</td>
+<td>100g (껍질 제거): 단백질: 11g, 탄수화물: 9g, 지방: 5g</td>
+<td>완전 식물성 단백질, 섬유질 및 미량 영양소. 신선하고 즐겁게 먹을 수 있는 옵션입니다.</td>
+</tr>
+<tr>
+<td>물에 담근 참치 또는 정어리 통조림</td>
+<td>Calvo, Ortiz, 또는 좋아하는 브랜드 (이지 오픈)</td>
+<td>80g (물기 제거): 단백질: 20g, 탄수화물: 0g, 지방: 1-5g</td>
+<td>살코기 단백질과 오메가-3 (정어리)의 훌륭한 공급원입니다. 빠르고 영양가 있으며 냉장이 필요하지 않습니다.</td>
+</tr>
+<tr>
+<td>쌀/옥수수 팬케이크와 천연 땅콩버터</td>
+<td>무염/무설탕 팬케이크와 100% 땅콩버터</td>
+<td>팬케이크 2장 + 땅콩버터 15g: 단백질: 6-8g, 탄수화물: 20-25g, 지방: 8-10g</td>
+<td>빠른 에너지 공급을 위한 탄수화물과 포만감을 위한 지방/단백질. 좋은 균형입니다.</td>
+</tr>
+<tr>
+<td>삶은 달걀 (미리 껍질 깐 것 또는 삶을 것)</td>
+<td>방목 달걀, Pazo de Vilane, 또는 지역 생산자</td>
+<td>달걀 1개: 단백질: 6g, 탄수화물: 0g, 지방: 5g</td>
+<td>생체 이용률이 높은 단백질이며 포만감을 주고 놀랍도록 활용도가 높습니다.</td>
+</tr>
+<tr>
+<td>바로 먹을 수 있는 신선한 과일</td>
+<td>바나나, 사과, 포도, 귤</td>
+<td>중간 크기 바나나 1개: 단백질: 1g, 탄수화물: 25-30g, 지방: 0g</td>
+<td>비타민, 미네랄, 섬유질, 천연 탄수화물로 에너지를 공급합니다. 휴대하기 쉽습니다.</td>
+</tr>
+</tbody></table>
+<h2 id="sec_19_">비상 간식 (냉장고, 주방 없음)</h2>
+<p>집 밖에 있거나 냉장고나 주방에 접근할 수 없을 때, 이 옵션들이 당신을 구해줄 것입니다.</p>
+<ul>
+<li><strong>통 과일:</strong> 바나나, 사과, 오렌지. (70-120 kcal)</li>
+<li><strong>개별 포장 견과류:</strong> 한 줌의 아몬드, 호두 또는 믹스. (150-200 kcal)</li>
+<li><strong>시리얼 바 또는 말린 과일 바:</strong> 천연 재료를 사용하고 첨가당이 없는 옵션을 선택하세요. (120-180 kcal)</li>
+<li><strong>개별 땅콩/아몬드 버터 파우치:</strong> 쌀 팬케이크에 바르거나 바로 먹기에 완벽합니다. (100-150 kcal)</li>
+<li><strong>메모리사(membrillo) 또는 천연 대추야자 패널:</strong> 빠르고 농축된 에너지 공급원입니다. (100-150 kcal)</li>
+<li><strong>참치 또는 정어리 통조림 (이지 오픈):</strong> 작은 숟가락을 챙기세요. 최고의 단백질 공급원입니다. (100-150 kcal)</li>
+<li><strong>개별 쌀/옥수수 팬케이크:</strong> 가볍고 바삭하며 휴대하기 쉽습니다. (팬케이크 1개당 30-50 kcal)</li>
+<li><strong>씨 없는 올리브 봉지:</strong> 건강한 지방과 전해질을 공급합니다. (80-120 kcal)</li>
+<li><strong>100% 천연 과일 주스 (소형):</strong> 빠른 에너지 공급을 위해 항상 적당히 섭취하세요. (80-120 kcal)</li>
+<li><strong>삶은 달걀:</strong> 집에서 준비하면 냉장고 없이도 몇 시간 동안 잘 보관됩니다. (70-80 kcal)</li>
+</ul>
+<h2 id="sec_20_5">현명한 간식 섭취를 위한 5가지 황금 규칙</h2>
+<p>이 원칙을 적용하여 간식 섭취의 이점을 극대화하고 목표를 달성하세요.</p>
+<ol>
+<li><strong>시계가 아닌 몸의 소리에 귀 기울이세요.</strong>
+지루함, 스트레스 또는 습관 때문이 아니라 실제 배고픔을 느낄 때 드세요. 신체적 배고픔과 다른 신호를 구분하는 법을 배우세요. 배고프지 않다면 간식이 필요하지 않습니다. 자신의 필요에 맞춰 조절하세요.</li>
+<li><strong>단백질과 섬유질을 우선시하세요.</strong>
+이 두 가지 영양소는 포만감을 주는 최고의 동반자입니다. 단백질(요거트, 달걀, 견과류)과 섬유질(과일, 채소, 통곡물)이 풍부한 간식은 더 오래 배부르게 하고, 갈망을 조절하며, 에너지 수준을 안정시키는 데 도움이 될 것입니다.</li>
+<li><strong>계획하고 준비하세요.</strong>
+즉흥적인 결정은 종종 잘못된 선택으로 이어집니다. 항상 건강한 옵션을 준비해 두세요. 직접 구매하거나 준비한 것이든 상관없습니다. 주말에 시간을 내어 일주일 내내 먹을 간식을 미리 준비하세요. 준비는 성공의 열쇠입니다.</li>
+<li><strong>섭취량을 조절하세요.</strong>
+가장 건강한 간식조차도 섭취량을 조절하지 않으면 많은 칼로리가 될 수 있습니다. 손바닥을 가이드 삼아 견과류 양을 조절하거나 간식을 작은 봉지나 용기에 미리 나눠 담으세요. &quot;간식&quot;은 식사가 아님을 기억하세요.</li>
+<li><strong>먼저 수분을 섭취하세요.</strong>
+종종 갈증을 배고픔으로 착각합니다. 간식을 찾기 전에 큰 물 한 잔을 마시고 10-15분 동안 기다리세요. &quot;배고픔&quot;이 사라지거나 줄어들 수 있습니다. 수분 섭취를 유지하는 것은 웰빙과 성능에 필수적입니다.</li>
+</ol>
+<h2 id="sec_21_">중요 공지</h2>
+<blockquote>
+<p>이 가이드는 정보 및 교육 목적으로 제공됩니다. 전문가의 영양사 또는 의사의 조언을 대체하지 않습니다. 식단에 상당한 변화를 주기 전에 건강 전문가와 상담하세요.</p>
+</blockquote>
+
+<div class="pagebreak"></div>
+
+
+
+
+<div class="pagebreak"></div>
+
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "title": "ΠΡΟΓΡΑΜΜΑΤΙΣΤΗΣ ΥΓΙΕΙΝΩΝ ΓΕΥΜΑΤΩΝ",
+  "subtitle": "Σχεδίασε την εβδομάδα σου, εξοικονόμησε χρόνο και μείνε συνεπής από την πρώτη μέρα",
+  "tipo": "planner",
+  "theme": "recetario",
+  "language": "Greek",
+  "author": "Maria Papadopoulou",
+  "audience": "Personas que necesitan organizar su semana de comidas sin gluten de forma práctica.",
+  "tone": "Organizado, motivador, minimalista. Herramienta práctica.",
+  "target": {
+    "pages": 35,
+    "wordCount": 10000,
+    "chapters": 4
+  },
+  "imageStyle": "flat illustration, kitchen ingredients, clean modern, warm colors, light background, no text, no letters"
+}

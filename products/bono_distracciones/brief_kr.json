@@ -1,0 +1,15 @@
+{
+  "title": "디지털 방해 요소 극복하기",
+  "subtitle": "집중력을 되찾고 디지털 소음으로 시간을 낭비하는 것을 멈추세요",
+  "tipo": "bono",
+  "theme": "moderno",
+  "language": "Korean",
+  "author": "Kim Min-su",
+  "audience": "Personas que se distraen constantemente con el celular y las redes sociales mientras intentan ser productivos.",
+  "tone": "Directo, práctico, sin relleno. Cada página debe aportar valor accionable.",
+  "target": {
+    "pages": 100,
+    "wordCount": 30000,
+    "chapters": 8
+  }
+}

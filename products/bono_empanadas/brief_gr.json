@@ -1,0 +1,16 @@
+{
+  "title": "Η ΤΕΧΝΗ ΤΩΝ ΕΜΠΑΝΑΔΑΣ ΑΠΟ ΟΛΟΝ ΤΟΝ ΚΟΣΜΟ",
+  "subtitle": "Ζύμες χωρίς γλουτένη και γεμίσεις εμπνευσμένες από παγκόσμιες γεύσεις",
+  "tipo": "recetario_bono",
+  "theme": "recetario",
+  "language": "Greek",
+  "author": "Maria Papadopoulou",
+  "audience": "Amantes de la comida internacional que quieren explorar empanadas de distintas culturas sin gluten.",
+  "tone": "Viajero, cultural, lleno de historia y sabor. Cada receta cuenta una historia.",
+  "target": {
+    "pages": 55,
+    "wordCount": 18000,
+    "recipes": 30
+  },
+  "imageStyle": "professional food photography, warm bakery lighting, rustic wooden table, flour dust, artisan style, shallow depth of field, no text, no letters, no words"
+}

@@ -1,0 +1,15 @@
+{
+  "title": "掌控數位干擾",
+  "subtitle": "重拾你的專注力，停止在數位噪音中浪費時間",
+  "tipo": "bono",
+  "theme": "moderno",
+  "language": "Traditional Chinese",
+  "author": "Chen Wei-Ting",
+  "audience": "Personas que se distraen constantemente con el celular y las redes sociales mientras intentan ser productivos.",
+  "tone": "Directo, práctico, sin relleno. Cada página debe aportar valor accionable.",
+  "target": {
+    "pages": 100,
+    "wordCount": 30000,
+    "chapters": 8
+  }
+}

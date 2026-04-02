@@ -1,0 +1,28 @@
+{
+  "title": "Recetas de Licuadora con Whey",
+  "subtitle": "Más de 200 Recetas Fáciles Hechas en Licuadora con Proteína",
+  "author": "",
+  "language": "Español",
+  "theme": "recetario",
+  "tipo": "recetario",
+  "tocTitle": "Índice",
+  "recipesDir": "../../src/data/whey_licuadora/generated",
+  "target": {
+    "pages": 250
+  },
+  "ui": {
+    "prepTime": "Tiempo de preparación",
+    "servings": "Porciones",
+    "protein": "Proteína",
+    "ingredients": "Ingredientes",
+    "instructions": "Instrucciones",
+    "nutrition": "Información Nutricional",
+    "kcal": "kcal",
+    "protein_label": "Proteína",
+    "carbs": "Carbohidratos",
+    "fat": "Grasa",
+    "minutes": "min",
+    "step": "Paso",
+    "tags": "Etiquetas"
+  }
+}

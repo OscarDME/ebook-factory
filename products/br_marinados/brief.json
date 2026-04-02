@@ -1,0 +1,29 @@
+{
+  "title": "Guia de Marinados Express",
+  "subtitle": "Marinados Deliciosos e Fáceis para Refeições Cheias de Sabor",
+  "author": "",
+  "language": "Español",
+  "theme": "recetario",
+  "tipo": "recetario",
+  "tocTitle": "Índice",
+  "skipBlockPages": true,
+  "recipesDir": "../../src/data/freezer_bonos/generated/marinados",
+  "target": {
+    "pages": 80
+  },
+  "ui": {
+    "prepTime": "Tiempo de preparación",
+    "servings": "Porciones",
+    "protein": "Proteína",
+    "ingredients": "Ingredientes",
+    "instructions": "Instrucciones",
+    "nutrition": "Información Nutricional",
+    "kcal": "kcal",
+    "protein_label": "Proteína",
+    "carbs": "Carbohidratos",
+    "fat": "Grasa",
+    "minutes": "min",
+    "step": "Paso",
+    "tags": "Etiquetas"
+  }
+}

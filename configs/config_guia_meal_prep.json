@@ -1,0 +1,57 @@
+{
+  "productName": "Guía de Organización, Meal Prep y Conservación",
+  "language": "Español",
+  "outputDir": "src/data/guia_meal_prep/generated",
+  "generateImages": false,
+  "isGuide": true,
+  "chapters": [
+    {
+      "title": "Organiza tu Cocina para el Éxito",
+      "sections": [
+        "Los utensilios esenciales para meal prep de ensaladas",
+        "Cómo organizar tu refrigerador para máxima frescura",
+        "El sistema de contenedores perfecto"
+      ]
+    },
+    {
+      "title": "Meal Prep Dominical: Tu Sesión de 2 Horas",
+      "sections": [
+        "El plan paso a paso: lavar, cortar, almacenar",
+        "Qué preparar primero y qué dejar para el final",
+        "Plantilla semanal de prep con lista de compras"
+      ]
+    },
+    {
+      "title": "Conservación de Verduras y Hojas Verdes",
+      "sections": [
+        "Cómo lavar y secar lechuga para que dure 7-10 días",
+        "El truco del papel toalla y el contenedor hermético",
+        "Verduras que puedes cortar con anticipación y cuáles no"
+      ]
+    },
+    {
+      "title": "Conservación de Proteínas y Granos",
+      "sections": [
+        "Cocinar proteínas en batch: pollo, huevos, legumbres",
+        "Granos y cereales: arroz, quinoa, pasta — prep y almacenamiento",
+        "Tiempos de conservación seguros para cada ingrediente"
+      ]
+    },
+    {
+      "title": "Aderezos y Toppings: Prepara y Guarda",
+      "sections": [
+        "Aderezos que duran toda la semana (y cuáles no)",
+        "Cómo almacenar frutos secos y semillas sin que se pongan rancios",
+        "El truco de los toppings crujientes: prepararlos aparte"
+      ]
+    },
+    {
+      "title": "Planificación Semanal Completa",
+      "sections": [
+        "5 menús semanales de ensaladas diferentes cada día",
+        "Lista de compras maestra para una semana de ensaladas",
+        "Cómo rotar ingredientes para no aburrirte nunca"
+      ]
+    }
+  ]
+}

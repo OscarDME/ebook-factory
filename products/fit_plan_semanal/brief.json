@@ -1,0 +1,30 @@
+{
+  "title": "Plan de Organización Semanal Fitness",
+  "subtitle": "Sistema Sencillo para Planificar Comidas y Entrenamientos de la Semana",
+  "author": "",
+  "language": "Español",
+  "theme": "recetario",
+  "tipo": "guia",
+  "tocTitle": "Índice",
+  "target": {
+    "chapters": 4,
+    "wordCount": 10000
+  },
+  "audience": "Personas ocupadas que quieren organizar comida y ejercicio",
+  "tone": "Práctico, motivador, con plantillas y ejemplos",
+  "ui": {
+    "prepTime": "Tiempo de preparación",
+    "servings": "Porciones",
+    "protein": "Proteína",
+    "ingredients": "Ingredientes",
+    "instructions": "Instrucciones",
+    "nutrition": "Información Nutricional",
+    "kcal": "kcal",
+    "protein_label": "Proteína",
+    "carbs": "Carbohidratos",
+    "fat": "Grasa",
+    "minutes": "min",
+    "step": "Paso",
+    "tags": "Etiquetas"
+  }
+}

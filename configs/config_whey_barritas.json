@@ -1,0 +1,59 @@
+{
+  "productName": "Recetas de Barritas Proteicas",
+  "language": "Español",
+  "outputDir": "src/data/whey_barritas/generated",
+  "generateImages": false,
+  "blocks": [
+    {
+      "name": "Barritas de Chocolate",
+      "sections": [
+        "Barritas de Chocolate Negro",
+        "Barritas Brownie",
+        "Barritas de Cacao y Avena",
+        "Barritas de Chocolate Blanco"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Barritas de Frutas",
+      "sections": [
+        "Barritas de Frutos Rojos",
+        "Barritas de Banana",
+        "Barritas de Manzana y Canela",
+        "Barritas Tropicales"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Barritas de Frutos Secos",
+      "sections": [
+        "Barritas de Almendras",
+        "Barritas de Cacahuete",
+        "Barritas de Nuez",
+        "Barritas Mix de Frutos Secos"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Barritas de Semillas",
+      "sections": [
+        "Barritas de Chía",
+        "Barritas de Lino",
+        "Barritas de Girasol",
+        "Barritas de Calabaza"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Barritas Especiales",
+      "sections": [
+        "Barritas sin Horno",
+        "Barritas Veganas con Whey Vegetal",
+        "Barritas Keto",
+        "Barritas de Mantequilla de Maní",
+        "Barritas Gourmet"
+      ],
+      "recipesPerSection": 10
+    }
+  ]
+}

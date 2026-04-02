@@ -1,0 +1,16 @@
+{
+  "title": "PLÁNOVAČ ZDRAVÝCH JEDÁL",
+  "subtitle": "Naplánujte si týždeň, ušetrite čas a buďte dôslední od prvého dňa",
+  "tipo": "planner",
+  "theme": "recetario",
+  "language": "Slovak",
+  "author": "Martina Nováková",
+  "audience": "Personas que necesitan organizar su semana de comidas sin gluten de forma práctica.",
+  "tone": "Organizado, motivador, minimalista. Herramienta práctica.",
+  "target": {
+    "pages": 35,
+    "wordCount": 10000,
+    "chapters": 4
+  },
+  "imageStyle": "flat illustration, kitchen ingredients, clean modern, warm colors, light background, no text, no letters"
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Guía de Planificación Alimentaria con Ensaladas",
+  "subtitle": "Cómo Organizar tu Alimentación Semanal con Ensaladas Nutritivas y Equilibradas",
+  "author": "",
+  "language": "Español",
+  "theme": "recetario",
+  "tipo": "guia",
+  "tocTitle": "Índice",
+  "target": {
+    "chapters": 6,
+    "wordCount": 15000
+  },
+  "audience": "Personas que quieren mejorar su alimentación usando ensaladas como base de su dieta",
+  "tone": "Motivador, educativo, organizado",
+  "ui": {
+    "prepTime": "Tiempo de preparación",
+    "servings": "Porciones",
+    "protein": "Proteína",
+    "ingredients": "Ingredientes",
+    "instructions": "Instrucciones",
+    "nutrition": "Información Nutricional",
+    "kcal": "kcal",
+    "protein_label": "Proteína",
+    "carbs": "Carbohidratos",
+    "fat": "Grasa",
+    "minutes": "min",
+    "step": "Paso",
+    "tags": "Etiquetas"
+  }
+}

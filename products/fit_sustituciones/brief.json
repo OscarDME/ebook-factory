@@ -1,0 +1,30 @@
+{
+  "title": "Lista Inteligente de Sustituciones",
+  "subtitle": "Cómo Cambiar Ingredientes sin Perder Sabor ni Salirse de la Dieta",
+  "author": "",
+  "language": "Español",
+  "theme": "recetario",
+  "tipo": "guia",
+  "tocTitle": "Índice",
+  "target": {
+    "chapters": 5,
+    "wordCount": 12000
+  },
+  "audience": "Personas que necesitan alternativas cuando no encuentran ingredientes",
+  "tone": "Práctico, con muchas tablas y ejemplos claros",
+  "ui": {
+    "prepTime": "Tiempo de preparación",
+    "servings": "Porciones",
+    "protein": "Proteína",
+    "ingredients": "Ingredientes",
+    "instructions": "Instrucciones",
+    "nutrition": "Información Nutricional",
+    "kcal": "kcal",
+    "protein_label": "Proteína",
+    "carbs": "Carbohidratos",
+    "fat": "Grasa",
+    "minutes": "min",
+    "step": "Paso",
+    "tags": "Etiquetas"
+  }
+}

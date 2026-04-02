@@ -1,0 +1,2964 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Marinade Speciale</title>
+  <style>
+/* ========================================= */
+/* RECETARIO v3 — EDITORIAL COOKBOOK         */
+/* Pro design, compact, 1 recipe per page    */
+/* ========================================= */
+
+@page { margin: 1.4cm 1.6cm; }
+
+:root{
+  --ink: #1c1917;
+  --ink-soft: #292524;
+  --muted: #78716c;
+  --light: #a8a29e;
+  --line: rgba(28, 25, 23, 0.08);
+  --bg-warm: #faf9f7;
+  --bg-recipe: #fefdfb;
+
+  /* Acentos cálidos de cocina */
+  --accent: #c2410c;
+  --accent-light: #ea580c;
+  --accent-bg: rgba(194, 65, 12, 0.05);
+  --accent-bg2: rgba(194, 65, 12, 0.03);
+  --gold: #a16207;
+  --gold-light: #ca8a04;
+
+  --radius: 10px;
+  --radius-sm: 6px;
+  --shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+
+/* ========================================= */
+/* BASE                                      */
+/* ========================================= */
+
+body{
+  font-family: "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: var(--ink);
+  background: white;
+  -webkit-font-smoothing: antialiased;
+}
+
+.book{
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.pagebreak{
+  break-before: page;
+  page-break-before: always;
+}
+
+/* ========================================= */
+/* PORTADA                                   */
+/* ========================================= */
+
+h1.cover-title,
+h1:first-of-type{
+  font-family: "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 52px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  margin: 120px 0 12px 0;
+  color: var(--ink);
+  text-align: center;
+}
+
+/* Sin barra decorativa en portada */
+h1.cover-title::before,
+h1:first-of-type::before{
+  display: none;
+}
+
+h2.cover-subtitle,
+h2:first-of-type{
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--muted);
+  margin: 0 0 30px 0;
+  letter-spacing: 0.03em;
+  line-height: 1.5;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+h2.cover-subtitle::after,
+h2:first-of-type::after{
+  content: "";
+  display: block;
+  width: 60px;
+  height: 2px;
+  margin: 24px auto 0 auto;
+  background: var(--accent);
+}
+
+p.cover-author{
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--light);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-align: center;
+  margin-top: 40px;
+}
+
+/* ========================================= */
+/* TOC                                       */
+/* ========================================= */
+
+.toc{
+  padding-top: 20px;
+}
+
+.toc h1{
+  font-family: "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 28px;
+  letter-spacing: -0.01em;
+  border: none;
+}
+
+.toc h1::before{ display: none; }
+.toc h1::after{
+  content: "";
+  display: block;
+  width: 40px;
+  height: 2px;
+  margin: 12px auto 0 auto;
+  background: var(--accent);
+}
+
+.toc-list{
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* Bloques (H1) en TOC */
+.toc-item-h1{
+  padding: 10px 0 3px 0;
+  border-bottom: none;
+  margin-top: 6px;
+}
+
+.toc-item-h1 a{
+  font-family: "Palatino Linotype", Palatino, Georgia, serif;
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  display: block;
+}
+
+/* Secciones (H2) en TOC — indentadas */
+.toc-item-h2{
+  padding: 2px 0 2px 20px;
+  border-bottom: 1px dotted rgba(28, 25, 23, 0.12);
+}
+
+.toc-item-h2 a{
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 10.5px;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  display: block;
+}
+
+.toc-item-h1 a:hover,
+.toc-item-h2 a:hover{
+  color: var(--accent);
+}
+
+/* ========================================= */
+/* BLOQUES (H1) — Páginas título             */
+/* ========================================= */
+
+h1{
+  font-family: "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-align: center;
+  margin: 240px 0 0 0;
+  line-height: 1.1;
+  color: var(--ink);
+}
+
+h1::before{
+  content: "✦";
+  display: block;
+  font-size: 18px;
+  color: var(--accent);
+  margin-bottom: 16px;
+  letter-spacing: 0.3em;
+}
+
+/* ========================================= */
+/* SECCIONES (H2) — Páginas título           */
+/* ========================================= */
+
+h2{
+  font-family: "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 24px;
+  font-weight: 700;
+  text-align: center;
+  margin: 260px 0 0 0;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  color: var(--ink-soft);
+}
+
+h2::after{
+  content: "";
+  display: block;
+  width: 40px;
+  height: 1.5px;
+  margin: 12px auto 0 auto;
+  background: var(--accent);
+  opacity: 0.7;
+}
+
+/* ========================================= */
+/* RECETAS (H3) — Nombre                     */
+/* ========================================= */
+
+h3{
+  font-family: "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 17px;
+  font-weight: 700;
+  margin: 0 0 6px 0;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  color: var(--ink);
+  text-align: center;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--line);
+}
+
+h1, h2, h3{
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+/* ========================================= */
+/* TEXTO                                     */
+/* ========================================= */
+
+p{
+  margin: 0 0 5px 0;
+  color: var(--ink);
+  orphans: 3;
+  widows: 3;
+  font-size: 11px;
+}
+
+strong{
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-weight: 650;
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+em{
+  color: var(--light);
+  font-style: normal;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 9.5px;
+  letter-spacing: 0.02em;
+}
+
+a{ color: var(--accent); text-decoration: none; }
+
+/* ========================================= */
+/* SEPARADORES                               */
+/* ========================================= */
+
+hr{
+  border: none;
+  height: 0;
+  margin: 0;
+}
+
+/* ========================================= */
+/* IMÁGENES DE RECETAS                       */
+/* ========================================= */
+
+img{
+  max-width: 100%;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+img[src*="recipe_"],
+img[src*="data:image"]{
+  width: 55%;
+  max-height: 150px;
+  object-fit: contain;
+  border-radius: var(--radius);
+  margin: 2px auto 6px auto;
+  display: block;
+}
+
+img[src*="banner"]{
+  width: 55%;
+  max-height: 150px;
+  object-fit: contain;
+  border-radius: var(--radius);
+  margin: 2px auto 6px auto;
+  display: block;
+}
+
+/* ========================================= */
+/* LISTAS — Ingredientes e instrucciones     */
+/* ========================================= */
+
+ul, ol{
+  margin: 0 0 5px 14px;
+  padding: 0;
+}
+
+li{
+  margin: 1px 0;
+  line-height: 1.4;
+  font-size: 10.5px;
+}
+
+/* Ingredientes */
+ul li::marker{
+  content: "· ";
+  color: var(--accent);
+  font-weight: 700;
+}
+
+/* Instrucciones */
+ol li::marker{
+  color: var(--accent);
+  font-weight: 700;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 10px;
+}
+
+/* ========================================= */
+/* BLOCKQUOTES — Info nutricional            */
+/* ========================================= */
+
+blockquote{
+  background: var(--accent-bg);
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 4px 10px;
+  margin: 4px 0;
+  font-size: 9.5px;
+  text-align: center;
+}
+
+blockquote p{
+  margin: 0;
+  font-style: normal;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--ink-soft);
+  font-size: 9.5px;
+}
+
+/* ========================================= */
+/* MEJORAS DE IMPRESIÓN                      */
+/* ========================================= */
+
+img, blockquote{
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+/* ========================================= */
+/* TABLAS                                    */
+/* ========================================= */
+
+table{
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+  font-size: 10.5px;
+  page-break-inside: avoid;
+}
+
+table thead tr{
+  background: var(--accent);
+  color: white;
+}
+
+table th{
+  padding: 6px 10px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 9.5px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+table td{
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--line);
+}
+
+table tbody tr:nth-of-type(even){
+  background: var(--accent-bg2);
+}
+</style>
+</head>
+<body>
+
+<div class="book">
+  <h1 id="sec_1_ghid_de_marinare_expres" class="cover-title">Ghid de Marinare Expres</h1>
+<h2 id="sec_2_marinate_delicioase_i_u_oare_pentru_mese_pline_de_savoare" class="cover-subtitle">Marinate Delicioase și Ușoare pentru Mese Pline de Savoare</h2>
+
+<div class="pagebreak"></div>
+
+  <div class="toc">
+    <h1>Cuprins</h1>
+    <div class="toc-list">
+      
+          <div class="toc-item">
+            <a href="#sec_3_marinade_speciale">Marinade Speciale</a>
+          </div>
+        
+          <div class="toc-item">
+            <a href="#sec_4_marinade_orientale">Marinade Orientale</a>
+          </div>
+        
+          <div class="toc-item">
+            <a href="#sec_5_marinade_pentru_carne">Marinade pentru Carne</a>
+          </div>
+        
+          <div class="toc-item">
+            <a href="#sec_6_marinade_pentru_pui">Marinade pentru Pui</a>
+          </div>
+        
+          <div class="toc-item">
+            <a href="#sec_7_marinate_pentru_pe_te">Marinate pentru Pește</a>
+          </div>
+        
+    </div>
+  </div>
+
+<div class="pagebreak"></div>
+
+
+
+
+
+<div class="pagebreak"></div>
+
+
+
+
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_3_marinade_speciale">Marinade Speciale</h1>
+
+<div class="pagebreak"></div>
+
+
+<h3>Pui Marinat în Coriandru și Lămâie</h3>
+<p>⏱ 15 min · 🍽 4 Porții · 💪 28g</p>
+<p class="cover-author"><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 piepturi de pui dezosate și fără piele</td>
+</tr>
+<tr>
+<td>1/2 cană de coriandru proaspăt tocat</td>
+</tr>
+<tr>
+<td>1/4 cană de suc proaspăt de lămâie</td>
+</tr>
+<tr>
+<td>2 căței de usturoi tocați</td>
+</tr>
+<tr>
+<td>2 linguri de ulei de măsline</td>
+</tr>
+<tr>
+<td>1 linguriță de chimen măcinat</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper negru proaspăt măcinat după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol mediu, amestecați coriandrul, sucul de lămâie, usturoiul, uleiul de măsline, chimenul, sarea și piperul.</li>
+<li>Puneți piepturile de pui într-o pungă de plastic resigilabilă.</li>
+<li>Turnați marinada peste pui, asigurându-vă că este bine acoperit.</li>
+<li>Sigilați punga și dați la frigider pentru cel puțin 30 de minute (sau până la 2 ore).</li>
+<li>Scoateți puiul din marinadă și aruncați marinada rămasă.</li>
+<li>Gătiți puiul pe grătar, la cuptor sau în tigaie până când este bine gătit și atinge o temperatură internă de 74°C (165°F).</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 220 kcal · Proteine: 28g · Carbohidrați: 3g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>pui, lămâie, coriandru, rapid</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Somon marinat in sos de soia si ghimbir</h3>
+<p>⏱ 10 min  ·  🍽 2 Porții  ·  💪 25g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 fileuri de somon</td>
+</tr>
+<tr>
+<td>3 linguri sos de soia cu conținut scăzut de sodiu</td>
+</tr>
+<tr>
+<td>1 lingură ghimbir proaspăt ras</td>
+</tr>
+<tr>
+<td>1 lingură miere</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi tocat</td>
+</tr>
+<tr>
+<td>1 linguriță ulei de susan</td>
+</tr>
+<tr>
+<td>Semințe de susan prăjite pentru garnitură</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un vas puțin adânc sau o pungă de plastic, amestecați sosul de soia, ghimbirul, mierea, usturoiul și uleiul de susan.</li>
+<li>Puneți fileurile de somon în marinadă.</li>
+<li>Acoperiți și puneți la frigider pentru cel puțin 15 minute (sau până la 45 de minute).</li>
+<li>Preîncălziți grătarul sau cuptorul la foc mediu-mare.</li>
+<li>Scoateți somonul din marinadă și gătiți-l timp de 4-6 minute pe fiecare parte, sau până devine opac și se sfărâmă ușor cu o furculiță.</li>
+<li>Serviți imediat, presărat cu semințe de susan.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații nutriționale:</strong> 280 kcal · Proteine: 25g · Carbohidrați: 8g · Grăsimi: 16g</p>
+</blockquote>
+<p><em>pește, soia, ghimbir, asiatic</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Porc Marinat în Muștar și Rozmarin</h3>
+<p>⏱ 10 min  ·  🍽 4 Porții  ·  💪 22g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 kg mușchi de porc</td>
+</tr>
+<tr>
+<td>3 linguri muștar Dijon</td>
+</tr>
+<tr>
+<td>2 linguri ulei de măsline</td>
+</tr>
+<tr>
+<td>1 lingură rozmarin proaspăt tocat</td>
+</tr>
+<tr>
+<td>2 căței de usturoi tocați</td>
+</tr>
+<tr>
+<td>1 linguriță cimbru uscat</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper negru după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, amestecați muștarul Dijon, uleiul de măsline, rozmarinul, usturoiul, cimbrul, sarea și piperul.</li>
+<li>Ungeți amestecul de marinată pe mușchiul de porc, asigurându-vă că îl acoperiți uniform.</li>
+<li>Așezați carnea de porc într-o tavă de copt.</li>
+<li>Acoperiți și puneți la frigider timp de cel puțin 1 oră (sau până la 4 ore).</li>
+<li>Preîncălziți cuptorul la 190°C (375°F).</li>
+<li>Coaceți mușchiul de porc timp de 20-25 de minute la fiecare 500g, sau până când temperatura internă atinge 71°C (160°F).</li>
+<li>Lăsați carnea să se odihnească timp de 10 minute înainte de a o felia.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 250 kcal · Proteine: 22g · Carbohidrați: 2g · Grăsimi: 16g</p>
+</blockquote>
+<p><em>porc, rozmarin, muștar, copt</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Tofu Marinat în Chipotle și Portocală</h3>
+<p>⏱ 20 min  ·  🍽 3 Porții  ·  💪 18g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>400g tofu ferm, presat și tăiat cuburi</td>
+</tr>
+<tr>
+<td>1/4 cană suc proaspăt de portocale</td>
+</tr>
+<tr>
+<td>2 linguri pastă chipotle (din conservă de ardei chipotle în sos)</td>
+</tr>
+<tr>
+<td>1 lingură ulei de măsline</td>
+</tr>
+<tr>
+<td>1 linguriță pudră de usturoi</td>
+</tr>
+<tr>
+<td>1/2 linguriță pudră de ceapă</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, amestecați sucul de portocale, pasta chipotle, uleiul de măsline, pudra de usturoi, pudra de ceapă și sarea.</li>
+<li>Adăugați cuburile de tofu în marinadă, amestecând ușor pentru a le acoperi.</li>
+<li>Acoperiți și lăsați la frigider cel puțin 30 de minute (sau până la 1 oră).</li>
+<li>Preîncălziți o tigaie la foc mediu-mare cu puțin ulei suplimentar.</li>
+<li>Rumeniți cuburile de tofu marinate pe toate părțile până devin crocante și ușor caramelizate.</li>
+<li>Serviți calde ca fel principal sau garnitură.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 180 kcal · Proteine: 18g · Carbohidrați: 7g · Grăsimi: 9g</p>
+</blockquote>
+<p><em>vegan, tofu, chipotle, portocală</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Pește Alb Marinat în Ierburi și Usturoi</h3>
+<p>⏱ 15 min  ·  🍽 4 Porții  ·  💪 24g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 fileuri de pește alb (tilapia, basa, merluciu)</td>
+</tr>
+<tr>
+<td>1/4 cană pătrunjel proaspăt tocat</td>
+</tr>
+<tr>
+<td>2 linguri ulei de măsline</td>
+</tr>
+<tr>
+<td>2 căței de usturoi tocați</td>
+</tr>
+<tr>
+<td>1 lingură suc de lămâie</td>
+</tr>
+<tr>
+<td>1 linguriță coajă de lămâie rasă</td>
+</tr>
+<tr>
+<td>1/2 linguriță oregano uscat</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol mic, amestecați pătrunjelul, uleiul de măsline, usturoiul, sucul de lămâie, coaja de lămâie, oregano, sarea și piperul.</li>
+<li>Puneți fileurile de pește într-o pungă de plastic resigilabilă sau pe o farfurie.</li>
+<li>Turnați marinada peste pește, asigurându-vă că acoperiți ambele părți.</li>
+<li>Închideți punga sau acoperiți farfuria și lăsați la frigider timp de 10-15 minute.</li>
+<li>Gătiți peștele la grătar, la cuptor sau în tigaie până când devine opac și se sfărâmă ușor.</li>
+<li>Serviți imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 190 kcal · Proteine: 24g · Carbohidrați: 2g · Grăsimi: 9g</p>
+</blockquote>
+<p><em>pește, ierburi, usturoi, ușor</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Pui Marinated în Iaurt și Condimente Tandoori</h3>
+<p>⏱ 20 min · 🍽 4 Porții · 💪 27g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 piepturi de pui dezosate și fără piele, tăiate cuburi</td>
+</tr>
+<tr>
+<td>1/2 cană iaurt grecesc simplu</td>
+</tr>
+<tr>
+<td>2 linguri pastă tandoori</td>
+</tr>
+<tr>
+<td>1 lingură suc de lămâie</td>
+</tr>
+<tr>
+<td>1 linguriță chimion măcinat</td>
+</tr>
+<tr>
+<td>1 linguriță coriandru măcinat</td>
+</tr>
+<tr>
+<td>1/2 linguriță garam masala</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol mare, amestecați iaurtul, pasta tandoori, sucul de lămâie, chimionul, coriandrul, garam masala și sarea.</li>
+<li>Adăugați bucățile de pui în marinadă și amestecați bine pentru a le acoperi.</li>
+<li>Acoperiți bolul și dați la frigider pentru cel puțin 30 de minute (sau până la 4 ore).</li>
+<li>Preîncălziți grătarul sau cuptorul la foc mare.</li>
+<li>Puneți bucățile de pui pe frigărui (dacă doriți) și gătiți până sunt gătite complet și ușor carbonizate.</li>
+<li>Dacă coaceți, așezați-le pe o tavă de copt și coaceți timp de 15-20 de minute, întorcându-le la jumătatea timpului.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 230 kcal · Proteine: 27g · Carbohidrați: 4g · Grăsimi: 11g</p>
+</blockquote>
+<p><em>pui, tandoori, iaurt, condimente</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Miel marinată în usturoi și mentă</h3>
+<p>⏱ 15 min · 🍽 6 porții · 💪 26g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 kg pulpă de miel dezosată</td>
+</tr>
+<tr>
+<td>6 căței de usturoi tocați</td>
+</tr>
+<tr>
+<td>1/4 cană frunze de mentă proaspătă tocate</td>
+</tr>
+<tr>
+<td>2 linguri ulei de măsline</td>
+</tr>
+<tr>
+<td>2 linguri oțet de vin roșu</td>
+</tr>
+<tr>
+<td>1 linguriță rozmarin uscat</td>
+</tr>
+<tr>
+<td>Sare și piper negru după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, combinați usturoiul tocat, menta, uleiul de măsline, oțetul de vin roșu, rozmarinul, sarea și piperul.</li>
+<li>Puneți pulpa de miel într-o pungă de plastic mare sau într-un vas.</li>
+<li>Turnați marinada peste miel, asigurându-vă că acoperiți toată suprafața.</li>
+<li>Închideți punga sau acoperiți vasul și puneți la frigider pentru cel puțin 4 ore (sau, de preferință, peste noapte).</li>
+<li>Preîncălziți cuptorul la 180°C (350°F).</li>
+<li>Puneți mielul marinat într-o tavă de copt.</li>
+<li>Coaceți timp de aproximativ 1 oră și 30 de minute, sau până când temperatura internă atinge 63°C (145°F) pentru mediu-roz.</li>
+<li>Lăsați carnea să se odihnească timp de 15 minute înainte de a o tăia.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 270 kcal · Proteine: 26g · Carbohidrați: 3g · Grăsimi: 18g</p>
+</blockquote>
+<p><em>miel, usturoi, mentă, fript</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Fructe de Mare Marinate în Chili și Lime</h3>
+<p>⏱ 15 min  ·  🍽 4 Porții  ·  💪 20g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>500g amestec de fructe de mare (creveți, calamari, midii)</td>
+</tr>
+<tr>
+<td>1 ardei iute serrano tocat (fără semințe dacă preferați mai puțin picant)</td>
+</tr>
+<tr>
+<td>1/4 cană suc proaspăt de lime</td>
+</tr>
+<tr>
+<td>2 linguri coriandru proaspăt tocat</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi tocat</td>
+</tr>
+<tr>
+<td>1 lingură ulei de măsline</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol de sticlă, combinați ardeiul iute serrano tocat, sucul de lime, coriandrul, usturoiul tocat, uleiul de măsline și sarea.</li>
+<li>Adăugați amestecul de fructe de mare în marinadă și amestecați ușor pentru a acoperi.</li>
+<li>Acoperiți bolul și dați la frigider timp de 10-15 minute (nu mai mult, deoarece lime-ul poate &quot;găti&quot; fructele de mare).</li>
+<li>Încălziți o tigaie la foc mare.</li>
+<li>Scurgeți ușor fructele de mare din marinadă și gătiți-le în tigaia încinsă timp de 3-5 minute, sau până devin roz și gătite.</li>
+<li>Serviți imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 150 kcal · Proteine: 20g · Carbohidrați: 4g · Grăsimi: 6g</p>
+</blockquote>
+<p><em>fructe de mare, chili, lime, picant</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Piept de curcan marinat în sos BBQ afumat</h3>
+<p>⏱ 10 min  ·  🍽 4 Porții  ·  💪 25g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 piepturi de curcan dezosate și fără piele</td>
+</tr>
+<tr>
+<td>1/2 cană sos BBQ afumat</td>
+</tr>
+<tr>
+<td>2 linguri oțet de mere</td>
+</tr>
+<tr>
+<td>1 lingură boia afumată</td>
+</tr>
+<tr>
+<td>1 linguriță pudră de usturoi</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, amestecați sosul BBQ afumat, oțetul de mere, boiaua afumată, pudra de usturoi, sarea și piperul.</li>
+<li>Puneți piepturile de curcan într-o pungă de plastic resigilabilă.</li>
+<li>Turnați marinada peste curcan, asigurându-vă că este acoperit complet.</li>
+<li>Închideți punga și lăsați la frigider pentru cel puțin 30 de minute (sau până la 2 ore).</li>
+<li>Preîncălziți grătarul sau cuptorul la 190°C (375°F).</li>
+<li>Gătiți curcanul pe grătar, la plită sau la cuptor până când este bine gătit, atingând o temperatură internă de 74°C (165°F).</li>
+<li>Ungeți cu puțin mai mult sos BBQ la final, dacă doriți.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 210 kcal · Proteine: 25g · Carbohidrați: 10g · Grăsimi: 6g</p>
+</blockquote>
+<p><em>curcan, BBQ, afumat, grătar</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Chiftele marinate în roșii și busuioc</h3>
+<p>⏱ 25 min · 🍽 4 Porții · 💪 20g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>500g carne tocată de vită sau amestec</td>
+</tr>
+<tr>
+<td>1/4 cană pesmet</td>
+</tr>
+<tr>
+<td>1 ou bătut</td>
+</tr>
+<tr>
+<td>2 căței de usturoi tocați</td>
+</tr>
+<tr>
+<td>1/4 cană sos de roșii</td>
+</tr>
+<tr>
+<td>2 linguri frunze de busuioc proaspăt tocate</td>
+</tr>
+<tr>
+<td>1 lingură pătrunjel proaspăt tocat</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol mare, amestecați carnea tocată, pesmetul, oul bătut, jumătate din usturoiul tocat, sosul de roșii, busuiocul, pătrunjelul, sarea și piperul.</li>
+<li>Formați chiftele din amestec.</li>
+<li>Într-o tigaie mare, încălziți puțin ulei de măsline și rumeniți chiftelele pe toate părțile.</li>
+<li>Adăugați restul de usturoi tocat în tigaie și gătiți încă 1 minut.</li>
+<li>Turnați 1/2 cană de apă sau supă de vită în tigaie, acoperiți și fierbeți la foc mic timp de 15-20 de minute, sau până când chiftelele sunt gătite complet.</li>
+<li>Serviți chiftelele cu sosul lor.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 240 kcal · Proteine: 20g · Carbohidrați: 9g · Grăsimi: 13g</p>
+</blockquote>
+<p><em>carne, chiftele, roșii, busuioc</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_4_marinade_orientale">Marinade Orientale</h1>
+
+<div class="pagebreak"></div>
+
+
+<h3>Pui Marinat Teriyaki Express</h3>
+<p>⏱ 10 min · 🍽 4 Porții · 💪 25g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>500g piept de pui tăiat cubulețe</td>
+</tr>
+<tr>
+<td>1/4 cană sos de soia cu conținut scăzut de sodiu</td>
+</tr>
+<tr>
+<td>2 linguri miere</td>
+</tr>
+<tr>
+<td>1 lingură oțet de orez</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi tocat</td>
+</tr>
+<tr>
+<td>1/2 linguriță ghimbir ras</td>
+</tr>
+<tr>
+<td>1 linguriță ulei de susan</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, amestecați sosul de soia, mierea, oțetul de orez, usturoiul și ghimbirul.</li>
+<li>Adăugați cubulețele de pui în bol și amestecați bine pentru a le acoperi cu marinada.</li>
+<li>Lăsați la marinat timp de cel puțin 10 minute la temperatura camerei.</li>
+<li>Încălziți o tigaie la foc mediu-mare cu puțin ulei.</li>
+<li>Gătiți puiul marinat până devine auriu și este bine gătit.</li>
+<li>Adăugați uleiul de susan la sfârșitul gătirii și amestecați.</li>
+<li>Serviți cald.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 220 kcal · Proteine: 25g · Carbohidrați: 10g · Grăsimi: 7g</p>
+</blockquote>
+<p><em>pui, teriyaki, oriental, rapid, marinat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Somon Marinat Miso Picant</h3>
+<p>⏱ 15 min  ·  🍽 2 Porții  ·  💪 30g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 fileuri de somon (aprox. 150g fiecare)</td>
+</tr>
+<tr>
+<td>2 linguri de pastă de miso alb</td>
+</tr>
+<tr>
+<td>1 lingură de mirin</td>
+</tr>
+<tr>
+<td>1 linguriță de fulgi de ardei roșu (sau după gust)</td>
+</tr>
+<tr>
+<td>1 linguriță de miere</td>
+</tr>
+<tr>
+<td>1/2 linguriță de ghimbir ras</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol mic, amesteca pasta de miso, mirin, fulgii de ardei, mierea și ghimbirul ras.</li>
+<li>Așează fileurile de somon într-un recipient puțin adânc și toarnă marinada peste ele, asigurându-te că le acoperi complet.</li>
+<li>Lasă la marinat cel puțin 15 minute la temperatura camerei.</li>
+<li>Preîncălzește grătarul sau o tigaie la foc mediu-spre-mare.</li>
+<li>Gătește somonul marinat timp de aproximativ 4-5 minute pe fiecare parte, sau până când este gătit după preferință.</li>
+<li>Supraveghează pentru a nu se arde din cauza mierii.</li>
+<li>Servește imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 350 kcal · Proteine: 30g · Carbohidrați: 12g · Grăsimi: 20g</p>
+</blockquote>
+<p><em>somon, miso, picant, oriental, marinat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Porc Glazat cu Usturoi și Ghimbir</h3>
+<p>⏱ 12 min  ·  🍽 3 Porții  ·  💪 28g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>400g mușchiuleț de porc tăiat în fâșii subțiri</td>
+</tr>
+<tr>
+<td>3 linguri sos de soia</td>
+</tr>
+<tr>
+<td>2 linguri zahăr brun</td>
+</tr>
+<tr>
+<td>1 lingură oțet de orez</td>
+</tr>
+<tr>
+<td>2 căței de usturoi tocați</td>
+</tr>
+<tr>
+<td>1 linguriță ghimbir proaspăt ras</td>
+</tr>
+<tr>
+<td>1 linguriță ulei de susan</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, combinați sosul de soia, zahărul brun, oțetul de orez, usturoiul tocat și ghimbirul ras.</li>
+<li>Adăugați fâșiile de porc în marinadă și amestecați bine.</li>
+<li>Lăsați la marinat timp de cel puțin 12 minute, sau până la 30 de minute la frigider.</li>
+<li>Încălziți un wok sau o tigaie mare la foc mediu-înalt.</li>
+<li>Adăugați puțin ulei și gătiți porcul marinat până devine auriu și caramelizat.</li>
+<li>Încorporați uleiul de susan la final și amestecați.</li>
+<li>Serviți cald, ideal cu orez alb.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 310 kcal · Proteine: 28g · Carbohidrați: 15g · Grăsimi: 14g</p>
+</blockquote>
+<p><em>porc, usturoi, ghimbir, oriental, rapid, marinat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Tofu Marinat Hoisin cu Citrice</h3>
+<p>⏱ 10 min · 🍽 2 Porții · 💪 15g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>300g tofu ferm, scurs și presat</td>
+</tr>
+<tr>
+<td>3 linguri sos hoisin</td>
+</tr>
+<tr>
+<td>1 lingură suc proaspăt de portocale</td>
+</tr>
+<tr>
+<td>1 lingură sos de soia</td>
+</tr>
+<tr>
+<td>1/2 linguriță coajă rasă de portocală</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi tocat</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Tăiați tofu în cuburi sau felii groase.</li>
+<li>Într-un bol, amestecați sosul hoisin, sucul de portocale, sosul de soia, coaja rasă de portocală și usturoiul tocat.</li>
+<li>Puneți tofu în marinadă și asigurați-vă că este bine acoperit.</li>
+<li>Lăsați la marinat cel puțin 10 minute la temperatura camerei.</li>
+<li>Încălziți o tigaie antiaderentă la foc mediu spre mare.</li>
+<li>Gătiți tofu marinat până când este auriu și caramelizat pe ambele părți.</li>
+<li>Serviți fierbinte ca fel principal sau garnitură.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 250 kcal · Proteine: 15g · Carbohidrați: 25g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>tofu, hoisin, citrice, oriental, vegetarian, marinat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Creveți Marinate cu Sriracha și Lime</h3>
+<p>⏱ 8 min  ·  🍽 2 Porții  ·  💪 22g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>300g creveți mari, curățați și decordați</td>
+</tr>
+<tr>
+<td>2 linguri Sriracha</td>
+</tr>
+<tr>
+<td>1 lingură suc proaspăt de lime</td>
+</tr>
+<tr>
+<td>1 linguriță ulei de măsline</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi tocat</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, amestecă Sriracha, sucul de lime, uleiul de măsline și usturoiul tocat.</li>
+<li>Asezonează cu sare și piper.</li>
+<li>Adaugă creveții în marinadă și amestecă pentru a-i acoperi.</li>
+<li>Lasă la marinat doar 8 minute la temperatura camerei (creveții se gătesc rapid).</li>
+<li>Încălzește o tigaie sau un grătar la foc mare.</li>
+<li>Gătește creveții marinați timp de 1-2 minute pe fiecare parte, până devin roz și sunt gătiți.</li>
+<li>Servește imediat, garnisit cu felii de lime, dacă dorești.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 180 kcal · Proteine: 22g · Carbohidrați: 5g · Grăsimi: 7g</p>
+</blockquote>
+<p><em>creveți, sriracha, lime, picant, marinat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Rață Marinată Frunză de Lotus</h3>
+<p>⏱ 15 min  ·  🍽 4 Porții  ·  💪 27g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>400g piept de rață, tăiat cubulețe</td>
+</tr>
+<tr>
+<td>2 linguri sos de soia</td>
+</tr>
+<tr>
+<td>1 lingură vin de orez (Shaoxing)</td>
+</tr>
+<tr>
+<td>1 lingură miere</td>
+</tr>
+<tr>
+<td>1 linguriță ulei de susan</td>
+</tr>
+<tr>
+<td>1/2 linguriță amestec de cinci condimente chinezești</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi, tocat mărunt</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, amestecați sosul de soia, vinul de orez, mierea, uleiul de susan, amestecul de cinci condimente chinezești și usturoiul tocat.</li>
+<li>Adăugați cubulețele de rață în marinadă și amestecați pentru a le acoperi bine.</li>
+<li>Lăsați la marinat cel puțin 15 minute la temperatura camerei.</li>
+<li>Încălziți un wok sau o tigaie la foc mediu-mare cu puțin ulei.</li>
+<li>Gătiți cubulețele de rață marinate până devin aurii și sunt bine gătite.</li>
+<li>Asigurați-vă că rața este bine gătită în interior.</li>
+<li>Serviți fierbinte, opțional cu garnitură de ceapă verde tocată.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 320 kcal · Proteine: 27g · Carbohidrați: 10g · Grăsimi: 18g</p>
+</blockquote>
+<p><em>rață, cinci condimente, oriental, marinat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Legume Amestec Marinate cu Mandarina și Ardei Iute</h3>
+<p>⏱ 10 min  ·  🍽 4 Porții  ·  💪 5g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3 căni de legume amestecate (broccoli, morcov julienne, ardei, ciuperci)</td>
+</tr>
+<tr>
+<td>3 linguri de suc proaspăt de mandarina</td>
+</tr>
+<tr>
+<td>1 lingură de sos de soia</td>
+</tr>
+<tr>
+<td>1 lingură de oțet de orez</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi tocat</td>
+</tr>
+<tr>
+<td>1/2 linguriță fulgi de ardei iute roșu</td>
+</tr>
+<tr>
+<td>1 linguriță de ulei de susan</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, combinați sucul de mandarina, sosul de soia, oțetul de orez, usturoiul tocat și fulgii de ardei iute roșu.</li>
+<li>Adăugați legumele amestecate la marinada și amestecați pentru a le acoperi.</li>
+<li>Lăsați la marinat cel puțin 10 minute la temperatura camerei.</li>
+<li>Încălziți un wok sau o tigaie mare la foc mediu-mare cu puțin ulei.</li>
+<li>Sotați rapid legumele marinate până devin fragede, dar crocante.</li>
+<li>Adăugați uleiul de susan la final și amestecați.</li>
+<li>Serviți ca garnitură sau ca fel de mâncare ușoară.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 120 kcal · Proteine: 5g · Carbohidrați: 18g · Grăsimi: 4g</p>
+</blockquote>
+<p><em>legume, mandarina, picant, oriental, vegan, marinat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Calamari Marinate cu Ghimbir și Ceapă Verde</h3>
+<p>⏱ 10 min  ·  🍽 2 Porții  ·  💪 20g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>300g calamari curățați, tăiați în inele</td>
+</tr>
+<tr>
+<td>2 linguri sos de soia</td>
+</tr>
+<tr>
+<td>1 lingură vin de orez (Shaoxing)</td>
+</tr>
+<tr>
+<td>1 lingură ulei de susan</td>
+</tr>
+<tr>
+<td>1 linguriță ghimbir proaspăt ras</td>
+</tr>
+<tr>
+<td>2 cepe verzi tocate (partea albă și cea verde separate)</td>
+</tr>
+<tr>
+<td>1/2 linguriță amidon de porumb</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, amestecați sosul de soia, vinul de orez, uleiul de susan, ghimbirul ras și partea albă a cepei verzi tocate.</li>
+<li>Adăugați inelele de calamari în marinadă și amestecați pentru a le acoperi.</li>
+<li>Lăsați la marinat cel puțin 10 minute la temperatura camerei.</li>
+<li>Presărați amidonul de porumb peste calamari și amestecați pentru a se adera ușor.</li>
+<li>Încălziți un wok sau o tigaie la foc mare.</li>
+<li>Sotați rapid calamarii marinați până devin opaci și sunt gătiți (aproximativ 1-2 minute). Nu gătiți excesiv.</li>
+<li>Adăugați partea verde a cepei verzi și serviți imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 200 kcal · Proteine: 20g · Carbohidrați: 10g · Grăsimi: 8g</p>
+</blockquote>
+<p><em>calamari, ghimbir, ceapă verde, fructe de mare, oriental, marinat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Friptură marinată cu piper negru și usturoi</h3>
+<p>⏱ 15 min  ·  🍽 3 Porții  ·  💪 35g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>400g friptură de vită (tip antricot sau mușchiuleț), tăiată felii subțiri</td>
+</tr>
+<tr>
+<td>2 linguri sos de soia</td>
+</tr>
+<tr>
+<td>1 lingură ulei de susan</td>
+</tr>
+<tr>
+<td>1 lingură vin de orez (Shaoxing) sau sherry sec</td>
+</tr>
+<tr>
+<td>1 linguriță piper negru proaspăt măcinat</td>
+</tr>
+<tr>
+<td>2 căței de usturoi tocați</td>
+</tr>
+<tr>
+<td>1 linguriță amidon de porumb</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, amestecați sosul de soia, uleiul de susan, vinul de orez, piperul negru măcinat, usturoiul tocat și amidonul de porumb.</li>
+<li>Adăugați feliile de friptură în marinadă și amestecați pentru a le acoperi bine.</li>
+<li>Lăsați la marinat cel puțin 15 minute la temperatura camerei.</li>
+<li>Încingeți un wok sau o tigaie la foc mare.</li>
+<li>Gătiți friptura marinată în tranșe pentru a nu supraaglomera tigaia, până devine rumenită la exterior și fragedă la interior.</li>
+<li>Gătiți fiecare tranșă rapid, aproximativ 1-2 minute.</li>
+<li>Serviți imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 300 kcal · Proteine: 35g · Carbohidrați: 8g · Grăsimi: 15g</p>
+</blockquote>
+<p><em>friptură, piper negru, usturoi, oriental, marinat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Chiftele marinate glazurate dulce-sărat</h3>
+<p>⏱ 10 min  ·  🍽 4 Porții  ·  💪 20g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>500g chiftele de porc sau curcan pre-gătite</td>
+</tr>
+<tr>
+<td>1/4 cană ketchup</td>
+</tr>
+<tr>
+<td>2 linguri sos de soia</td>
+</tr>
+<tr>
+<td>2 linguri gem de caise</td>
+</tr>
+<tr>
+<td>1 lingură oțet de mere</td>
+</tr>
+<tr>
+<td>1/2 linguriță ghimbir ras</td>
+</tr>
+<tr>
+<td>1/4 linguriță pudră de usturoi</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-o oală cu gătit lent sau cratiță, combinați ketchup-ul, sosul de soia, gemul de caise, oțetul de mere, ghimbirul ras și pudra de usturoi.</li>
+<li>Amestecați bine până se omogenizează.</li>
+<li>Adăugați chiftelele pre-gătite în sos și amestecați pentru a le acoperi.</li>
+<li>Fierbeți la foc mic timp de cel puțin 10 minute, sau până când chiftelele sunt bine încălzite și sosul se îngroașă ușor.</li>
+<li>Dacă folosiți o oală cu gătit lent, gătiți la foc mic timp de 1-2 ore.</li>
+<li>Amestecați ocazional pentru a asigura o glazurare uniformă.</li>
+<li>Serviți calde ca aperitiv sau fel principal.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 280 kcal · Proteine: 20g · Carbohidrați: 25g · Grăsimi: 12g</p>
+</blockquote>
+<p><em>chiftele, dulce, sărat, oriental, rapid, marinate</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_5_marinade_pentru_carne">Marinade pentru Carne</h1>
+
+<div class="pagebreak"></div>
+
+
+<h3>Pui Marinat în Lămâie și Ierburi</h3>
+<p>⏱ 15 min  ·  🍽 4 Porții  ·  💪 25g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 piepturi de pui</td>
+</tr>
+<tr>
+<td>1 lămâie, suc și coajă rasă</td>
+</tr>
+<tr>
+<td>2 căței de usturoi, tocați</td>
+</tr>
+<tr>
+<td>2 linguri ulei de măsline extravirgin</td>
+</tr>
+<tr>
+<td>1 lingură oregano uscat</td>
+</tr>
+<tr>
+<td>1 lingură cimbru uscat</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper negru măcinat după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol mare, amestecă sucul și coaja rasă de lămâie.</li>
+<li>Adaugă usturoiul tocat, uleiul de măsline, oregano și cimbrul.</li>
+<li>Condimentează cu sare și piper negru după gust.</li>
+<li>Adaugă piepturile de pui în bol și asigură-te că sunt bine acoperite cu marinada.</li>
+<li>Acoperă bolul cu folie alimentară și dă la frigider pentru cel puțin 30 de minute.</li>
+<li>Gătește puiul la grătar, la cuptor sau într-o tigaie până este complet gătit.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 200 kcal · Proteine: 25g · Carbohidrați: 3g · Grăsimi: 9g</p>
+</blockquote>
+<p><em>pui, lămâie, ierburi, rapid, marinat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Porc Marinat în Stil Barbăcos cu Chipotle</h3>
+<p>⏱ 10 min  ·  🍽 6 Porții  ·  💪 30g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 kg cotlet de porc</td>
+</tr>
+<tr>
+<td>2 ardei chipotle în sos adobo, tocați</td>
+</tr>
+<tr>
+<td>2 linguri oțet de mere</td>
+</tr>
+<tr>
+<td>1 lingură miere de albine</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi, tocat</td>
+</tr>
+<tr>
+<td>1 linguriță chimion măcinat</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper negru măcinat după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Tăiați cotletul de porc în felii de aproximativ 2 cm grosime.</li>
+<li>Într-un bol, amestecați ardeii chipotle tocați, oțetul de mere, mierea, usturoiul și chimionul.</li>
+<li>Condimentați amestecul cu sare și piper negru.</li>
+<li>Puneți feliile de porc în bolul cu marinada, asigurându-vă că sunt acoperite complet.</li>
+<li>Acoperiți și lăsați la marinat la frigider timp de cel puțin 20 de minute.</li>
+<li>Gătiți la grătar sau într-o tigaie încinsă până când carnea de porc este rumenită și gătită pe interior.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 250 kcal · Proteine: 30g · Carbohidrați: 5g · Grăsimi: 12g</p>
+</blockquote>
+<p><em>porc, barbăcos, chipotle, picant, marinat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Carne Marinată à la Mexicană cu Bere</h3>
+<p>⏱ 20 min · 🍽 5 Porții · 💪 28g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>700g pulpă de vită</td>
+</tr>
+<tr>
+<td>1 bere deschisă la culoare</td>
+</tr>
+<tr>
+<td>1/4 cană coriandru proaspăt tocat</td>
+</tr>
+<tr>
+<td>1 ardei jalapeño, fără semințe și tocat</td>
+</tr>
+<tr>
+<td>1 lime, suc</td>
+</tr>
+<tr>
+<td>2 căței de usturoi, tocați</td>
+</tr>
+<tr>
+<td>1 linguriță oregano uscat</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Tăiați pulpa de vită în fâșii subțiri.</li>
+<li>Într-un bol, amestecați berea, coriandrul, jalapeño tocat, sucul de lime, usturoiul și oregano.</li>
+<li>Condimentați amestecul cu sare.</li>
+<li>Adăugați fâșiile de vită în marinadă, asigurându-vă că sunt bine acoperite.</li>
+<li>Acoperiți și lăsați la marinat la frigider timp de cel puțin 45 de minute.</li>
+<li>Gătiți fâșiile de vită într-o tigaie fierbinte până devin aurii și gătite după preferință.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 220 kcal · Proteine: 28g · Carbohidrați: 7g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>vită, mexicană, bere, jalapeño, marinat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Somon Marinat cu Soia și Ghimbir</h3>
+<p>⏱ 12 min · 🍽 3 Porții · 💪 22g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3 fileuri de somon</td>
+</tr>
+<tr>
+<td>1/4 cană sos de soia cu conținut scăzut de sodiu</td>
+</tr>
+<tr>
+<td>1 lingură miere de arțar</td>
+</tr>
+<tr>
+<td>1 lingură ghimbir proaspăt ras</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi, tocat</td>
+</tr>
+<tr>
+<td>1 linguriță ulei de susan</td>
+</tr>
+<tr>
+<td>Semințe de susan prăjite pentru garnitură</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol adânc, amestecați sosul de soia, mierea de arțar, ghimbirul ras, usturoiul tocat și uleiul de susan.</li>
+<li>Așezați fileurile de somon în bol cu marinada, acoperind ambele părți.</li>
+<li>Acoperiți bolul și lăsați la marinat la frigider timp de cel puțin 25 de minute.</li>
+<li>Gătiți somonul la grătar, la cuptor sau într-o tigaie până devine fraged și se desface în solzi.</li>
+<li>Garnisiți cu semințe de susan prăjite înainte de servire.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 280 kcal · Proteine: 22g · Carbohidrați: 10g · Grăsimi: 15g</p>
+</blockquote>
+<p><em>somon, soia, ghimbir, asiatic, marinat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Piept de Curcan Marinat cu Portocală și Rozmarin</h3>
+<p>⏱ 15 min  ·  🍽 4 Porții  ·  💪 26g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 piepți de curcan</td>
+</tr>
+<tr>
+<td>Sucul de la 1 portocală</td>
+</tr>
+<tr>
+<td>2 crenguțe de rozmarin proaspăt, tocat</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi, zdrobit</td>
+</tr>
+<tr>
+<td>2 linguri de ulei de măsline</td>
+</tr>
+<tr>
+<td>Sare de mare</td>
+</tr>
+<tr>
+<td>Piper negru proaspăt măcinat</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, combinați sucul de portocală, rozmarinul tocat, usturoiul zdrobit și uleiul de măsline.</li>
+<li>Condimentați marinada cu sare de mare și piper negru.</li>
+<li>Așezați piepții de curcan în bol și acoperiți-i cu marinada.</li>
+<li>Acoperiți bolul și lăsați la frigider pentru cel puțin 30 de minute.</li>
+<li>Scoateți piepții de curcan din marinadă și gătiți-i la grătar sau la cuptor până sunt bine făcuți.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 190 kcal · Proteine: 26g · Carbohidrați: 5g · Grăsimi: 7g</p>
+</blockquote>
+<p><em>curcan, portocală, rozmarin, aromatic, marinat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Frigărui de pui marinate în curry și iaurt</h3>
+<p>⏱ 20 min · 🍽 4 porții · 💪 23g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>500g piept de pui tăiat cuburi</td>
+</tr>
+<tr>
+<td>1/2 cană iaurt natural neîndulcit</td>
+</tr>
+<tr>
+<td>1 lingură pudră de curry</td>
+</tr>
+<tr>
+<td>1 linguriță chimion</td>
+</tr>
+<tr>
+<td>1/2 linguriță turmeric</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi, tocat</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Frigărui de lemn</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, amesteca iaurtul natural cu pudra de curry, chimionul, turmericul și usturoiul tocat.</li>
+<li>Condimentează amestecul cu sare.</li>
+<li>Adaugă cuburile de pui în marinadă și amestecă pentru a le acoperi bine.</li>
+<li>Acoperă și lasă la frigider cel puțin 40 de minute.</li>
+<li>Înfige cuburile de pui pe frigărui de lemn.</li>
+<li>Gătește frigăruile pe grătar sau la cuptor până când puiul este auriu și complet gătit.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații nutriționale:</strong> 210 kcal · Proteine: 23g · Carbohidrați: 6g · Grăsimi: 9g</p>
+</blockquote>
+<p><em>pui, curry, iaurt, frigărui, marinat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Miel Marinată cu Usturoi și Mentă</h3>
+<p>⏱ 15 min · 🍽 6 Porții · 💪 29g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 kg de cotlete de miel</td>
+</tr>
+<tr>
+<td>4 căței de usturoi, tocați</td>
+</tr>
+<tr>
+<td>2 linguri de mentă proaspătă tocată</td>
+</tr>
+<tr>
+<td>3 linguri de ulei de măsline</td>
+</tr>
+<tr>
+<td>1 lingură de oțet balsamic</td>
+</tr>
+<tr>
+<td>Sare de mare</td>
+</tr>
+<tr>
+<td>Piper negru proaspăt măcinat</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, amestecați usturoiul tocat, menta proaspătă, uleiul de măsline și oțetul balsamic.</li>
+<li>Asezonați marinada cu sare de mare și piper negru.</li>
+<li>Puneți cotletele de miel în bol și acoperiți-le cu marinada.</li>
+<li>Acoperiți și lăsați la marinat la frigider pentru cel puțin 30 de minute.</li>
+<li>Gătiți cotletele de miel la grătar sau într-o tigaie fierbinte până ajung la punctul dorit.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 300 kcal · Proteine: 29g · Carbohidrați: 3g · Grăsimi: 18g</p>
+</blockquote>
+<p><em>miel, usturoi, mentă, mediteranean, marinat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Pește Alb Marinat în Limoncello și Mărar</h3>
+<p>⏱ 10 min  ·  🍽 4 Porții  ·  💪 20g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 fileuri de pește alb (biban de mare, doradă)</td>
+</tr>
+<tr>
+<td>2 linguri limoncello</td>
+</tr>
+<tr>
+<td>1 lingură mărar proaspăt tocat</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi, feliat subțire</td>
+</tr>
+<tr>
+<td>2 linguri ulei de măsline</td>
+</tr>
+<tr>
+<td>Suc de la 1/2 lămâie</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol adânc, amestecați limoncello, mărarul tocat, usturoiul feliat, uleiul de măsline și sucul de lămâie.</li>
+<li>Asezonați marinada cu sare și piper.</li>
+<li>Așezați fileurile de pește în bol și acoperiți-le cu marinada.</li>
+<li>Acoperiți și lăsați la marinat la frigider timp de 15 minute.</li>
+<li>Gătiți peștele la grătar sau la cuptor până devine fraged și se sfărâmă ușor.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 180 kcal · Proteine: 20g · Carbohidrați: 4g · Grăsimi: 8g</p>
+</blockquote>
+<p><em>pește, limoncello, mărar, citrice, marinat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Tofu Marinat cu Sos Teriyaki de Casă</h3>
+<p>⏱ 15 min  ·  🍽 3 Porții  ·  💪 18g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>400g tofu ferm, presat și tăiat cuburi</td>
+</tr>
+<tr>
+<td>1/4 cană sos de soia</td>
+</tr>
+<tr>
+<td>2 linguri mirin (vin de orez dulce)</td>
+</tr>
+<tr>
+<td>1 lingură zahăr brun</td>
+</tr>
+<tr>
+<td>1 linguriță ghimbir proaspăt ras</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi, tocat</td>
+</tr>
+<tr>
+<td>1 linguriță amidon de porumb (opțional, pentru îngroșare)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, amestecați sosul de soia, mirinul, zahărul brun, ghimbirul ras și usturoiul tocat.</li>
+<li>Dacă doriți un sos mai gros, dizolvați amidonul de porumb într-o lingură de apă și adăugați-l la amestec.</li>
+<li>Adăugați cuburile de tofu în marinadă, asigurându-vă că sunt bine acoperite.</li>
+<li>Acoperiți și lăsați la marinat la frigider timp de cel puțin 30 de minute.</li>
+<li>Gătiți tofu marinat într-o tigaie încinsă sau la cuptor până când devine auriu și caramelizat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 220 kcal · Proteine: 18g · Carbohidrați: 15g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>tofu, teriyaki, vegan, asiatic, marinat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Coaste de Porc Marinate în Muștar și Miere</h3>
+<p>⏱ 10 min · 🍽 4 Porții · 💪 32g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 kg de coaste de porc</td>
+</tr>
+<tr>
+<td>3 linguri de muștar Dijon</td>
+</tr>
+<tr>
+<td>2 linguri de miere de albine</td>
+</tr>
+<tr>
+<td>1 lingură de oțet de cidru</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi, tocat</td>
+</tr>
+<tr>
+<td>1 linguriță de boia dulce</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper negru măcinat după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, amestecați muștarul Dijon, mierea, oțetul de cidru, usturoiul tocat și boiaua dulce.</li>
+<li>Asezonați amestecul cu sare și piper negru.</li>
+<li>Frecați coastele de porc cu marinada, asigurându-vă că le acoperiți bine pe toate părțile.</li>
+<li>Acoperiți coastele cu folie alimentară și lăsați-le să se marineze în frigider timp de cel puțin 1 oră (sau peste noapte pentru o aromă mai intensă).</li>
+<li>Coaceți sau grătarul coastelor la foc mediu până devin fragede și aurii.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 350 kcal · Proteine: 32g · Carbohidrați: 8g · Grăsimi: 20g</p>
+</blockquote>
+<p><em>porc, coaste, muștar, miere, marinat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_6_marinade_pentru_pui">Marinade pentru Pui</h1>
+
+<div class="pagebreak"></div>
+
+
+<h3>Pui Marinat cu Lămâie și Rozmarin</h3>
+<p>⏱ 10 min  ·  🍽 4 Porții  ·  💪 25g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 piepturi de pui, fără piele și oase</td>
+</tr>
+<tr>
+<td>2 lămâi, zeama</td>
+</tr>
+<tr>
+<td>3 căței de usturoi, tocați</td>
+</tr>
+<tr>
+<td>2 crenguțe de rozmarin proaspăt, tocate</td>
+</tr>
+<tr>
+<td>2 linguri de ulei de măsline extravirgin</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper negru proaspăt măcinat după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune piepturile de pui într-un recipient plat.</li>
+<li>Într-un bol mic, amestecă zeama de lămâie, usturoiul tocat, rozmarinul tocat, uleiul de măsline, sarea și piperul.</li>
+<li>Toarnă marinada peste pui, asigurându-te că este bine acoperit.</li>
+<li>Acoperă recipientul și dă la frigider pentru cel puțin 30 de minute (sau până la 2 ore).</li>
+<li>Scoate puiul din marinadă și aruncă marinada.</li>
+<li>Gătește puiul la grătar, la cuptor sau în tigaie până este bine gătit.</li>
+<li>Lasă puiul să se odihnească timp de 5 minute înainte de a-l tăia și servi.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 220 kcal · Proteine: 25g · Carbohidrați: 5g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>pui, lămâie, rozmarin, rapid, marinat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Marinada de Pui cu Portocală și Ghimbir</h3>
+<p>⏱ 15 min  ·  🍽 4 Porții  ·  💪 23g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 pulpe de pui dezosate și fără piele</td>
+</tr>
+<tr>
+<td>1/2 cană suc proaspăt de portocale</td>
+</tr>
+<tr>
+<td>2 linguri sos de soia cu conținut scăzut de sodiu</td>
+</tr>
+<tr>
+<td>1 lingură ghimbir proaspăt ras</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi tocat</td>
+</tr>
+<tr>
+<td>1 linguriță ulei de susan prăjit</td>
+</tr>
+<tr>
+<td>1/4 linguriță fulgi de ardei iute (opțional)</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Pune pulpele de pui într-o pungă de plastic resigilabilă sau într-un recipient.</li>
+<li>Într-un bol mic, amestecă sucul de portocale, sosul de soia, ghimbirul ras, usturoiul tocat, uleiul de susan și fulgii de ardei iute (dacă îi folosești).</li>
+<li>Toarnă marinada peste pui, asigurându-te că este bine acoperit.</li>
+<li>Închide punga sau acoperă recipientul și dă la frigider pentru cel puțin 30 de minute (sau până la 4 ore).</li>
+<li>Scoate puiul din marinadă, păstrând marinada pentru gătit.</li>
+<li>Încinge o tigaie la foc mediu-mare și gătește puiul până devine auriu și gătit complet.</li>
+<li>În timp ce puiul se gătește, fierbe marinada păstrată timp de 5 minute pentru a te asigura că este sigură pentru consum.</li>
+<li>Servește puiul stropit cu sosul din marinadă.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 235 kcal · Proteine: 23g · Carbohidrați: 15g · Grăsimi: 8g</p>
+</blockquote>
+<p><em>pui, portocală, ghimbir, asiatic, marinadă</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Pui Marinat Picant cu Coriandru și Lime</h3>
+<p>⏱ 10 min  ·  🍽 4 Porții  ·  💪 24g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 piepturi de pui tăiate cuburi</td>
+</tr>
+<tr>
+<td>1/4 cană suc proaspăt de lime</td>
+</tr>
+<tr>
+<td>2 linguri coriandru proaspăt tocat</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi, tocat</td>
+</tr>
+<tr>
+<td>1/2 ardei jalapeño, tocat fin (fără semințe pentru mai puțin picant)</td>
+</tr>
+<tr>
+<td>1 linguriță chimion măcinat</td>
+</tr>
+<tr>
+<td>1 linguriță pudră de chili</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol mediu, combinați sucul de lime, coriandrul tocat, usturoiul tocat, ardeiul jalapeño tocat, chimionul, pudra de chili, sarea și piperul.</li>
+<li>Adăugați cuburile de pui în bol și amestecați bine pentru a le acoperi cu marinada.</li>
+<li>Acoperiți bolul și dați la frigider pentru cel puțin 20 de minute (sau până la 1 oră).</li>
+<li>Scoateți puiul din marinada.</li>
+<li>Gătiți puiul într-o tigaie încinsă cu puțin ulei până devine auriu și gătit.</li>
+<li>Serviți fierbinte ca fel principal sau în tacos.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 210 kcal · Proteine: 24g · Carbohidrați: 6g · Grăsimi: 9g</p>
+</blockquote>
+<p><em>pui, picant, lime, coriandru, mexican, marinat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Pui Marinat Cremis din Iaurt și Verdețuri</h3>
+<p>⏱ 15 min  ·  🍽 4 Porții  ·  💪 26g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 piepturi de pui</td>
+</tr>
+<tr>
+<td>1/2 cană iaurt grecesc simplu, neîndulcit</td>
+</tr>
+<tr>
+<td>2 linguri pătrunjel proaspăt tocat</td>
+</tr>
+<tr>
+<td>1 lingură mărar proaspăt tocat</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi, zdrobit</td>
+</tr>
+<tr>
+<td>1 lingură suc de lămâie</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, amestecați iaurtul grecesc, pătrunjelul, mărarul, usturoiul zdrobit, sucul de lămâie, sarea și piperul.</li>
+<li>Puneți piepturile de pui într-un recipient și turnați marinada de iaurt peste ele, asigurându-vă că le acoperiți complet.</li>
+<li>Acoperiți recipientul și dați la rece timp de cel puțin 30 de minute (sau până la 4 ore).</li>
+<li>Scoateți puiul din marinadă și aruncați excesul de marinadă.</li>
+<li>Gătiți puiul la grătar, la cuptor sau într-o tigaie, până devine auriu și este gătit.</li>
+<li>Lăsați puiul să se odihnească câteva minute înainte de servire pentru ca sucurile să se așeze.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 205 kcal · Proteine: 26g · Carbohidrați: 4g · Grăsimi: 9g</p>
+</blockquote>
+<p><em>pui, iaurt, verdețuri, cremos, marinat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Pui Marinat cu Miere și Muștar Dijon</h3>
+<p>⏱ 10 min  ·  🍽 4 Porții  ·  💪 22g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 piepturi de pui</td>
+</tr>
+<tr>
+<td>3 linguri de miere</td>
+</tr>
+<tr>
+<td>2 linguri de muștar Dijon</td>
+</tr>
+<tr>
+<td>1 lingură de ulei de măsline</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi, tocat</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, amestecați mierea, muștarul Dijon, uleiul de măsline, usturoiul tocat, sarea și piperul.</li>
+<li>Puneți piepturile de pui într-o pungă de plastic cu fermoar sau într-un recipient.</li>
+<li>Turnați marinada peste pui, asigurându-vă că este bine acoperit.</li>
+<li>Închideți punga sau acoperiți recipientul și lăsați la frigider pentru cel puțin 30 de minute (sau până la 2 ore).</li>
+<li>Scoateți puiul din marinadă și aruncați marinada.</li>
+<li>Gătiți puiul la grătar sau la cuptor la 200°C (400°F) până devine auriu și gătit.</li>
+<li>Lăsați puiul să se odihnească câteva minute înainte de servire.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 230 kcal · Proteine: 22g · Carbohidrați: 18g · Grăsimi: 7g</p>
+</blockquote>
+<p><em>pui, miere, muștar, dulce, sărat, marinat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Pui Marinat cu Usturoi și Ierburi Mediteraneene</h3>
+<p>⏱ 10 min · 🍽 4 Porții · 💪 24g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 piepturi de pui</td>
+</tr>
+<tr>
+<td>4 căței de usturoi, tocați mărunt</td>
+</tr>
+<tr>
+<td>2 linguri de ulei de măsline</td>
+</tr>
+<tr>
+<td>1 lingură de oregano uscat</td>
+</tr>
+<tr>
+<td>1 lingură de cimbru uscat</td>
+</tr>
+<tr>
+<td>1/2 linguriță de rozmarin uscat</td>
+</tr>
+<tr>
+<td>Sucul de la 1/2 lămâie</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, amesteca usturoiul tocat, uleiul de măsline, oregano, cimbrul, rozmarinul, sucul de lămâie, sarea și piperul.</li>
+<li>Pune piepturile de pui într-un recipient și toarnă marinada peste ele, asigurându-te că sunt bine acoperite.</li>
+<li>Acoperă recipientul și dă la frigider pentru cel puțin 30 de minute (sau până la 2 ore).</li>
+<li>Scoate puiul din marinadă și aruncă excesul de marinadă.</li>
+<li>Gătește puiul la grătar, la cuptor sau în tigaie până devine auriu și gătit.</li>
+<li>Servește cald, garnisit cu pătrunjel proaspăt, dacă dorești.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 225 kcal · Proteine: 24g · Carbohidrați: 4g · Grăsimi: 12g</p>
+</blockquote>
+<p><em>pui, usturoi, mediteranean, ierburi, rapid, marinat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Pui Marinat Rapid Teriyaki</h3>
+<p>⏱ 5 min  ·  🍽 4 Porții  ·  💪 21g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 piepturi de pui tăiate cuburi</td>
+</tr>
+<tr>
+<td>1/2 cană sos teriyaki din comerț</td>
+</tr>
+<tr>
+<td>1 lingură ghimbir proaspăt ras</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi, tocat</td>
+</tr>
+<tr>
+<td>1 linguriță ulei de susan</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, amestecă sosul teriyaki, ghimbirul ras, usturoiul tocat și uleiul de susan.</li>
+<li>Adaugă bucățile de pui în bol și amestecă pentru a le acoperi bine cu marinada.</li>
+<li>Acoperă bolul și lasă la frigider cel puțin 15 minute (sau până la 30 de minute pentru o aromă mai intensă).</li>
+<li>Scoate puiul din marinadă.</li>
+<li>Gătește puiul într-o tigaie încinsă la foc mediu-mare până devine auriu și gătit complet.</li>
+<li>Servește imediat, opțional cu semințe de susan și ceapă verde tocată.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 215 kcal · Proteine: 21g · Carbohidrați: 16g · Grăsimi: 6g</p>
+</blockquote>
+<p><em>pui, teriyaki, asiatic, rapid, marinat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Pui Marinat cu Muștar și Miere, cu Bacon</h3>
+<p>⏱ 10 min  ·  🍽 4 Porții  ·  💪 25g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 piepturi de pui</td>
+</tr>
+<tr>
+<td>3 linguri miere</td>
+</tr>
+<tr>
+<td>2 linguri muștar boabe întregi</td>
+</tr>
+<tr>
+<td>1 lingură sos Worcestershire</td>
+</tr>
+<tr>
+<td>2 felii bacon, tocate și gătite crocant</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, amesteca mierea, muștarul boabe întregi, sosul Worcestershire, sarea și piperul.</li>
+<li>Pune piepturile de pui într-un recipient și toarnă marinada peste ele, asigurându-te că le acoperi complet.</li>
+<li>Acoperă recipientul și lasă la frigider cel puțin 30 de minute (sau până la 1 oră).</li>
+<li>Scoate puiul din marinadă și aruncă excesul de marinadă.</li>
+<li>Gătește puiul la grătar sau la cuptor până devine auriu și gătit.</li>
+<li>Presară baconul crocant tocat peste puiul gătit înainte de a servi.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 250 kcal · Proteine: 25g · Carbohidrați: 12g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>pui, miere, muștar, bacon, sărat, marinat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Pui Marinat Indian cu Iaurt și Condimente</h3>
+<p>⏱ 15 min · 🍽 4 Porții · 💪 22g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 piepturi de pui tăiate cuburi</td>
+</tr>
+<tr>
+<td>1/2 cană iaurt natural, neîndulcit</td>
+</tr>
+<tr>
+<td>1 lingură pastă de ghimbir și usturoi</td>
+</tr>
+<tr>
+<td>1 linguriță turmeric măcinat</td>
+</tr>
+<tr>
+<td>1 linguriță chimion măcinat</td>
+</tr>
+<tr>
+<td>1 linguriță garam masala</td>
+</tr>
+<tr>
+<td>1/2 linguriță pudră de chili</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, amestecă iaurtul, pasta de ghimbir și usturoi, turmericul, chimionul, garam masala, pudra de chili și sarea.</li>
+<li>Adaugă cuburile de pui în amestecul de iaurt și condimente, asigurându-te că sunt bine acoperite.</li>
+<li>Acoperă bolul și dă la frigider pentru cel puțin 30 de minute (sau până la 4 ore).</li>
+<li>Scoate puiul din marinadă.</li>
+<li>Gătește puiul într-o tigaie încinsă cu puțin ulei, până devine auriu și complet gătit.</li>
+<li>Servește fierbinte, garnisit cu coriandru proaspăt, dacă dorești.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 230 kcal · Proteine: 22g · Carbohidrați: 8g · Grăsimi: 10g</p>
+</blockquote>
+<p><em>pui, indian, iaurt, condimente, marinat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Pui Marinat Cítric cu Ierburi Proaspete</h3>
+<p>⏱ 10 min · 🍽 4 Porții · 💪 23g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 piepturi de pui</td>
+</tr>
+<tr>
+<td>Sucul de la 1/2 lămâie</td>
+</tr>
+<tr>
+<td>Sucul de la 1/2 portocală</td>
+</tr>
+<tr>
+<td>2 linguri pătrunjel proaspăt tocat</td>
+</tr>
+<tr>
+<td>1 lingură ceapă verde proaspătă tocată</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi, tocat</td>
+</tr>
+<tr>
+<td>2 linguri ulei de măsline</td>
+</tr>
+<tr>
+<td>Sare și piper după gust</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, combinați sucul de lămâie, sucul de portocală, pătrunjelul tocat, ceapa verde tocată, usturoiul tocat, uleiul de măsline, sarea și piperul.</li>
+<li>Așezați piepturile de pui într-un recipient și turnați marinada citrică peste ele, asigurându-vă că le acoperiți complet.</li>
+<li>Acoperiți recipientul și puneți-l la frigider pentru cel puțin 30 de minute (sau până la 1 oră).</li>
+<li>Scoateți puiul din marinadă și aruncați excesul de marinadă.</li>
+<li>Gătiți puiul pe grătar, la cuptor sau într-o tigaie până devine auriu și gătit.</li>
+<li>Lăsați puiul să se odihnească câteva minute înainte de servire, pentru ca sucurile să se așeze.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 215 kcal · Proteine: 23g · Carbohidrați: 6g · Grăsimi: 9g</p>
+</blockquote>
+<p><em>pui, citric, ierburi, proaspăt, marinat</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h1 id="sec_7_marinate_pentru_pe_te">Marinate pentru Pește</h1>
+
+<div class="pagebreak"></div>
+
+
+<h3>File de Biban cu Lămâie și Ierburi Proaspete</h3>
+<p>⏱ 10 min  ·  🍽 2 Porții  ·  💪 35g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 fileuri de biban (aprox. 150g fiecare)</td>
+</tr>
+<tr>
+<td>1 lămâie, tăiată felii subțiri</td>
+</tr>
+<tr>
+<td>2 crenguțe de cimbru proaspăt</td>
+</tr>
+<tr>
+<td>2 crenguțe de rozmarin proaspăt</td>
+</tr>
+<tr>
+<td>2 linguri ulei de măsline extravirgin</td>
+</tr>
+<tr>
+<td>Sare după gust</td>
+</tr>
+<tr>
+<td>Piper negru proaspăt măcinat</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălziți cuptorul la 200°C (400°F).</li>
+<li>Așezați fileurile de biban într-o tavă de copt.</li>
+<li>Distribuiți feliile de lămâie peste fileuri.</li>
+<li>Așezați crenguțele de cimbru și rozmarin peste lămâie.</li>
+<li>Stropiți cu ulei de măsline extravirgin.</li>
+<li>Condimentați cu sare și piper după gust.</li>
+<li>Coaceți timp de 12-15 minute, sau până când peștele este fraged și se desface ușor cu o furculiță.</li>
+<li>Serviți cald.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 350 kcal · Proteine: 35g · Carbohidrați: 5g · Grăsimi: 20g</p>
+</blockquote>
+<p><em>pește, lămâie, ierburi, rapid, sănătos</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Somon marinat în sos de soia și ghimbir cu usturoi</h3>
+<p>⏱ 15 min · 🍽 2 Porții · 💪 40g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 fileuri de somon (aprox. 150g fiecare)</td>
+</tr>
+<tr>
+<td>3 linguri sos de soia cu conținut redus de sodiu</td>
+</tr>
+<tr>
+<td>1 lingură miere</td>
+</tr>
+<tr>
+<td>1 linguriță ghimbir proaspăt ras</td>
+</tr>
+<tr>
+<td>2 căței de usturoi tocați mărunt</td>
+</tr>
+<tr>
+<td>1 lingură ulei de susan</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, amestecați sosul de soia, mierea, ghimbirul ras, usturoiul tocat și uleiul de susan.</li>
+<li>Puneți fileurile de somon într-o pungă ermetică sau un recipient plat.</li>
+<li>Turnați marinada peste somon, asigurându-vă că este bine acoperit.</li>
+<li>Marinează în frigider timp de cel puțin 15 minute (sau până la 30 de minute pentru o aromă mai intensă).</li>
+<li>Preîncălziți o tigaie la foc mediu-mare.</li>
+<li>Gătiți somonul în tigaie timp de 4-5 minute pe fiecare parte, până când este gătit după preferință.</li>
+<li>Scoateți somonul din tigaie și serviți.</li>
+<li>Opțional: păstrați puțină marinada pentru a stropi la servire.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 420 kcal · Proteine: 40g · Carbohidrați: 10g · Grăsimi: 25g</p>
+</blockquote>
+<p><em>somon, soia, ghimbir, usturoi, asiatic</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Cod de sare confiat în ulei de măsline și ardei copți</h3>
+<p>⏱ 20 min  ·  🍽 2 Porții  ·  💪 30g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 fileuri de cod de sare dezalcalinizat (aprox. 120g fiecare)</td>
+</tr>
+<tr>
+<td>1 ardei roșu, copt și curățat</td>
+</tr>
+<tr>
+<td>1 ardei galben, copt și curățat</td>
+</tr>
+<tr>
+<td>2 căței de usturoi, feliați</td>
+</tr>
+<tr>
+<td>Ulei de măsline extravirgin (suficient pentru a acoperi codul de sare)</td>
+</tr>
+<tr>
+<td>Crenguță de pătrunjel proaspăt tocat</td>
+</tr>
+<tr>
+<td>Sare și piper</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Tăiați ardeii copți în fâșii.</li>
+<li>Așezați fileurile de cod de sare într-o tigaie sau oală joasă.</li>
+<li>Distribuiți usturoiul feliat și fâșiile de ardei în jurul codului de sare.</li>
+<li>Turnați ulei de măsline extravirgin până când fileurile de cod de sare sunt complet acoperite.</li>
+<li>Gătiți la foc foarte mic (confitat) timp de aproximativ 15-20 de minute, sau până când codul de sare este fraged și se fărâmițează.</li>
+<li>Scoateți cu grijă codul de sare din tigaie.</li>
+<li>Serviți codul de sare pe un pat de ardei, stropit cu uleiul infuzat și presărat cu pătrunjel tocat.</li>
+<li>Asezonați cu sare și piper, dacă este necesar.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 480 kcal · Proteine: 30g · Carbohidrați: 15g · Grăsimi: 35g</p>
+</blockquote>
+<p><em>cod de sare, confiat, ardei, mediteranean, ulei de măsline</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Dorada la Grătar cu Marinadă de Citrice și Ardei Iute</h3>
+<p>⏱ 12 min · 🍽 2 Porții · 💪 32g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 dorade întregi, curățate</td>
+</tr>
+<tr>
+<td>1 portocală, suc și coajă rasă</td>
+</tr>
+<tr>
+<td>1 lime, suc și coajă rasă</td>
+</tr>
+<tr>
+<td>1 ardei iute serrano mic, tocat mărunt (fără semințe dacă se preferă mai puțin picant)</td>
+</tr>
+<tr>
+<td>2 linguri coriandru proaspăt tocat</td>
+</tr>
+<tr>
+<td>2 linguri ulei de măsline</td>
+</tr>
+<tr>
+<td>Sare</td>
+</tr>
+<tr>
+<td>Piper negru</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, amestecați sucul și coaja rasă de portocală și lime, ardeiul iute tocat, coriandrul, uleiul de măsline, sarea și piperul.</li>
+<li>Faceți 2-3 tăieturi diagonale pe fiecare parte a doradelor.</li>
+<li>Ungeți marinada pe interiorul și exteriorul doradelor, asigurându-vă că pătrunde în tăieturi.</li>
+<li>Lăsați la marinat la temperatura camerei timp de 10 minute.</li>
+<li>Preîncălziți grătarul la foc mediu-mare.</li>
+<li>Așezați doradele pe grătarul încins.</li>
+<li>Gătiți timp de 6-8 minute pe fiecare parte, sau până când pielea este crocantă și peștele este gătit complet.</li>
+<li>Serviți fierbinte.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 380 kcal · Proteine: 32g · Carbohidrați: 8g · Grăsimi: 25g</p>
+</blockquote>
+<p><em>dorada, grătar, citrice, ardei iute, vară</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Hrean în Scabeche Rapid din Vin Alb și Dafin</h3>
+<p>⏱ 18 min  ·  🍽 2 Porții  ·  💪 28g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 fileuri de hrean (aproximativ 130g fiecare)</td>
+</tr>
+<tr>
+<td>1/2 ceapă roșie, tăiată julien fin</td>
+</tr>
+<tr>
+<td>2 căței de usturoi, feliați</td>
+</tr>
+<tr>
+<td>1 frunză de dafin</td>
+</tr>
+<tr>
+<td>50 ml vin alb sec</td>
+</tr>
+<tr>
+<td>50 ml ulei de măsline extravirgin</td>
+</tr>
+<tr>
+<td>1 linguriță oțet de vin alb</td>
+</tr>
+<tr>
+<td>Sare și piper</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Usucă fileurile de hrean cu hârtie de bucătărie și asezonează-le cu sare și piper.</li>
+<li>Într-o tigaie, încălzește uleiul de măsline la foc mediu.</li>
+<li>Sotează ceapa roșie și usturoiul feliat până devin moi și ușor aurii.</li>
+<li>Adaugă frunza de dafin și vinul alb. Fierbe la foc mic timp de 2 minute pentru ca alcoolul să se evapore.</li>
+<li>Adaugă oțetul de vin alb.</li>
+<li>Așază fileurile de hrean în tigaia cu amestecul fierbinte.</li>
+<li>Gătește la foc mic, acoperind tigaia, timp de aproximativ 6-8 minute pe fiecare parte, sau până când peștele este gătit.</li>
+<li>Servește hreanul scăldat în sosul de scabeche, cu ceapa și usturoiul.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 390 kcal · Proteină: 28g · Carbohidrați: 7g · Grăsime: 28g</p>
+</blockquote>
+<p><em>hrean, scabeche, vin alb, rapid, tradițional</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>File de Chef cu Unt de Lămâie și Capere</h3>
+<p>⏱ 8 min · 🍽 2 Porții · 💪 38g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 fileuri de chef (aprox. 160g fiecare)</td>
+</tr>
+<tr>
+<td>3 linguri de unt nesărat</td>
+</tr>
+<tr>
+<td>1 lămâie, suc</td>
+</tr>
+<tr>
+<td>1 lingură de capere, clătite și tocate</td>
+</tr>
+<tr>
+<td>1 lingură de pătrunjel proaspăt tocat</td>
+</tr>
+<tr>
+<td>Sare</td>
+</tr>
+<tr>
+<td>Piper negru</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Condimentați fileurile de chef cu sare și piper.</li>
+<li>Încălziți o tigaie la foc mediu-înalt cu puțin ulei (opțional, dacă tigaia nu este antiaderentă).</li>
+<li>Rumeniți fileurile de chef timp de 3-4 minute pe fiecare parte, până când sunt gătite.</li>
+<li>Scoateți peștele din tigaie și rezervați-l.</li>
+<li>În aceeași tigaie, topiți untul la foc mediu-mic.</li>
+<li>Adăugați sucul de lămâie și caperele tocate. Gătiți timp de 1 minut.</li>
+<li>Încorporați pătrunjelul tocat.</li>
+<li>Turnați sosul de unt cu lămâie și capere peste fileurile de chef și serviți imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 450 kcal · Proteine: 38g · Carbohidrați: 4g · Grăsimi: 30g</p>
+</blockquote>
+<p><em>chef, unt, lămâie, capere, elegant</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Pește Alb Marinat în Iaurt și Condimente cu Turmeric</h3>
+<p>⏱ 10 min  ·  🍽 3 Porții  ·  💪 25g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3 fileuri de pește alb (tilapia, basa, etc. aprox. 100g fiecare)</td>
+</tr>
+<tr>
+<td>1/2 cană iaurt natural neîndulcit</td>
+</tr>
+<tr>
+<td>1 linguriță pudră de turmeric</td>
+</tr>
+<tr>
+<td>1/2 linguriță chimion măcinat</td>
+</tr>
+<tr>
+<td>1/4 linguriță coriandru măcinat</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi tocat</td>
+</tr>
+<tr>
+<td>Sare și piper</td>
+</tr>
+<tr>
+<td>Un strop de ulei vegetal</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol, amestecați iaurtul natural, turmericul, chimionul, coriandrul, usturoiul tocat, sarea și piperul.</li>
+<li>Adăugați fileurile de pește alb în marinada de iaurt și asigurați-vă că sunt bine acoperite.</li>
+<li>Lăsați la marinat la frigider timp de cel puțin 10 minute.</li>
+<li>Încălziți puțin ulei vegetal într-o tigaie la foc mediu.</li>
+<li>Scoateți fileurile de pește din marinadă (aruncați excesul de marinadă).</li>
+<li>Gătiți fileurile de pește în tigaia fierbinte timp de 4-5 minute pe fiecare parte, sau până când sunt bine gătite și se sfărâmă ușor.</li>
+<li>Serviți cald.</li>
+<li>Opțional: serviți cu orez basmati și o garnitură de castraveți și iaurt.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 320 kcal · Proteine: 25g · Carbohidrați: 10g · Grăsimi: 18g</p>
+</blockquote>
+<p><em>pește alb, iaurt, turmeric, condimente, indian</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Fileuri de Tilapia în Sos Crem de Coriandru și Lime</h3>
+<p>⏱ 15 min  ·  🍽 2 Porții  ·  💪 30g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 fileuri de tilapia (aprox. 140g fiecare)</td>
+</tr>
+<tr>
+<td>1/4 cană coriandru proaspăt tocat</td>
+</tr>
+<tr>
+<td>2 linguri suc proaspăt de lime</td>
+</tr>
+<tr>
+<td>1/4 cană smântână sau iaurt grecesc</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi tocat</td>
+</tr>
+<tr>
+<td>1 lingură ulei de măsline</td>
+</tr>
+<tr>
+<td>Sare</td>
+</tr>
+<tr>
+<td>Piper negru</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Condimentați fileurile de tilapia cu sare și piper.</li>
+<li>Încălziți uleiul de măsline într-o tigaie la foc mediu-mare.</li>
+<li>Gătiți fileurile de tilapia timp de 3-4 minute pe fiecare parte, până când sunt gătite și se sfărâmă ușor.</li>
+<li>Scoateți peștele din tigaie și păstrați-l deoparte.</li>
+<li>Într-un bol mic, amestecați coriandrul tocat, sucul de lime, smântâna (sau iaurtul grecesc) și usturoiul tocat.</li>
+<li>Condimentați sosul cu sare și piper după gust.</li>
+<li>Așezați fileurile de tilapia pe farfurii pentru servire.</li>
+<li>Turnați sosul cremos de coriandru și lime peste fileuri și serviți imediat.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 370 kcal · Proteină: 30g · Carbohidrați: 6g · Grăsime: 24g</p>
+</blockquote>
+<p><em>tilapia, cremos, coriandru, lime, proaspăt</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>Pește Alb la Cuptor cu Roșii Cherry și Măsline</h3>
+<p>⏱ 10 min · 🍽 4 Porții · 💪 27g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 fileuri de pește alb (dorada, biban, etc. aprox. 120g fiecare)</td>
+</tr>
+<tr>
+<td>1 cană de roșii cherry, tăiate pe jumătate</td>
+</tr>
+<tr>
+<td>1/2 cană de măsline Kalamata, fără sâmburi</td>
+</tr>
+<tr>
+<td>2 linguri de ulei de măsline extra virgin</td>
+</tr>
+<tr>
+<td>1 cățel de usturoi tocat</td>
+</tr>
+<tr>
+<td>1 linguriță de oregano uscat</td>
+</tr>
+<tr>
+<td>Sare și piper negru proaspăt măcinat</td>
+</tr>
+<tr>
+<td>Pătrunjel proaspăt tocat pentru decorare</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Preîncălziți cuptorul la 200°C (400°F).</li>
+<li>Într-o tavă de copt, amestecați roșiile cherry, măslinele, uleiul de măsline, usturoiul tocat și oregano.</li>
+<li>Condimentați amestecul de legume cu sare și piper.</li>
+<li>Așezați fileurile de pește alb peste stratul de legume din tava de copt.</li>
+<li>Condimentați fileurile de pește cu sare și piper.</li>
+<li>Coaceți timp de 15-20 de minute, sau până când peștele este gătit și se desface ușor cu o furculiță.</li>
+<li>Presărați pătrunjel proaspăt tocat înainte de servire.</li>
+<li>Serviți cald.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 350 kcal · Proteine: 27g · Carbohidrați: 12g · Grăsimi: 20g</p>
+</blockquote>
+<p><em>pește alb, roșii, măsline, copt, mediteranean</em></p>
+
+<div class="pagebreak"></div>
+
+
+<h3>File de Merluza Marinat în Muștar Dijon și Mărar</h3>
+<p>⏱ 10 min  ·  🍽 2 Porții  ·  💪 29g</p>
+<p><strong>Ingrediente:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ingrediente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2 fileuri de merluza (aprox. 130g fiecare)</td>
+</tr>
+<tr>
+<td>2 linguri de muștar Dijon</td>
+</tr>
+<tr>
+<td>1 lingură de mărar proaspăt tocat</td>
+</tr>
+<tr>
+<td>1 lingură de iaurt grecesc sau smântână</td>
+</tr>
+<tr>
+<td>1 linguriță de coajă de lămâie rasă</td>
+</tr>
+<tr>
+<td>Sare și piper</td>
+</tr>
+<tr>
+<td>1 lingură de ulei de măsline</td>
+</tr>
+</tbody></table>
+<p><strong>Instrucțiuni:</strong></p>
+<ol>
+<li>Într-un bol mic, amestecați muștarul Dijon, mărarul tocat, iaurtul grecesc (sau smântâna) și coaja de lămâie rasă.</li>
+<li>Condimentați marinada cu sare și piper.</li>
+<li>Puneți fileurile de merluza într-o pungă ermetică sau un recipient plat.</li>
+<li>Turnați marinada peste pește, asigurându-vă că este bine acoperit.</li>
+<li>Marinați la frigider timp de 10 minute.</li>
+<li>Încălziți uleiul de măsline într-o tigaie la foc mediu-mare.</li>
+<li>Scoateți fileurile de merluza din marinadă (aruncați excesul).</li>
+<li>Gătiți fileurile în tigaia încinsă timp de 3-4 minute pe fiecare parte, sau până când sunt gătite.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Informații Nutriționale:</strong> 360 kcal · Proteine: 29g · Carbohidrați: 5g · Grăsimi: 23g</p>
+</blockquote>
+<p><em>merluza, muștar, mărar, iaurt, rapid</em></p>
+
+<div class="pagebreak"></div>
+
+
+</div>
+
+</body>
+</html>

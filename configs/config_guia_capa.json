@@ -1,0 +1,65 @@
+{
+  "productName": "Guía del Método Capa por Capa",
+  "language": "Español",
+  "outputDir": "src/data/guia_capa/generated",
+  "generateImages": false,
+  "isGuide": true,
+  "chapters": [
+    {
+      "title": "El Método Capa por Capa: La Ciencia de una Ensalada Perfecta",
+      "sections": [
+        "Por qué el orden importa: textura, sabor y presentación",
+        "Las 6 capas fundamentales de una ensalada perfecta",
+        "Errores comunes que arruinan tus ensaladas"
+      ]
+    },
+    {
+      "title": "Capa 1 — La Base Verde",
+      "sections": [
+        "Tipos de hojas verdes y cuándo usar cada una",
+        "Cómo mezclar hojas para máximo sabor y textura",
+        "Guía de 15 bases verdes con maridajes ideales"
+      ]
+    },
+    {
+      "title": "Capa 2 — Las Verduras y Vegetales",
+      "sections": [
+        "Verduras crudas vs asadas vs encurtidas",
+        "Cortes que cambian el sabor: juliana, cubos, láminas",
+        "Guía de temporada: qué vegetales usar en cada mes"
+      ]
+    },
+    {
+      "title": "Capa 3 — La Proteína",
+      "sections": [
+        "Proteínas animales: pollo, atún, huevo, camarones",
+        "Proteínas vegetales: legumbres, tofu, tempeh, edamame",
+        "Cómo preparar y marinar proteínas para ensalada"
+      ]
+    },
+    {
+      "title": "Capa 4 — Los Crujientes y Toppings",
+      "sections": [
+        "Frutos secos y semillas: cuáles usar y cómo tostarlos",
+        "Croutons caseros, chips de verdura y otros crujientes",
+        "Quesos, frutas deshidratadas y superfoods como toppings"
+      ]
+    },
+    {
+      "title": "Capa 5 — El Aderezo Perfecto",
+      "sections": [
+        "La fórmula mágica: ácido + grasa + sabor + sal",
+        "10 aderezos clásicos que debes dominar",
+        "Cómo crear tus propios aderezos únicos"
+      ]
+    },
+    {
+      "title": "Bonus: Más de 50 Ingredientes Ideales para Combinar",
+      "sections": [
+        "Lista completa de ingredientes por categoría",
+        "Tabla de combinaciones ganadoras",
+        "20 ensaladas ejemplo armadas capa por capa"
+      ]
+    }
+  ]
+}

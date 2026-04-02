@@ -1,0 +1,30 @@
+{
+  "productName": "Recetas Pre y Post Entrenamiento",
+  "language": "Español",
+  "outputDir": "src/data/whey_bonos/generated/preworkout",
+  "generateImages": false,
+  "blocks": [
+    {
+      "name": "Pre-Entrenamiento",
+      "sections": [
+        "Energía Rápida con Carbohidratos",
+        "Batidos Pre-Workout",
+        "Snacks Pre-Gimnasio",
+        "Comidas 1 Hora Antes",
+        "Bebidas Energéticas Naturales"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Post-Entrenamiento",
+      "sections": [
+        "Recuperación con Whey",
+        "Batidos Post-Workout",
+        "Comidas de Recuperación",
+        "Snacks Post-Gimnasio",
+        "Cenas de Recuperación"
+      ],
+      "recipesPerSection": 10
+    }
+  ]
+}

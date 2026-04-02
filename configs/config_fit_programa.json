@@ -1,0 +1,57 @@
+{
+  "productName": "Programa de Alimentación Fitness",
+  "language": "Español",
+  "outputDir": "src/data/fit_programa/generated",
+  "generateImages": false,
+  "isGuide": true,
+  "chapters": [
+    {
+      "title": "Calcula tus Necesidades: TDEE y Macros",
+      "sections": [
+        "Cómo calcular tu gasto calórico diario (TDEE) paso a paso",
+        "Distribución de macros para pérdida de peso vs ganancia muscular",
+        "Tabla de calorías y macros por peso corporal y nivel de actividad"
+      ]
+    },
+    {
+      "title": "Plan de 4 Semanas para Pérdida de Peso",
+      "sections": [
+        "Semana 1-2: Fase de adaptación (déficit moderado)",
+        "Semana 3-4: Fase de aceleración (déficit más agresivo)",
+        "Menú diario completo con horarios de comida"
+      ]
+    },
+    {
+      "title": "Plan de 4 Semanas para Ganar Masa Muscular",
+      "sections": [
+        "Semana 1-2: Superávit calórico controlado",
+        "Semana 3-4: Carga progresiva con nutrición",
+        "Menú diario completo con timing de proteínas"
+      ]
+    },
+    {
+      "title": "Timing Nutricional y Entrenamiento",
+      "sections": [
+        "Qué comer 1-2 horas antes de entrenar",
+        "La ventana anabólica: qué comer dentro de los 45 min post-entreno",
+        "Comidas en días de descanso vs días de entrenamiento"
+      ]
+    },
+    {
+      "title": "Plantillas Semanales Imprimibles",
+      "sections": [
+        "Plantilla de menú semanal en blanco para personalizar",
+        "Plantilla de seguimiento de macros diarios",
+        "Plantilla de progreso semanal (peso, medidas, energía)"
+      ]
+    },
+    {
+      "title": "Preguntas Frecuentes y Ajustes",
+      "sections": [
+        "¿Qué hacer si llegas a un estancamiento (plateau)?",
+        "Cómo adaptar el plan si comes fuera de casa o viajas",
+        "Cheat meals: cómo incluirlos sin arruinar tu progreso"
+      ]
+    }
+  ]
+}

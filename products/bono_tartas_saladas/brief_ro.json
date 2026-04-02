@@ -1,0 +1,16 @@
+{
+  "title": "TARTE SĂRATE FĂRĂ GLUTEN",
+  "subtitle": "Baze de tartă și umpluturi sărate — simple, delicioase și de încredere",
+  "tipo": "recetario_bono",
+  "theme": "recetario",
+  "language": "Romanian",
+  "author": "Elena Popescu",
+  "audience": "Personas que buscan opciones saladas sin gluten para almuerzos, cenas ligeras o reuniones.",
+  "tone": "Sofisticado pero accesible. Recetas elegantes fáciles de ejecutar.",
+  "target": {
+    "pages": 45,
+    "wordCount": 14000,
+    "recipes": 20
+  },
+  "imageStyle": "professional food photography, warm bakery lighting, rustic wooden table, flour dust, artisan style, shallow depth of field, no text, no letters, no words"
+}

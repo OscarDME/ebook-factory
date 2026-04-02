@@ -1,0 +1,553 @@
+// TRANSLATED TO: RO
+
+export const meta = {
+  "collectionId": "airfryer-proteicas",
+  "block": "Airfryer Bogată În Proteine",
+  "section": "Boluri/Meal Prep",
+  "part": 1,
+  "count": 10
+};
+
+export const recetas = [
+  {
+    "seq": 161,
+    "id": "bowl-mediterraneo-pollo-limon-hierbas-airfryer",
+    "name": "Bol Mediteranean de Pui cu Lămâie și Ierburi",
+    "block": "Airfryer Bogată În Proteine",
+    "section": "Boluri/Meal Prep",
+    "prepTime": 20,
+    "servings": 2,
+    "protein": "42g",
+    "ingredients": [
+      "300g piept de pui fără piele și os, tăiat cuburi de 2-3 cm",
+      "1 lămâie (sucul de la jumătate de lămâie și coaja rasă de la una întreagă)",
+      "2 linguri de ulei de măsline extravirgin",
+      "1 linguriță de oregano uscat",
+      "1 linguriță de cimbru uscat",
+      "1/2 linguriță de usturoi pudră (sau 1 cățel de usturoi tocat mărunt)",
+      "Sare și piper negru proaspăt măcinat, după gust",
+      "1 dovlecel mediu (aprox. 150g), tăiat cuburi",
+      "1 ardei roșu mediu (aprox. 150g), tăiat cuburi",
+      "80g cușcuș cu bob mediu (înlocuitor: quinoa sau orez brun fiert)",
+      "160ml supă fierbinte de pui sau legume (sau apă fierbinte)",
+      "100g roșii cherry, tăiate pe jumătate",
+      "Opțional pentru servire: Pătrunjel proaspăt tocat, 2 linguri de măsline fără sâmburi, 1/4 ceapă roșie tocată mărunt"
+    ],
+    "instructions": [
+      "Într-un bol, combină cuburile de pui cu sucul de la jumătate de lămâie, coaja rasă de lămâie, o lingură de ulei de măsline, oregano, cimbru, usturoi pudră, sare și piper. Amestecă bine și lasă la marinat cel puțin 15 minute (sau până la 30 de minute în frigider).",
+      "Într-un alt bol, amestecă cuburile de dovlecel și ardei roșu cu lingura rămasă de ulei de măsline, un praf de sare și piper. Asigură-te că legumele sunt bine acoperite.",
+      "Preîncălzește friteuza cu aer la 190°C (375°F). Așează puiul marinat într-un singur strat în coșul friteuzei cu aer. Gătește timp de 10-14 minute, întorcând la jumătatea timpului, până când puiul este bine gătit și ușor rumenit la exterior. Scoate puiul și lasă-l deoparte.",
+      "În aceeași friteuză cu aer (nu este necesar să o cureți), adaugă legumele condimentate. Gătește la 190°C (375°F) timp de 10-12 minute, agitând coșul la jumătatea timpului, până când sunt fragede și ușor caramelizate.",
+      "În timp ce puiul și legumele se gătesc, prepară cușcușul. Pune cușcușul într-un bol, toarnă peste el supa fierbinte (sau apă), asigurându-te că este acoperit. Acoperă bolul și lasă să stea 5 minute până când lichidul este absorbit. Apoi, amestecă ușor cu o furculiță pentru a separa boabele.",
+      "Asamblează bolurile: Împarte cușcușul în două boluri. Adaugă puiul gătit, legumele coapte și roșiile cherry tăiate pe deasupra, distribuindu-le în mod egal.",
+      "Pentru un plus de aromă, decorează cu pătrunjel proaspăt tocat, măsline fără sâmburi și/sau ceapă roșie tocată înainte de servire. Savurează bolul tău mediteranean nutritiv și plin de gust!"
+    ],
+    "tags": [
+      "pui",
+      "mediteranean",
+      "airfryer",
+      "proteic",
+      "mealprep",
+      "bol",
+      "lămâie",
+      "ierburi",
+      "sănătos",
+      "rapid"
+    ],
+    "nutrition": {
+      "kcal": 410,
+      "protein_g": 42,
+      "carbs_g": 37,
+      "fat_g": 9
+    },
+    "imageUrl": "https://pub-fc7bc8001c00468599d59941325319d4.r2.dev/recipes/bonos/bowl-mediterraneo-pollo-limon-hierbas-airfryer-b9c828de.png"
+  },
+  {
+    "seq": 162,
+    "id": "bowl-pollo-ahumado-batata-brocoli",
+    "name": "Bol Proteic de Pui Afumat cu Cartof Dulce și Broccoli",
+    "block": "Airfryer Bogată În Proteine",
+    "section": "Boluri/Meal Prep",
+    "prepTime": 15,
+    "servings": 1,
+    "protein": "36g",
+    "ingredients": [
+      "150g piept de pui, fără piele și os, tăiat cuburi de 2-3 cm",
+      "1 cartof dulce mediu (aprox. 150-200g), curățat și tăiat cuburi de 1.5 cm (Înlocuitor: Poți folosi cartof normal, deși cartoful dulce aduce o dulceață și nutrienți diferiți)",
+      "1 cană de buchețele de broccoli (aprox. 100g)",
+      "1 lingură de ulei de măsline extravirgin",
+      "1 linguriță de boia afumată (înlocuitor: boia dulce dacă nu găsești afumată, deși gustul va fi mai puțin intens)",
+      "1/2 linguriță de usturoi pudră",
+      "1/4 linguriță de ceapă pudră",
+      "Sare, după gust",
+      "Piper negru proaspăt măcinat, după gust",
+      "Opțional: suc de 1/4 lămâie pentru servire"
+    ],
+    "instructions": [
+      "Pregătește ingredientele: Taie pieptul de pui cuburi, curăță și taie cartoful dulce cuburi, și spală bine buchețelele de broccoli.",
+      "Condimentează cartoful dulce: Într-un bol mediu, amestecă cuburile de cartof dulce cu 1/2 lingură de ulei de măsline, 1/2 linguriță de boia afumată, 1/4 linguriță de usturoi pudră, un praf de sare și piper. Asigură-te că sunt bine acoperite.",
+      "Condimentează puiul: Într-un alt bol, amestecă cuburile de pui cu 1/2 lingură rămasă de ulei de măsline, 1/2 linguriță rămasă de boia afumată, 1/4 linguriță rămasă de usturoi pudră, ceapa pudră, sare și piper. Amestecă bine.",
+      "Gătește cartoful dulce și puiul în Airfryer: Preîncălzește friteuza cu aer la 190°C (375°F). Așează cartoful dulce condimentat într-un strat uniform în coșul friteuzei cu aer și gătește timp de 10 minute.",
+      "Adaugă puiul și continuă să gătești: După cele 10 minute pentru cartoful dulce, adaugă cuburile de pui în coșul friteuzei cu aer, împreună cu cartoful dulce. Gătește încă 8-10 minute, agitând coșul la jumătatea timpului, până când puiul este bine gătit (fără roz la interior) și cartoful dulce este fraged.",
+      "Încorporează broccoli: Adaugă buchețelele de broccoli în coșul friteuzei cu aer și gătește încă 4-6 minute, sau până când broccoli este al dente (crocant, dar fraged) și de o culoare verde vibrantă.",
+      "Servește: Transferă tot conținutul din friteuza cu aer într-un bol. Dacă dorești, stoarce puțin suc proaspăt de lămâie deasupra pentru a intensifica aromele înainte de a savura."
+    ],
+    "tags": [
+      "Airfryer",
+      "Proteic",
+      "Meal Prep",
+      "Pui",
+      "Cartof Dulce",
+      "Broccoli",
+      "Afumat",
+      "Fără Gluten"
+    ],
+    "nutrition": {
+      "kcal": 450,
+      "protein_g": 36,
+      "carbs_g": 38,
+      "fat_g": 19
+    },
+    "imageUrl": "https://pub-fc7bc8001c00468599d59941325319d4.r2.dev/recipes/bonos/bowl-pollo-ahumado-batata-brocoli-53eb4ae0.png"
+  },
+  {
+    "seq": 163,
+    "id": "bowl-pollo-sesamo-jengibre",
+    "name": "Bol Vibrant de Pui cu Susan și Ghimbir",
+    "block": "Airfryer Bogată În Proteine",
+    "section": "Boluri/Meal Prep",
+    "prepTime": 15,
+    "servings": 2,
+    "protein": "35g",
+    "ingredients": [
+      "300g piept de pui, tăiat cuburi de 2-3 cm",
+      "2 linguri de sos de soia cu conținut scăzut de sare (înlocuitor: tamari fără gluten pentru opțiunea celiacă)",
+      "1 lingură de oțet de orez (înlocuitor: oțet de mere)",
+      "1 lingură de miere sau sirop de arțar",
+      "1 linguriță de ghimbir proaspăt ras (sau 1/2 linguriță de ghimbir pudră)",
+      "2 căței de usturoi, tocați mărunt (sau 1/2 linguriță de usturoi pudră)",
+      "1 linguriță de ulei de susan prăjit",
+      "1/2 linguriță de semințe de susan",
+      "300g buchețele de broccoli proaspăt",
+      "1 linguriță de ulei de măsline (pentru broccoli, opțional)",
+      "Sare și piper, după gust",
+      "2 căni de orez brun fiert (înlocuitor: quinoa fiartă sau cușcuș integral)",
+      "Opțional: ceapă verde tocată și mai multe semințe de susan pentru decor"
+    ],
+    "instructions": [
+      "Într-un bol mediu, amestecă sosul de soia, oțetul de orez, mierea (sau siropul de arțar), ghimbirul ras, usturoiul tocat și uleiul de susan. Adaugă puiul tăiat cuburi și semințele de susan, amestecând bine pentru a se marina. Lasă să stea cel puțin 10 minute la temperatura camerei (sau până la 30 de minute în frigider pentru o aromă mai intensă).",
+      "Preîncălzește friteuza cu aer la 190°C (375°F).",
+      "Așează puiul marinat într-un singur strat în coșul friteuzei cu aer. Gătește timp de 12-15 minute, întorcând cuburile de pui la jumătatea timpului de gătire, până când sunt bine gătite, suculente și ușor rumenite.",
+      "În timp ce puiul se gătește, pune buchețelele de broccoli într-un bol, stropește cu puțin ulei de măsline (dacă folosești) și condimentează cu sare și piper, după gust.",
+      "Odată ce puiul gătit a fost scos, așează broccoli în coșul friteuzei cu aer. Gătește la 190°C (375°F) timp de 6-8 minute, sau până când este fraged-crocant și ușor caramelizat. Agită coșul la jumătatea timpului de gătire.",
+      "Împarte orezul brun fiert în două boluri. Adaugă puiul cu susan și ghimbir și broccoli gătit la airfryer în fiecare bol, distribuindu-le uniform.",
+      "Opțional: decorează cu ceapă verde tocată și semințe suplimentare de susan înainte de servire. Savurează imediat sau pregătește pentru mesele săptămânii."
+    ],
+    "tags": [
+      "pui",
+      "susan",
+      "ghimbir",
+      "airfryer",
+      "proteine",
+      "bol",
+      "meal prep",
+      "asiatic",
+      "ușor"
+    ],
+    "nutrition": {
+      "kcal": 400,
+      "protein_g": 35,
+      "carbs_g": 40,
+      "fat_g": 12
+    },
+    "imageUrl": "https://pub-fc7bc8001c00468599d59941325319d4.r2.dev/recipes/bonos/bowl-pollo-sesamo-jengibre-9a4fc22b.png"
+  },
+  {
+    "seq": 164,
+    "id": "bowl-pollo-especiado-maiz-airfryer",
+    "name": "Bol de Pui Condimentat cu Porumb Copt și Quinoa la Airfryer",
+    "block": "Airfryer Bogată În Proteine",
+    "section": "Boluri/Meal Prep",
+    "prepTime": 15,
+    "servings": 2,
+    "protein": "54g",
+    "ingredients": [
+      "300g piept de pui, fără piele și os, tăiat cuburi de 2-3 cm",
+      "1 lingură de ulei de măsline extravirgin",
+      "1 linguriță de boia afumată",
+      "1 linguriță de chimen măcinat",
+      "1/2 linguriță de pudră de chili (sau boia dulce pentru o versiune mai blândă)",
+      "1/2 linguriță de usturoi pudră",
+      "1/4 linguriță de ceapă pudră",
+      "Sare și piper negru proaspăt măcinat, după gust",
+      "Suc de 1/2 lămâie sau lime",
+      "1 ardei roșu, tăiat fâșii groase",
+      "1 ardei galben, tăiat fâșii groase",
+      "1/2 ceapă roșie, tăiată julien grosier",
+      "1 cană de quinoa fiartă (aproximativ 1/2 cană de quinoa crudă)",
+      "1/2 cană de porumb dulce (proaspăt, congelat sau din conservă și scurs)",
+      "2 linguri de coriandru proaspăt tocat (pentru decor)",
+      "Felii de lămâie sau lime (pentru servire)",
+      "Opțional: 2 linguri de iaurt grecesc natural sau smântână slabă (pentru servire)"
+    ],
+    "instructions": [
+      "Într-un bol mare, combină cuburile de pui cu uleiul de măsline, boia afumată, chimen, pudră de chili, usturoi pudră, ceapă pudră, sare, piper și sucul de lămâie/lime. Amestecă bine până când puiul este uniform acoperit. Lasă la marinat în timp ce prepari legumele (minim 10 minute).",
+      "Taie ardeii și ceapa roșie în fâșii sau julien grosier. Adaugă-le în bolul cu puiul marinat și amestecă pentru ca și ele să se impregneze cu condimentele. Dacă folosești porumb congelat, pregătește-l.",
+      "Preîncălzește friteuza cu aer la 190°C (375°F) timp de 3-5 minute.",
+      "Așează amestecul de pui și legume în coșul friteuzei cu aer într-un singur strat (este posibil să fie nevoie să gătești în două tranșe dacă friteuza ta este mică pentru a evita aglomerarea).",
+      "Gătește timp de 12-15 minute, agitând coșul sau amestecând ingredientele la jumătatea timpului de gătire, până când puiul este bine gătit (fără roz la interior) și legumele sunt fragede și ușor rumenite.",
+      "În ultimele 3-5 minute de gătire, adaugă porumbul dulce în coș cu puiul și legumele pentru a se încălzi și a se rumeni puțin împreună cu restul ingredientelor.",
+      "În timp ce puiul se gătește, prepară quinoa conform instrucțiunilor de pe ambalaj (dacă nu o ai deja fiartă).",
+      "Pentru a asambla bolurile, împarte quinoa fiartă în două recipiente. Apoi, distribuie puiul condimentat, ardeii, ceapa și porumbul copt peste quinoa.",
+      "Decorează fiecare bol cu coriandru proaspăt tocat și servește cu felii de lămâie sau lime. Dacă dorești, adaugă o lingură de iaurt grecesc natural sau smântână slabă deasupra pentru o notă cremoasă."
+    ],
+    "tags": [
+      "airfryer",
+      "pui",
+      "bol",
+      "meal prep",
+      "proteine multe",
+      "condimentat",
+      "fără gluten"
+    ],
+    "nutrition": {
+      "kcal": 485,
+      "protein_g": 54,
+      "carbs_g": 38,
+      "fat_g": 12
+    },
+    "imageUrl": "https://pub-fc7bc8001c00468599d59941325319d4.r2.dev/recipes/bonos/bowl-pollo-especiado-maiz-airfryer-0a899bbd.png"
+  },
+  {
+    "seq": 165,
+    "id": "bowl-salmon-chili-lima-airfryer",
+    "name": "Bol Vibrant de Somon Chili-Lime cu Orez Brun și Legume Crocante la Airfryer",
+    "block": "Airfryer Bogată În Proteine",
+    "section": "Boluri/Meal Prep",
+    "prepTime": 15,
+    "servings": 2,
+    "protein": "36g",
+    "ingredients": [
+      "2 fileuri de somon (aprox. 150-180g fiecare)",
+      "1 cană de orez brun fiert (înlocuitor: quinoa, cușcuș integral)",
+      "1 ardei roșu, tăiat fâșii groase",
+      "1 ardei galben, tăiat fâșii groase",
+      "1/2 ceapă roșie, tăiată în sferturi",
+      "1 lingură de ulei de măsline extravirgin",
+      "Pentru marinata Chili-Lime:",
+      "2 linguri de suc proaspăt de lime",
+      "1 linguriță de pudră de chili (înlocuitor: boia dulce sau afumată pentru mai puțin picant)",
+      "1/2 linguriță de chimen măcinat",
+      "1/2 linguriță de usturoi pudră",
+      "1 lingură de miere sau sirop de agave (opțional, pentru a echilibra aromele)",
+      "Sare și piper negru, după gust",
+      "Pentru servire (opțional):",
+      "Coriandru proaspăt tocat",
+      "Felii de avocado",
+      "Sferturi de lime extra"
+    ],
+    "instructions": [
+      "Preîncălzește friteuza cu aer la 190°C (375°F). Într-un bol mic, amestecă sucul de lime, pudra de chili, chimenul, usturoiul pudră, mierea (dacă folosești), sarea și piperul pentru marinadă.",
+      "Usucă fileurile de somon cu prosoape de hârtie, apoi unge-le generos cu jumătate din marinadă. Lasă să stea în timp ce prepari legumele.",
+      "Într-un bol separat, amestecă ardeii și ceapa roșie cu lingura de ulei de măsline, sare și piper, după gust.",
+      "Așează legumele în coșul friteuzei cu aer și gătește timp de 8-10 minute, sau până când sunt fragede și ușor caramelizate, agitând coșul la jumătatea timpului de gătire. Scoate și lasă deoparte.",
+      "Așează fileurile de somon în coșul friteuzei cu aer. Gătește timp de 10-14 minute, în funcție de grosimea fileurilor și de preferința ta de gătire, sau până când somonul se desface ușor cu o furculiță. Unge somonul cu restul marinatei în ultimele 5 minute de gătire dacă dorești un plus de aromă.",
+      "Pentru a asambla bolurile: împarte orezul brun fiert în două recipiente. Adaugă legumele coapte și fileurile de somon gătite.",
+      "Servește imediat, decorat cu coriandru proaspăt, felii de avocado și sferturi de lime dacă dorești. Savurează!"
+    ],
+    "tags": [
+      "airfryer",
+      "somon",
+      "bogat în proteine",
+      "meal prep",
+      "picant",
+      "lime",
+      "pește"
+    ],
+    "nutrition": {
+      "kcal": 620,
+      "protein_g": 36,
+      "carbs_g": 50,
+      "fat_g": 28
+    },
+    "imageUrl": "https://pub-fc7bc8001c00468599d59941325319d4.r2.dev/recipes/bonos/bowl-salmon-chili-lima-airfryer-a445a74e.png"
+  },
+  {
+    "seq": 166,
+    "id": "bowl-pollo-peri-peri-verduras-airfryer",
+    "name": "Bol Vibrant de Pui Peri-Peri cu Broccoli și Ardei Roșu la Airfryer",
+    "block": "Airfryer Bogată În Proteine",
+    "section": "Boluri/Meal Prep",
+    "prepTime": 20,
+    "servings": 2,
+    "protein": "38g",
+    "ingredients": [
+      "250g piept de pui, tăiat cuburi de 2-3 cm",
+      "2 linguri de ulei de măsline extravirgin",
+      "1 lingură de suc proaspăt de lămâie",
+      "1 linguriță de oțet de vin alb (sau oțet de mere)",
+      "2 căței de usturoi, tocați mărunt (sau 1/2 linguriță de usturoi pudră)",
+      "1 linguriță de boia dulce",
+      "1/2 linguriță de boia picantă (sau 1/4 linguriță de pudră de cayenne, ajustează după gust)",
+      "1/2 linguriță de oregano uscat",
+      "1/4 linguriță de zahăr (opțional, pentru a echilibra aromele)",
+      "Sare și piper negru proaspăt măcinat, după gust",
+      "1 cană de buchețele de broccoli",
+      "1 ardei roșu mediu, tăiat fâșii groase",
+      "1/2 conopidă mică, rasă (sau procesată până la obținerea unei texturi de orez)",
+      "1 linguriță suplimentară de ulei de măsline pentru cușcuș",
+      "Coriandru proaspăt tocat (opțional, pentru servire)",
+      "Felii de lămâie (pentru servire)"
+    ],
+    "instructions": [
+      "Pregătește puiul: Într-un bol, amestecă puiul cuburi cu 2 linguri de ulei de măsline, suc de lămâie, oțet, usturoi, boia dulce, boia picantă, oregano, zahăr (dacă folosești), sare și piper. Asigură-te că puiul este bine acoperit. Lasă la marinat cel puțin 10 minute (sau până la 30 de minute în frigider pentru mai multă aromă).",
+      "Preîncălzește friteuza cu aer la 190°C (375°F).",
+      "Gătește puiul și legumele: Așează puiul marinat, buchețelele de broccoli și fâșiile de ardei roșu în coșul friteuzei cu aer într-un singur strat. Gătește în tranșe dacă este necesar pentru a evita aglomerarea.",
+      "Gătește timp de 12-15 minute, agitând coșul la jumătatea timpului de gătire (în jurul minutului 7), până când puiul este complet gătit (fără roz la interior) și legumele sunt fragede și ușor rumenite.",
+      "În timp ce puiul se gătește, prepară cușcușul de conopidă: Într-o tigaie medie la foc mediu, încălzește lingurița suplimentară de ulei de măsline. Adaugă conopida rasă, condimentează cu sare și piper după gust și sotează timp de 3-5 minute până când este fragedă, dar încă ușor crocantă.",
+      "Asamblează bolurile: Împarte cușcușul de conopidă în două boluri. Așează deasupra puiul Peri-Peri și legumele coapte.",
+      "Servește imediat, decorat cu coriandru proaspăt tocat și o felie de lămâie pentru a stoarce deasupra."
+    ],
+    "tags": [
+      "Airfryer",
+      "Pui",
+      "Peri-Peri",
+      "Sănătos",
+      "Meal Prep",
+      "Bogat în Proteine",
+      "Low Carb"
+    ],
+    "nutrition": {
+      "kcal": 420,
+      "protein_g": 38,
+      "carbs_g": 18,
+      "fat_g": 23
+    },
+    "imageUrl": "https://pub-fc7bc8001c00468599d59941325319d4.r2.dev/recipes/bonos/bowl-pollo-peri-peri-verduras-airfryer-8a87c718.png"
+  },
+  {
+    "seq": 167,
+    "id": "bowl-fiesta-ahumada-pollo-chipotle-airfryer",
+    "name": "Bol Fiesta Afumată de Pui cu Chipotle, Porumb și Orez Brun la Airfryer",
+    "block": "Airfryer Bogată În Proteine",
+    "section": "Boluri/Meal Prep",
+    "prepTime": 20,
+    "servings": 2,
+    "protein": "47g",
+    "ingredients": [
+      "400g piept de pui, tăiat cuburi de 2-3 cm",
+      "2 linguri de pastă de chipotle în adobo (înlocuitor: 1 linguriță de pudră de chipotle amestecată cu 1 lingură de apă și un strop de oțet)",
+      "2 căței de usturoi, tocați mărunt",
+      "1 lingură de suc de lime (sau lămâie)",
+      "1 linguriță de miere sau sirop de arțar (opțional, pentru a echilibra picantul)",
+      "1 linguriță de boia afumată",
+      "1/2 linguriță de chimen măcinat",
+      "1/2 linguriță de oregano uscat",
+      "Sare și piper negru, după gust",
+      "2 linguri de ulei de măsline, împărțite",
+      "1 ardei gras roșu, fără semințe și tăiat fâșii sau cuburi",
+      "1 ardei gras galben, fără semințe și tăiat fâșii sau cuburi",
+      "1/2 ceapă roșie, tăiată julien grosier",
+      "1 cană de boabe de porumb dulce, proaspăt sau congelat (decongelat)",
+      "2 căni de orez brun fiert",
+      "1 cană de fasole neagră fiartă și scursă (din conservă sau prefiartă)",
+      "1/4 cană de coriandru proaspăt tocat, pentru servire",
+      "1 avocado copt, tăiat cuburi sau felii, pentru servire",
+      "Felii de lime pentru servire (opțional)"
+    ],
+    "instructions": [
+      "Într-un bol, combină cuburile de pui cu pasta de chipotle (sau înlocuitor), usturoi tocat, suc de lime, miere (dacă folosești), boia afumată, chimen, oregano, sare, piper și 1 lingură de ulei de măsline. Amestecă bine și lasă la marinat cel puțin 15 minute (sau până la 30 de minute la temperatura camerei, sau mai mult în frigider).",
+      "Între timp, într-un alt bol, amestecă ardeii grași, ceapa roșie și porumbul cu lingura rămasă de ulei de măsline, puțină sare și piper.",
+      "Preîncălzește friteuza cu aer la 190°C (375°F) timp de 5 minute.",
+      "Așează puiul marinat în coșul friteuzei cu aer într-un singur strat (gătește în două tranșe dacă este necesar pentru a nu aglomera) și gătește timp de 10-12 minute, întorcând la jumătate, până când este rumenit și complet gătit. Scoate puiul și lasă-l deoparte.",
+      "Apoi, adaugă legumele mixte (ardei, ceapă, porumb) în coșul friteuzei cu aer. Gătește timp de 8-10 minute, amestecând la jumătatea timpului, până când sunt fragede și ușor caramelizate.",
+      "În timp ce puiul și legumele se gătesc, încălzește orezul brun și fasolea neagră (poți folosi cuptorul cu microunde sau o tigaie mică).",
+      "Pentru a asambla fiecare bol, pune o bază de orez brun și fasole neagră. Adaugă o porție generoasă de pui cu chipotle și legume coapte.",
+      "Termină cu bucăți de avocado, coriandru proaspăt tocat și o felie de lime dacă dorești un plus de prospețime. Savurează imediat sau păstrează pentru mesele săptămânii!"
+    ],
+    "tags": [
+      "airfryer",
+      "pui",
+      "chipotle",
+      "mexican",
+      "picant_ușor",
+      "mealprep",
+      "bogat_în_proteine",
+      "bol"
+    ],
+    "nutrition": {
+      "kcal": 675,
+      "protein_g": 47,
+      "carbs_g": 72,
+      "fat_g": 23
+    },
+    "imageUrl": "https://pub-fc7bc8001c00468599d59941325319d4.r2.dev/recipes/bonos/bowl-fiesta-ahumada-pollo-chipotle-airfryer-9d10767a.png"
+  },
+  {
+    "seq": 168,
+    "id": "bowl-picante-pollo-miel-sriracha",
+    "name": "Bol Picant de Pui cu Miere și Sriracha, cu Edamame și Orez Jasmin",
+    "block": "Airfryer Bogată În Proteine",
+    "section": "Boluri/Meal Prep",
+    "prepTime": 15,
+    "servings": 2,
+    "protein": "46g",
+    "ingredients": [
+      "300g piept de pui, tăiat cuburi de 2-3 cm",
+      "150g edamame congelat (fără păstăi) (înlocuitor: mazăre sau fasole verde)",
+      "100g morcovi baby (înlocuitor: morcovi tăiați rondele)",
+      "1 ardei roșu, tăiat fâșii sau cuburi",
+      "1 cană (200g) orez jasmin fiert (înlocuitor: orez brun, quinoa sau orez de conopidă)",
+      "1 lingură de ulei vegetal sau spray de gătit",
+      "Pentru Marinadă/Sos:",
+      "3 linguri de miere",
+      "2 linguri de sos sriracha (sau orice sos picant tip chili garlic)",
+      "2 linguri de sos de soia cu conținut scăzut de sare",
+      "1 lingură de oțet de orez (înlocuitor: oțet alb sau de mere)",
+      "2 căței de usturoi, tocați mărunt",
+      "1 linguriță de ghimbir proaspăt ras (opțional)",
+      "Pentru decor (opțional):",
+      "Semințe de susan",
+      "Ceapă verde tocată"
+    ],
+    "instructions": [
+      "Pregătește marinada: Într-un bol mic, amestecă mierea, sosul sriracha, sosul de soia, oțetul de orez, usturoiul tocat și ghimbirul (dacă îl folosești). Păstrează jumătate din sos pentru mai târziu și cealaltă jumătate folosește-o pentru a marina puiul.",
+      "Marinează puiul: Pune cuburile de pui într-un bol cu jumătate din marinadă. Amestecă bine pentru ca puiul să fie acoperit și lasă la marinat cel puțin 10 minute la temperatura camerei, sau până la 30 de minute în frigider.",
+      "Gătește puiul în Airfryer: Preîncălzește friteuza cu aer la 190°C (375°F). Pulverizează coșul cu ulei vegetal sau spray de gătit. Așează puiul marinat într-un singur strat în coșul friteuzei cu aer. Gătește timp de 12-15 minute, întorcând la jumătatea timpului, până când puiul este bine gătit și ușor caramelizat. Scoate și lasă deoparte.",
+      "Pregătește legumele: În timp ce puiul se gătește, în același bol unde ai marinat puiul (fără a-l spăla), adaugă edamame, morcovii baby și ardeiul roșu. Stropește cu puțin ulei vegetal și amestecă bine.",
+      "Gătește legumele în Airfryer: În aceeași friteuză cu aer (nu este necesar să o speli), gătește legumele la 190°C (375°F) timp de 8-10 minute, agitând coșul la jumătatea timpului, până când sunt fragede și ușor rumenite.",
+      "Încălzește orezul: Asigură-te că ai orezul jasmin fiert și cald. Îl poți încălzi în cuptorul cu microunde sau într-o oală mică.",
+      "Asamblează bolurile: Împarte orezul cald în două boluri. Distribuie puiul gătit și legumele coapte peste orez. Stropește cu sosul de miere și sriracha rezervat.",
+      "Decorează și servește: Dacă dorești, presară semințe de susan și ceapă verde tocată. Servește imediat și savurează bolul tău proteic."
+    ],
+    "tags": [
+      "airfryer",
+      "pui",
+      "picant",
+      "miere",
+      "sriracha",
+      "meal prep",
+      "bogat în proteine",
+      "bol"
+    ],
+    "nutrition": {
+      "kcal": 510,
+      "protein_g": 46,
+      "carbs_g": 60,
+      "fat_g": 11
+    },
+    "imageUrl": "https://pub-fc7bc8001c00468599d59941325319d4.r2.dev/recipes/bonos/bowl-picante-pollo-miel-sriracha-a89ad55b.png"
+  },
+  {
+    "seq": 169,
+    "id": "bowl-marroqui-pollo-garbanzos-especiados-airfryer",
+    "name": "Bol Marocan de Pui și Năut Condimentat cu Cușcuș și Legume la Airfryer",
+    "block": "Airfryer Bogată În Proteine",
+    "section": "Boluri/Meal Prep",
+    "prepTime": 20,
+    "servings": 2,
+    "protein": "61g",
+    "ingredients": [
+      "300g piept de pui fără piele și os, tăiat cuburi de 2-3 cm",
+      "1 conservă (400g) de năut fiert, scurs și clătit (aprox. 240g net)",
+      "80g cușcuș (bob mediu)",
+      "160ml supă de legume fierbinte sau apă fierbinte",
+      "1 dovlecel mediu (aprox. 150g), tăiat cuburi",
+      "1 ardei roșu mediu (aprox. 150g), fără semințe și tăiat cuburi",
+      "1/2 ceapă roșie mică (aprox. 50g), tocată bucăți mari",
+      "2 linguri de ulei de măsline",
+      "1 lămâie (sucul de la una, puțin mai mult pentru servire)",
+      "1 linguriță de chimen măcinat",
+      "1 linguriță de coriandru măcinat (înlocuitor: 1/2 linguriță de pătrunjel uscat)",
+      "1 linguriță de boia dulce (sau paprika)",
+      "1/2 linguriță de turmeric măcinat",
+      "1 praf de scorțișoară pudră (opțional, intensifică gustul marocan)",
+      "Sare, după gust",
+      "Piper negru proaspăt măcinat, după gust",
+      "Pătrunjel proaspăt tocat, pentru decor (opțional)"
+    ],
+    "instructions": [
+      "**Pregătește Puiul:** Într-un bol mediu, amestecă cuburile de pui cu 1 lingură de ulei de măsline, sucul de la jumătate de lămâie, chimenul, coriandrul, boia dulce, turmericul, praful de scorțișoară (dacă folosești), sare și piper. Amestecă bine pentru a acoperi tot puiul și lasă la marinat în timp ce prepari legumele (minim 10 minute).",
+      "**Pregătește Legumele și Năutul:** Într-un alt bol, combină dovlecelul, ardeiul roșu, ceapa roșie și năutul scurs. Adaugă lingura rămasă de ulei de măsline, sare și piper. Amestecă până când sunt bine acoperite.",
+      "**Gătește Cușcușul:** Într-un bol rezistent la căldură, toarnă supa de legume fierbinte (sau apă) peste cușcuș. Acoperă imediat și lasă să stea 5 minute, sau conform instrucțiunilor de pe ambalaj. După acest timp, scoate capacul și desprinde boabele de cușcuș cu o furculiță pentru a deveni afânat.",
+      "**Gătește în Airfryer (Pui):** Preîncălzește airfryer-ul la 190°C (375°F). Așează puiul marinat într-un singur strat în coșul airfryer-ului. Gătește timp de 10-12 minute, întorcând bucățile la jumătatea timpului de gătire, până când sunt rumenite și complet gătite. Scoate puiul și lasă-l deoparte pe o farfurie.",
+      "**Gătește în Airfryer (Legume și Năut):** În același airfryer (nu este necesar să cureți), așează legumele și năutul condimentate într-un singur strat. Gătește la 190°C (375°F) timp de 12-15 minute, agitând coșul la jumătatea timpului de gătire, până când legumele sunt fragede, ușor caramelizate și năutul este puțin crocant.",
+      "**Asamblează Bolul:** Împarte cușcușul fiert la baza a două boluri. Adaugă puiul gătit, legumele coapte și năutul în fiecare bol.",
+      "**Finalizare și Servire:** Opțional, stoarce puțin mai mult suc proaspăt de lămâie deasupra fiecărui bol și decorează cu pătrunjel proaspăt tocat înainte de servire. Savurează imediat sau păstrează în recipiente etanșe pentru mesele săptămânii."
+    ],
+    "tags": [
+      "bol",
+      "airfryer",
+      "pui",
+      "năut",
+      "cușcuș",
+      "marocan",
+      "condimentat",
+      "meal prep",
+      "bogat în proteine",
+      "legume"
+    ],
+    "nutrition": {
+      "kcal": 660,
+      "protein_g": 61,
+      "carbs_g": 69,
+      "fat_g": 20
+    },
+    "imageUrl": "https://pub-fc7bc8001c00468599d59941325319d4.r2.dev/recipes/bonos/bowl-marroqui-pollo-garbanzos-especiados-airfryer-e7ac6a45.png"
+  },
+  {
+    "seq": 170,
+    "id": "bowl-umami-pollo-miso-maple",
+    "name": "Bol Umami de Pui Glazurat cu Miso și Sirop de Arțar",
+    "block": "Airfryer Bogată În Proteine",
+    "section": "Boluri/Meal Prep",
+    "prepTime": 20,
+    "servings": 1,
+    "protein": "54g",
+    "ingredients": [
+      "150g piept de pui, tăiat cuburi de 2-3 cm",
+      "2 linguri de pastă de miso alb (sau miso roșu pentru o aromă mai intensă)",
+      "1 lingură de sirop de arțar (sau miere de albine)",
+      "1 lingură de sos de soia cu conținut scăzut de sare (sau tamari fără gluten)",
+      "1 linguriță de oțet de orez (sau oțet de mere)",
+      "1 cățel de usturoi, tocat mărunt",
+      "1/2 linguriță de ghimbir proaspăt ras (sau 1/4 linguriță de ghimbir pudră)",
+      "1/2 ardei roșu, tăiat fâșii sau cuburi",
+      "100g edamame congelat, fără păstăi",
+      "120g orez brun fiert",
+      "1 linguriță de ulei vegetal (ex. rapiță, floarea-soarelui) pentru airfryer dacă este necesar",
+      "Semințe de susan pentru decor (opțional)",
+      "Ceapă verde proaspăt tocată pentru decor (opțional)"
+    ],
+    "instructions": [
+      "Într-un bol, amestecă pasta de miso, siropul de arțar, sosul de soia, oțetul de orez, usturoiul și ghimbirul. Aceasta va fi marinada și glazura ta.",
+      "Adaugă cuburile de pui în jumătate din marinadă (păstrează cealaltă jumătate într-un recipient separat) și amestecă bine. Lasă la marinat cel puțin 10 minute (sau până la 30 de minute în frigider pentru mai multă aromă).",
+      "Preîncălzește airfryer-ul la 190°C (375°F). Dacă airfryer-ul tău o cere, pulverizează ușor coșul cu ulei vegetal.",
+      "Așează puiul marinat în coșul airfryer-ului într-un singur strat, fără a-l aglomera. Gătește timp de 8-10 minute, întorcând cuburile de pui la jumătatea timpului, până când puiul este gătit și ușor rumenit.",
+      "În timp ce puiul se gătește, încălzește o tigaie mică la foc mediu. Adaugă jumătatea rămasă din marinada rezervată și gătește timp de 2-3 minute, amestecând constant, până când se îngroașă ușor și devine o glazură. Dacă este prea groasă, poți adăuga o lingură de apă.",
+      "În ultimele 3-4 minute de gătire a puiului, adaugă cuburile de ardei roșu în airfryer împreună cu puiul pentru a se coace ușor până când sunt fragede, dar încă crocante.",
+      "Gătește edamame-ul conform instrucțiunilor de pe ambalaj (de obicei la cuptorul cu microunde sau prin fierbere timp de 2-3 minute).",
+      "Pentru a asambla bolul: pune orezul brun fiert la baza recipientului. Adaugă puiul glazurat din airfryer, ardeii copți și edamame-ul fiert.",
+      "Stropește cu glazura suplimentară preparată în tigaie. Decorează cu semințe de susan și ceapă verde proaspăt tocată dacă dorești și servește imediat."
+    ],
+    "tags": [
+      "airfryer",
+      "bogat în proteine",
+      "meal prep",
+      "bol",
+      "pui",
+      "miso",
+      "asiatic",
+      "glazură",
+      "sănătos",
+      "rapid"
+    ],
+    "nutrition": {
+      "kcal": 560,
+      "protein_g": 54,
+      "carbs_g": 50,
+      "fat_g": 16
+    },
+    "imageUrl": "https://pub-fc7bc8001c00468599d59941325319d4.r2.dev/recipes/bonos/bowl-umami-pollo-miso-maple-6b0e0076.png"
+  }
+];

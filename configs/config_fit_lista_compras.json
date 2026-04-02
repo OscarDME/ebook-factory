@@ -1,0 +1,49 @@
+{
+  "productName": "Lista de Compras Fitness Inteligente",
+  "language": "Español",
+  "outputDir": "src/data/fit_lista_compras/generated",
+  "generateImages": false,
+  "isGuide": true,
+  "chapters": [
+    {
+      "title": "Los Básicos que Siempre Debes Tener",
+      "sections": [
+        "Las 30 proteínas más económicas del supermercado (con precio por gramo de proteína)",
+        "Carbohidratos inteligentes: cuáles comprar y cuáles evitar",
+        "Grasas saludables baratas: aceites, frutos secos, semillas"
+      ]
+    },
+    {
+      "title": "Cómo Organizar tu Lista por Secciones del Súper",
+      "sections": [
+        "Sección de carnes y pescados: qué cortes comprar para ahorrar",
+        "Frutas y verduras: de temporada vs importadas (ahorra hasta 60%)",
+        "Pasillo de granos, legumbres y conservas: tu arsenal secreto"
+      ]
+    },
+    {
+      "title": "Plantillas de Lista de Compras Semanales",
+      "sections": [
+        "Lista semanal para pérdida de peso (presupuesto: $25-35)",
+        "Lista semanal para ganancia muscular (presupuesto: $35-50)",
+        "Lista semanal vegetariana fitness (presupuesto: $20-30)"
+      ]
+    },
+    {
+      "title": "Trucos para Ahorrar sin Sacrificar Calidad",
+      "sections": [
+        "Marcas blancas vs marcas premium: qué vale la pena y qué no",
+        "Comprar a granel: cuándo sí y cuándo no conviene",
+        "Congelar inteligentemente: qué comprar en oferta y guardar"
+      ]
+    },
+    {
+      "title": "Tu Despensa Fitness Perfecta",
+      "sections": [
+        "Inventario ideal: qué tener siempre en casa",
+        "Especias y condimentos que transforman cualquier receta fitness",
+        "Suplementos básicos vs innecesarios: dónde invertir tu dinero"
+      ]
+    }
+  ]
+}

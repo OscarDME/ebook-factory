@@ -1,0 +1,42 @@
+{
+  "productName": "Plan de Organización Semanal Fitness",
+  "language": "Español",
+  "outputDir": "src/data/fit_bonos/generated/plan_semanal",
+  "generateImages": false,
+  "isGuide": true,
+  "chapters": [
+    {
+      "title": "El Sistema de Organización en 3 Pasos",
+      "sections": [
+        "Paso 1: Define tus comidas principales y snacks del lunes al domingo",
+        "Paso 2: Haz tu lista de compras basada en el menú",
+        "Paso 3: Prepara en batch el domingo para toda la semana"
+      ]
+    },
+    {
+      "title": "Combina Comidas y Entrenamientos",
+      "sections": [
+        "Cómo alinear tu nutrición con tu rutina de ejercicios",
+        "Días de entrenamiento: más carbohidratos y proteína",
+        "Días de descanso: más grasas saludables y menos calorías"
+      ]
+    },
+    {
+      "title": "4 Plantillas Semanales Completas",
+      "sections": [
+        "Plantilla para principiantes (3 entrenamientos/semana)",
+        "Plantilla para intermedios (4-5 entrenamientos/semana)",
+        "Plantilla para avanzados (6 entrenamientos/semana)",
+        "Plantilla para personas con horarios irregulares"
+      ]
+    },
+    {
+      "title": "Herramientas y Seguimiento",
+      "sections": [
+        "Tabla de seguimiento semanal (imprimible)",
+        "Cómo evaluar tu progreso cada semana",
+        "Ajustes semanales: qué cambiar y cuándo"
+      ]
+    }
+  ]
+}

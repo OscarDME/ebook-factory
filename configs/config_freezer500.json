@@ -1,0 +1,118 @@
+{
+  "productName": "Refeições Saudáveis para Congelar",
+  "language": "Español",
+  "outputDir": "src/data/freezer500/generated",
+  "generateImages": false,
+  "blocks": [
+    {
+      "name": "Carnes Vermelhas",
+      "sections": [
+        "Carne Bovina Grelhada",
+        "Carne Moída",
+        "Carne Suína",
+        "Carne de Panela",
+        "Bifes e Filés"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Frango e Aves",
+      "sections": [
+        "Peito de Frango",
+        "Coxa e Sobrecoxa",
+        "Frango Desfiado",
+        "Frango ao Molho",
+        "Peru e Outras Aves"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Peixes e Frutos do Mar",
+      "sections": [
+        "Filé de Peixe",
+        "Salmão",
+        "Tilápia",
+        "Camarão",
+        "Atum"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Sopas e Caldos",
+      "sections": [
+        "Sopas Cremosas",
+        "Caldos Nutritivos",
+        "Sopas com Legumes",
+        "Sopas Proteicas",
+        "Cremes Detox"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Massas e Lasanhas",
+      "sections": [
+        "Lasanhas Fit",
+        "Massas com Molho",
+        "Canelones e Panquecas",
+        "Nhoque Saudável",
+        "Massas Integrais"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Acompanhamentos",
+      "sections": [
+        "Arroz e Grãos",
+        "Legumes Assados",
+        "Purês Saudáveis",
+        "Farofas Fit",
+        "Saladas Quentes"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Marmitas Completas",
+      "sections": [
+        "Marmitas Low Carb",
+        "Marmitas Proteicas",
+        "Marmitas Vegetarianas",
+        "Marmitas Express",
+        "Marmitas Fitness"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Lanches e Snacks",
+      "sections": [
+        "Empanados Fit",
+        "Bolinhos Assados",
+        "Wraps e Tortilhas",
+        "Pastéis de Forno",
+        "Lanchinhos Proteicos"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Molhos e Temperos",
+      "sections": [
+        "Molhos para Carnes",
+        "Molhos para Massas",
+        "Temperos Caseiros",
+        "Molhos Especiais",
+        "Marinados"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Sobremesas para Congelar",
+      "sections": [
+        "Sorvetes Fit",
+        "Mousses Saudáveis",
+        "Bolos para Congelar",
+        "Picolés Naturais",
+        "Doces Fit"
+      ],
+      "recipesPerSection": 10
+    }
+  ]
+}

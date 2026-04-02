@@ -1,0 +1,215 @@
+{
+  "bookTitle": "PIZZAS Y FOCACCIAS SIN GLUTEN",
+  "subtitle": "Masas crujientes, focaccias esponjosas y recetas infalibles",
+  "chapters": [
+    {
+      "n": 1,
+      "title": "Los Fundamentos de la Masa Perfecta Sin Gluten",
+      "description": "Descubre los secretos para crear bases de pizza y focaccia que rivalizan con las tradicionales. Aprende sobre las harinas sin gluten, la hidratación ideal y las técnicas de amasado y levado para obtener resultados espectaculares.",
+      "recipes": [
+        {
+          "name": "Masa Básica para Pizza Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "4 horas (incluye levado)",
+          "servings": 2,
+          "imagePrompt": "Overhead shot of a perfectly risen, slightly floured gluten-free pizza dough ball on a wooden surface, with a small bowl of gluten-free flour in the background."
+        },
+        {
+          "name": "Masa Esponjosa para Focaccia Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "3 horas (incluye levado)",
+          "servings": 4,
+          "imagePrompt": "Close-up of a glistening, airy gluten-free focaccia dough with dimpled surface, ready for baking, on parchment paper."
+        },
+        {
+          "name": "Pre-mezcla de Harinas Sin Gluten Universal",
+          "difficulty": "Fácil",
+          "time": "15 minutos",
+          "servings": "Variable",
+          "imagePrompt": "A neat pile of assorted gluten-free flours (rice, tapioca, potato starch) meticulously measured and mixed in a bowl, with measuring cups and spoons nearby."
+        }
+      ],
+      "imagePrompt": "A vibrant flat lay showcasing various gluten-free flours, binders, and essential tools for making dough, set against a rustic wooden background."
+    },
+    {
+      "n": 2,
+      "title": "Clásicos de la Pizza Sin Gluten",
+      "description": "Recrea tus pizzas favoritas sin gluten. Desde la margarita hasta la pepperoni, estas recetas te guiarán paso a paso para lograr sabores auténticos y texturas irresistibles.",
+      "recipes": [
+        {
+          "name": "Pizza Margarita Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "45 minutos",
+          "servings": 2,
+          "imagePrompt": "A classic Margherita pizza with a golden-brown, slightly blistered gluten-free crust, topped with vibrant San Marzano tomato sauce, fresh mozzarella, and basil leaves."
+        },
+        {
+          "name": "Pizza de Pepperoni Sin Gluten",
+          "difficulty": "Fácil",
+          "time": "45 minutos",
+          "servings": 2,
+          "imagePrompt": "A delicious gluten-free pepperoni pizza with crispy, curled pepperoni slices and melted cheese, photographed from a slightly elevated angle."
+        },
+        {
+          "name": "Pizza Cuatro Quesos Sin Gluten",
+          "difficulty": "Media",
+          "time": "50 minutos",
+          "servings": 2,
+          "imagePrompt": "A rich and gooey gluten-free four-cheese pizza, showcasing a blend of melted cheeses like mozzarella, gorgonzola, parmesan, and fontina."
+        },
+        {
+          "name": "Pizza de Champiñones y Trufa Sin Gluten",
+          "difficulty": "Media",
+          "time": "50 minutos",
+          "servings": 2,
+          "imagePrompt": "An elegant gluten-free pizza topped with sautéed mixed mushrooms, a drizzle of truffle oil, and fresh parsley, presented on a dark stone slab."
+        }
+      ],
+      "imagePrompt": "A mouthwatering spread of different gluten-free pizzas, showcasing a variety of toppings and golden crusts, arranged attractively on a pizza peel."
+    },
+    {
+      "n": 3,
+      "title": "Focaccias Versátiles y Llenas de Sabor",
+      "description": "La focaccia es más que un pan. Explora recetas que van desde la clásica con romero hasta versiones gourmet, perfectas como acompañamiento o plato principal ligero.",
+      "recipes": [
+        {
+          "name": "Focaccia Clásica con Romero y Sal Marina",
+          "difficulty": "Fácil",
+          "time": "3 horas (incluye levado)",
+          "servings": 6,
+          "imagePrompt": "A golden-brown, airy gluten-free focaccia baked in a cast-iron pan, generously studded with fresh rosemary sprigs and coarse sea salt flakes."
+        },
+        {
+          "name": "Focaccia de Tomates Cherry y Aceitunas",
+          "difficulty": "Fácil",
+          "time": "3 horas (incluye levado)",
+          "servings": 6,
+          "imagePrompt": "A colorful gluten-free focaccia topped with sweet cherry tomatoes, Kalamata olives, and a sprinkle of oregano, baked to perfection."
+        },
+        {
+          "name": "Focaccia de Pesto y Tomates Secos",
+          "difficulty": "Media",
+          "time": "3.5 horas (incluye levado)",
+          "servings": 6,
+          "imagePrompt": "An artistic gluten-free focaccia swirled with vibrant green pesto and dotted with savory sun-dried tomatoes."
+        },
+        {
+          "name": "Focaccia de Cebolla Caramelizada y Balsámico",
+          "difficulty": "Media",
+          "time": "4 horas (incluye levado)",
+          "servings": 6,
+          "imagePrompt": "A deeply flavorful gluten-free focaccia featuring sweet caramelized onions and a glossy balsamic glaze drizzle."
+        }
+      ],
+      "imagePrompt": "A rustic display of various gluten-free focaccias, highlighting different toppings and textures, arranged on a wooden board with olive oil."
+    },
+    {
+      "n": 4,
+      "title": "Pizzas Gourmet y de Autor",
+      "description": "Eleva tus creaciones sin gluten con combinaciones de sabores audaces y elegantes. Estas pizzas son perfectas para sorprender en ocasiones especiales o para darte un gusto.",
+      "recipes": [
+        {
+          "name": "Pizza de Prosciutto, Rúcula y Parmesano",
+          "difficulty": "Media",
+          "time": "55 minutos",
+          "servings": 2,
+          "imagePrompt": "A sophisticated gluten-free pizza topped with thinly sliced prosciutto, fresh arugula, shavings of Parmesan cheese, and a light drizzle of balsamic glaze."
+        },
+        {
+          "name": "Pizza Blanca con Espárragos y Huevo Pochado",
+          "difficulty": "Avanzada",
+          "time": "1 hora",
+          "servings": 2,
+          "imagePrompt": "An elegant gluten-free white pizza featuring tender asparagus spears, a perfectly poached egg, and a scattering of fresh herbs."
+        },
+        {
+          "name": "Pizza Vegana de Verduras Asadas y Hummus",
+          "difficulty": "Media",
+          "time": "1 hora",
+          "servings": 2,
+          "imagePrompt": "A vibrant vegan gluten-free pizza topped with a medley of colorful roasted vegetables and a dollop of creamy hummus."
+        },
+        {
+          "name": "Pizza de Salmón Ahumado y Queso Crema",
+          "difficulty": "Media",
+          "time": "50 minutos",
+          "servings": 2,
+          "imagePrompt": "A delightful gluten-free pizza spread with cream cheese, topped with delicate slices of smoked salmon, capers, and fresh dill."
+        }
+      ],
+      "imagePrompt": "A visually stunning collection of gourmet gluten-free pizzas, showcasing unique topping combinations and artistic presentation."
+    },
+    {
+      "n": 5,
+      "title": "Focaccias Especiales y Tapas",
+      "description": "Más allá de la focaccia tradicional, descubre versiones creativas que funcionan maravillosamente como aperitivos, tapas o incluso sándwiches.",
+      "recipes": [
+        {
+          "name": "Focaccia de Queso de Cabra y Miel",
+          "difficulty": "Media",
+          "time": "3.5 horas (incluye levado)",
+          "servings": 6,
+          "imagePrompt": "A delectable gluten-free focaccia topped with creamy goat cheese, a drizzle of golden honey, and a hint of thyme."
+        },
+        {
+          "name": "Focaccia de Pollo Desmenuzado y BBQ",
+          "difficulty": "Media",
+          "time": "4 horas (incluye levado)",
+          "servings": 6,
+          "imagePrompt": "A savory gluten-free focaccia loaded with shredded BBQ chicken and melted cheese."
+        },
+        {
+          "name": "Focaccia Mediterránea con Queso Feta y Olivas Negras",
+          "difficulty": "Fácil",
+          "time": "3 horas (incluye levado)",
+          "servings": 6,
+          "imagePrompt": "A flavorful gluten-free focaccia adorned with crumbled feta cheese, black olives, and sun-dried tomatoes, reminiscent of Mediterranean flavors."
+        },
+        {
+          "name": "Mini Focaccias Rellenas de Espinacas y Ricotta",
+          "difficulty": "Media",
+          "time": "4 horas (incluye levado)",
+          "servings": 12,
+          "imagePrompt": "Assortment of golden-brown mini gluten-free focaccia pockets, bursting with a creamy spinach and ricotta filling."
+        }
+      ],
+      "imagePrompt": "A colorful arrangement of gluten-free focaccia creations, presented as bite-sized tapas and elegant appetizer options."
+    },
+    {
+      "n": 6,
+      "title": "Trucos de Pizzería y Combinaciones Inesperadas",
+      "description": "Lleva tus habilidades al siguiente nivel con consejos profesionales para hornear, el manejo de la masa y la creación de combinaciones de ingredientes que te sorprenderán.",
+      "recipes": [
+        {
+          "name": "Pizza Dulce de Manzana y Canela",
+          "difficulty": "Fácil",
+          "time": "45 minutos",
+          "servings": 2,
+          "imagePrompt": "A delightful gluten-free dessert pizza topped with thinly sliced apples, warm cinnamon sugar, and a dusting of powdered sugar."
+        },
+        {
+          "name": "Focaccia de Chocolate y Frutos Rojos",
+          "difficulty": "Media",
+          "time": "3.5 horas (incluye levado)",
+          "servings": 6,
+          "imagePrompt": "A decadent gluten-free focaccia swirled with rich chocolate and topped with fresh, vibrant mixed berries."
+        },
+        {
+          "name": "Pizza Blanca con Pera, Nueces y Queso Azul",
+          "difficulty": "Media",
+          "time": "55 minutos",
+          "servings": 2,
+          "imagePrompt": "A sophisticated gluten-free white pizza featuring sweet pear slices, crunchy walnuts, and crumbled blue cheese."
+        },
+        {
+          "name": "Mini Pizzas de Huevo y Bacon",
+          "difficulty": "Fácil",
+          "time": "40 minutos",
+          "servings": 8,
+          "imagePrompt": "Fun bite-sized gluten-free mini pizzas topped with a cracked egg and crispy bacon bits."
+        }
+      ],
+      "imagePrompt": "A collection of creative and unexpected gluten-free pizza and focaccia ideas, featuring both sweet and savory flavor profiles, with a professional chef's touch."
+    }
+  ]
+}

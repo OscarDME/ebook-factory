@@ -1,0 +1,16 @@
+{
+  "title": "ИТАЛИАНСКИ КОЛЕДЕН ХЛЯБ",
+  "subtitle": "Традиционен празничен хляб — лек, вкусен и безглутенов",
+  "tipo": "recetario_bono",
+  "theme": "recetario",
+  "language": "Bulgarian",
+  "author": "Elena Petrova",
+  "audience": "Familias que celebran las fiestas y quieren hacer panettone, stollen y pan dulce sin gluten.",
+  "tone": "Festivo, nostálgico, con toque italiano. Recetas que transmiten tradición.",
+  "target": {
+    "pages": 45,
+    "wordCount": 14000,
+    "recipes": 20
+  },
+  "imageStyle": "professional food photography, christmas bakery, warm golden lighting, festive, rustic table, no text"
+}

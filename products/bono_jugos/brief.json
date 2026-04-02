@@ -1,0 +1,27 @@
+{
+  "title": "67 Rețete de Sucuri Detox",
+  "subtitle": "Sucuri Naturale pentru Detoxifiere și Energie — Din Fructe și Legume",
+  "author": "Andrei Munteanu",
+  "language": "Romanian",
+  "theme": "recetario",
+  "tipo": "recetario",
+  "tocTitle": "Cuprins",
+  "skipBlockPages": true,
+  "recipesDir": "../../src/data/bonos/generated/jugos-detox",
+  "target": { "pages": 150 },
+  "ui": {
+    "prepTime": "Timp de pregătire",
+    "servings": "Porții",
+    "protein": "Proteine",
+    "ingredients": "Ingrediente",
+    "instructions": "Instrucțiuni",
+    "nutrition": "Informații Nutriționale",
+    "kcal": "kcal",
+    "protein_label": "Proteine",
+    "carbs": "Carbohidrați",
+    "fat": "Grăsimi",
+    "minutes": "min",
+    "step": "Pas",
+    "tags": "Etichete"
+  }
+}

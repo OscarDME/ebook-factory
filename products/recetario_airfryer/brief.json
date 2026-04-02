@@ -1,0 +1,36 @@
+{
+  "title": "1001 Rețete Air Fryer",
+  "subtitle": "Cartea de Bucate Supremă pentru Air Fryer — De la Mic Dejun la Cină",
+  "author": "Andrei Munteanu",
+  "language": "Romanian",
+  "theme": "recetario",
+  "tipo": "recetario",
+  "tocTitle": "Cuprins",
+  "recipesDir": "src/data/airfryer1000/generated",
+  "target": {
+    "pages": 400
+  },
+  "ui": {
+    "prepTime": "Timp de pregătire",
+    "servings": "Porții",
+    "protein": "Proteine",
+    "ingredients": "Ingrediente",
+    "instructions": "Instrucțiuni",
+    "nutrition": "Informații Nutriționale",
+    "kcal": "kcal",
+    "protein_label": "Proteine",
+    "carbs": "Carbohidrați",
+    "fat": "Grăsimi",
+    "minutes": "min",
+    "step": "Pas",
+    "tags": "Etichete"
+  },
+  "translations": {
+    "ro": {
+      "title": "1001 Rețete Air Fryer",
+      "subtitle": "Cartea de Bucate Supremă pentru Air Fryer",
+      "author": "Andrei Munteanu",
+      "recipesDir": "src/data/airfryer1000/generated"
+    }
+  }
+}

@@ -1,0 +1,550 @@
+// TRANSLATED TO: RO
+
+export const meta = {
+  "collectionId": "bowls-proteicos-freezer",
+  "block": "Boluri Proteice",
+  "section": "Low Carb",
+  "part": 1,
+  "count": 10
+};
+
+export const recetas = [
+  {
+    "seq": 71,
+    "id": "bolas-poder-mediterraneas",
+    "name": "Bile Energetice Mediteraneene cu Conopidă și Ardei Copți",
+    "block": "Boluri Proteice",
+    "section": "Low Carb",
+    "prepTime": 45,
+    "servings": 4,
+    "protein": "36g",
+    "ingredients": [
+      "500g carne tocată de curcan (sau carne de vită slabă)",
+      "1 ou mare",
+      "2 linguri de făină de migdale",
+      "1 linguriță de oregano uscat",
+      "1 linguriță de cimbru uscat",
+      "1/2 linguriță de usturoi pudră",
+      "1/2 linguriță de ceapă pudră",
+      "1/2 linguriță de boia dulce",
+      "Sare și piper negru proaspăt măcinat, după gust",
+      "2 linguri de ulei de măsline extravirgin (împărțite)",
+      "1 conopidă medie (aprox. 600g), tăiată în buchețele",
+      "1 ardei roșu mare (aprox. 150g), tăiat fâșii groase",
+      "200g sparanghel, fără partea lemnoasă și tăiat în jumătate",
+      "Pentru Sosul Mediteranean:",
+      "1 conservă (400g) de roșii pasate (fără zahăr adăugat)",
+      "1/2 cană (120ml) de supă de legume cu conținut scăzut de sodiu",
+      "1 linguriță de oregano uscat suplimentar",
+      "1 cățel de usturoi tocat mărunt (opțional)",
+      "Sare și piper, după gust",
+      "Pătrunjel proaspăt tocat, pentru decor (opțional, se adaugă după reîncălzire)"
+    ],
+    "instructions": [
+      "**1. Pregătiți Chiftelele:** Într-un bol mare, amestecați carnea tocată de curcan cu oul, făina de migdale, 1 linguriță de oregano, 1 linguriță de cimbru, usturoiul pudră, ceapa pudră, boiaua dulce, sare și piper. Amestecați bine până se combină, dar fără a frământa excesiv. Formați aproximativ 16-20 de chiftele de aceeași dimensiune.",
+      "**2. Rumeniți Chiftelele:** Încălziți 1 lingură de ulei de măsline într-o tigaie mare la foc mediu-mare. Rumeniți chiftelele pe toate părțile până devin ușor aurii. Scoateți-le din tigaie și puneți-le deoparte. Nu este necesar să le gătiți complet în acest pas.",
+      "**3. Coaceți Legumele:** Preîncălziți cuptorul la 200°C (400°F). Într-o tavă mare de copt, amestecați buchețelele de conopidă și fâșiile de ardei roșu cu 1 lingură de ulei de măsline, sare și piper. Întindeți-le într-un singur strat și coaceți-le timp de 15 minute.",
+      "**4. Adăugați Sparanghelul:** Scoateți tava din cuptor, adăugați sparanghelul și amestecați ușor cu celelalte legume. Coaceți din nou încă 10-15 minute, sau până când toate legumele sunt fragede și ușor caramelizate.",
+      "**5. Pregătiți Sosul:** În timp ce legumele se coc, în aceeași tigaie în care ați rumenit chiftelele (sau într-una nouă, dacă preferați), adăugați cățelul de usturoi tocat și sotați timp de 30 de secunde. Încorporați roșiile pasate, supa de legume și încă 1 linguriță de oregano. Aduceți la fierbere ușoară, apoi reduceți focul și gătiți la foc mic timp de 5-7 minute, amestecând ocazional, până când sosul se îngroașă ușor. Ajustați sarea și piperul.",
+      "**6. Uniți Preparatul:** Adăugați înapoi chiftelele rumenite în sos. Gătiți la foc mic încă 10-15 minute, sau până când chiftelele sunt gătite complet și absorb aromele sosului.",
+      "**7. Asamblați Bolurile pentru Meal Prep:** Împărțiți chiftelele cu sos și legumele coapte în mod egal în 4 recipiente potrivite pentru microunde și congelare.",
+      "**8. Răciți înainte de Congelare:** Lăsați bolurile să se răcească complet la temperatura camerei (aproximativ 1-2 ore) înainte de a le acoperi etanș și a le pune la congelator. Acest lucru este crucial pentru a evita formarea cristalelor de gheață și pentru a menține textura alimentelor.",
+      "**9. Pentru Reîncălzire:** Când sunteți gata să savurați, scoateți un bol din congelator și lăsați-l să se decongeleze în frigider peste noapte, sau folosiți funcția de decongelare a cuptorului cu microunde. Încălziți în cuptorul cu microunde timp de 3-5 minute, sau până când este bine fierbinte, amestecând la jumătatea timpului. Dacă doriți, decorați cu pătrunjel proaspăt tocat înainte de servire."
+    ],
+    "tags": [
+      "mediteranean",
+      "curcan",
+      "conopidă",
+      "meal-prep",
+      "fără-gluten",
+      "keto",
+      "congelabil",
+      "low-carb"
+    ],
+    "nutrition": {
+      "kcal": 376,
+      "protein_g": 36,
+      "carbs_g": 10,
+      "fat_g": 18
+    },
+    "imageUrl": "https://pub-fc7bc8001c00468599d59941325319d4.r2.dev/recipes/bonos/bolas-poder-mediterraneas-9be9b038.png"
+  },
+  {
+    "seq": 72,
+    "id": "cuencos-keto-salmon-teriyaki-brocoli-coliflor-asados",
+    "name": "Boluri Keto cu Somon Teriyaki și Broccoli și Conopidă Coapte",
+    "block": "Boluri Proteice",
+    "section": "Low Carb",
+    "prepTime": 25,
+    "servings": 1,
+    "protein": "37g",
+    "ingredients": [
+      "**Pentru fiecare bol individual:**",
+      "150g file de somon",
+      "100g buchețele de broccoli",
+      "100g buchețele de conopidă",
+      "1 linguriță de ulei de susan (pentru legume)",
+      "Sare și piper negru proaspăt măcinat, după gust",
+      "**Pentru sosul Teriyaki Keto (pe bol):**",
+      "2 linguri de sos de soia cu conținut scăzut de sodiu sau Tamari (pentru opțiunea fără gluten)",
+      "1 lingură de oțet de orez",
+      "1-2 lingurițe de eritritol granulat sau îndulcitor lichid, după gust",
+      "1 linguriță de ghimbir proaspăt ras",
+      "1 cățel de usturoi tocat mărunt",
+      "1 linguriță de ulei de susan prăjit",
+      "1 lingură de apă (dacă este necesar pentru diluare)"
+    ],
+    "instructions": [
+      "Preîncălziți cuptorul la 200°C (390°F).",
+      "Într-un bol mic, amestecați toate ingredientele pentru sosul Teriyaki Keto până se combină bine. Gustați și ajustați dulceața, dacă este necesar. Puneți deoparte. (Pregătiți cantitatea de sos necesară pentru numărul de boluri pe care le veți face).",
+      "Tăiați broccoli și conopida în buchețele de dimensiuni similare. Într-un bol mare, amestecați-le cu 1 linguriță de ulei de susan pentru fiecare porție de legume, sare și piper. Întindeți-le pe o tavă de copt tapetată cu hârtie de pergament.",
+      "Condimentați fileurile de somon cu sare și piper. Așezați-le pe aceeași tavă cu legumele sau pe o tavă separată.",
+      "Coaceți legumele și somonul timp de 15-20 de minute, sau până când legumele sunt fragede și ușor aurii, iar somonul este gătit după preferință (aproximativ 10-15 minute pentru somon, în funcție de grosime).",
+      "Odată gătite, scoateți somonul și legumele din cuptor.",
+      "Pentru a pregăti bolurile individuale, distribuiți legumele coapte în fiecare recipient potrivit pentru congelator. Așezați un file de somon deasupra legumelor.",
+      "Stropiți generos fiecare bol cu sosul Teriyaki Keto preparat.",
+      "**Răcire înainte de congelare:** Lăsați fiecare bol să se răcească complet la temperatura camerei (aproximativ 1-2 ore) înainte de a le acoperi. Acest pas este crucial pentru a evita condensul și creșterea bacteriană.",
+      "**Congelare:** Odată reci, acoperiți recipientele etanș și congelați. Se vor păstra bine până la 3 luni.",
+      "**Reîncălzire:** Pentru a reîncălzi, îndepărtați capacul sau deschideți-l ușor. Încălziți în cuptorul cu microunde la putere medie-înaltă timp de 4-6 minute, amestecând la jumătatea timpului, sau până când conținutul este bine fierbinte. Alternativ, puteți reîncălzi într-un cuptor preîncălzit la 180°C (350°F) timp de 15-20 de minute, acoperit cu folie de aluminiu, până când este bine fierbinte."
+    ],
+    "tags": [
+      "Keto",
+      "Low Carb",
+      "Somon",
+      "Teriyaki",
+      "Meal Prep",
+      "Congelabil",
+      "Pește",
+      "Fără Gluten",
+      "Asiatic",
+      "Bol Proteic"
+    ],
+    "nutrition": {
+      "kcal": 410,
+      "protein_g": 37,
+      "carbs_g": 11,
+      "fat_g": 25
+    },
+    "imageUrl": "https://pub-fc7bc8001c00468599d59941325319d4.r2.dev/recipes/bonos/cuencos-keto-salmon-teriyaki-brocoli-coliflor-asados-e44faa36.png"
+  },
+  {
+    "seq": 73,
+    "id": "cuencos-nordicos-salmon-esparragos",
+    "name": "Boluri Nordice cu Somon și Sparanghel cu Cremă de Cocos și Lime",
+    "block": "Boluri Proteice",
+    "section": "Low Carb",
+    "prepTime": 25,
+    "servings": 4,
+    "protein": "37g",
+    "ingredients": [
+      "4 fileuri de somon (aprox. 150g fiecare)",
+      "500g sparanghel, cu capetele lemnoase îndepărtate",
+      "400g buchețele de broccoli",
+      "2 linguri de ulei de măsline extravirgin",
+      "1 linguriță de usturoi pudră",
+      "1/2 linguriță de ceapă pudră",
+      "Sare și piper negru, după gust",
+      "Pentru Crema de Cocos și Lime:",
+      "400ml (1 conservă) lapte de cocos integral (fără zahăr)",
+      "Zeama de la 1 lime mare (aprox. 2-3 linguri)",
+      "1 linguriță de mărar uscat (sau 2 linguri de mărar proaspăt tocat)",
+      "Un praf de sare și piper",
+      "Opțional: 1/4 linguriță de gumă xantan (pentru a îngroșa sosul, ajută la stabilitatea la congelare)"
+    ],
+    "instructions": [
+      "Preîncălziți cuptorul la 200°C (400°F). Acoperiți o tavă mare de copt cu hârtie de pergament.",
+      "Într-un bol mare, amestecați sparanghelul și broccoli cu 1 lingură de ulei de măsline, usturoi pudră, ceapă pudră, sare și piper. Întindeți-le într-un singur strat pe tava de copt.",
+      "Așezați fileurile de somon pe cealaltă jumătate a tăvii sau pe o a doua tavă. Stropiți-le cu lingura rămasă de ulei de măsline, condimentați cu sare și piper.",
+      "Coaceți legumele și somonul timp de 12-18 minute, sau până când somonul este gătit după preferință (temperatură internă de 63°C/145°F) și legumele sunt fragede, dar cu o ușoară crocanță. Timpul poate varia în funcție de grosimea somonului și de puterea cuptorului dumneavoastră.",
+      "În timp ce se coc, pregătiți crema de cocos și lime: Într-o cratiță mică la foc mediu, combinați laptele de cocos, zeama de lime, mărarul uscat, sarea și piperul. Aduceți la fierbere ușoară, apoi reduceți focul și gătiți la foc mic timp de 5-7 minute pentru ca aromele să se amestece și sosul să se îngroașă ușor. Dacă folosiți, adăugați guma xantan, amestecând energic pentru a evita cocoloașele, până obțineți consistența dorită.",
+      "Împărțiți somonul și legumele coapte în 4 recipiente individuale potrivite pentru congelator. Turnați o porție generoasă de cremă de cocos și lime peste fiecare porție.",
+      "Lăsați bolurile să se răcească complet la temperatura camerei (aproximativ 1-2 ore) înainte de a le acoperi etanș.",
+      "Odată reci, transferați recipientele la congelator. Se păstrează bine până la 3 luni.",
+      "Pentru reîncălzire: Îndepărtați capacul și încălziți în cuptorul cu microunde timp de 4-6 minute la putere medie-înaltă, amestecând la jumătatea timpului, sau până când este bine fierbinte. Alternativ, puteți încălzi într-o tigaie la foc mediu-mic sau în cuptor la 175°C (350°F) până când este fierbinte, adăugând puțină apă sau supă dacă sosul s-a îngroșat prea mult."
+    ],
+    "tags": [
+      "somon",
+      "pește",
+      "low-carb",
+      "keto",
+      "fără-gluten",
+      "meal-prep",
+      "congelabil",
+      "nordic",
+      "cocos",
+      "lime",
+      "omega-3"
+    ],
+    "nutrition": {
+      "kcal": 570,
+      "protein_g": 37,
+      "carbs_g": 10,
+      "fat_g": 40
+    },
+    "imageUrl": "https://pub-fc7bc8001c00468599d59941325319d4.r2.dev/recipes/bonos/cuencos-nordicos-salmon-esparragos-5c730d1f.png"
+  },
+  {
+    "seq": 74,
+    "id": "cuenco-proteico-asiatico-pollo-picante-coliflor-brocoli",
+    "name": "Bol Proteic Asiatic cu Pui Picant și „Orez” de Conopidă și Broccoli",
+    "block": "Boluri Proteice",
+    "section": "Low Carb",
+    "prepTime": 30,
+    "servings": 4,
+    "protein": "47g",
+    "ingredients": [
+      "600g carne tocată slabă de pui (aprox. 1.3 lb)",
+      "1 conopidă mare (aprox. 500g), dată pe răzătoare sau procesată pentru a face „orez”",
+      "300g broccoli, tăiat în buchețele mici",
+      "1 ardei roșu mare, fără semințe și tăiat cuburi",
+      "200g ciuperci, feliate",
+      "200g fasole verde proaspătă sau congelată, tăiată",
+      "2 linguri de ulei de cocos sau avocado",
+      "4 căței de usturoi, tocați mărunt",
+      "2 cm ghimbir proaspăt, ras",
+      "4 linguri de tamari sau sos de soia cu conținut scăzut de sodiu (fără gluten)",
+      "1 lingură de ulei de susan prăjit",
+      "1-2 lingurițe de Sriracha (sau mai mult, după gust, opțional)",
+      "Zeama de la 1 lime",
+      "Coriandru proaspăt tocat pentru decor (opțional, se adaugă la servire)",
+      "Semințe de susan prăjite pentru decor (opțional, se adaugă la servire)"
+    ],
+    "instructions": [
+      "Într-o tigaie mare sau wok, încălziți uleiul de cocos/avocado la foc mediu-mare. Adăugați carnea tocată de pui și gătiți-o, fărâmițând-o cu o lingură, până când este complet gătită și ușor rumenită. Scoateți puiul din tigaie și puneți-l deoparte.",
+      "În aceeași tigaie, adăugați usturoiul tocat și ghimbirul ras. Sotați timp de 1 minut până devin aromate.",
+      "Încorporați broccoli, ardeiul roșu, ciupercile și fasolea verde. Sotați legumele timp de 5-7 minute, până când sunt fragede, dar încă crocante (al dente).",
+      "Adăugați „orezul” de conopidă în tigaie cu legumele. Gătiți încă 3-5 minute, amestecând ocazional, până când conopida este fragedă, dar nu moale.",
+      "Reîncorporați puiul gătit în tigaie cu legumele.",
+      "Într-un bol mic, amestecați tamari, uleiul de susan, Sriracha (dacă folosiți) și zeama de lime. Turnați acest sos peste pui și legume. Gătiți încă 1-2 minute, amestecând bine pentru ca toate ingredientele să se impregneze de gust.",
+      "Luați de pe foc. Pentru congelare: Împărțiți amestecul uniform în 4 recipiente etanșe, potrivite pentru congelator. Lăsați bolurile să se răcească complet la temperatura camerei (aproximativ 1-2 ore) înainte de a le acoperi și a le transfera la congelator. Se păstrează până la 3 luni.",
+      "Pentru reîncălzire: Scoateți un bol din congelator și lăsați-l să se decongeleze în frigider peste noapte, sau folosiți funcția de decongelare a cuptorului cu microunde. Apoi, încălziți în cuptorul cu microunde timp de 3-5 minute, sau până când este bine fierbinte, amestecând la jumătatea timpului. Alternativ, îl puteți reîncălzi într-o tigaie la foc mediu până când este fierbinte.",
+      "Opțional: Serviți cu coriandru proaspăt tocat și semințe de susan prăjite."
+    ],
+    "tags": [
+      "low carb",
+      "asiatic",
+      "pui",
+      "meal prep",
+      "congelabil",
+      "fără gluten"
+    ],
+    "nutrition": {
+      "kcal": 359,
+      "protein_g": 47,
+      "carbs_g": 23,
+      "fat_g": 10
+    },
+    "imageUrl": "https://pub-fc7bc8001c00468599d59941325319d4.r2.dev/recipes/bonos/cuenco-proteico-asiatico-pollo-picante-coliflor-brocoli-7fbfe89f.png"
+  },
+  {
+    "seq": 75,
+    "id": "cuenco-power-mediterraneo-cordero-berenjena-brocoli",
+    "name": "Bol Power Mediteranean cu Miel Condimentat, Vinete și Broccoli Coapte",
+    "block": "Boluri Proteice",
+    "section": "Low Carb",
+    "prepTime": 20,
+    "servings": 4,
+    "protein": "28g",
+    "ingredients": [
+      "500g carne tocată slabă de miel",
+      "1 vânătă mare (aprox. 300g), tăiată cuburi de 2-3 cm",
+      "1 cap de broccoli (aprox. 300g), tăiat în buchețele mici",
+      "1 ardei roșu mediu, fără semințe și tăiat cuburi de 2-3 cm",
+      "2 linguri de ulei de măsline extravirgin, împărțite",
+      "1 linguriță de oregano uscat",
+      "1 linguriță de chimen măcinat",
+      "1/2 linguriță de boia dulce (paprika)",
+      "2 căței mari de usturoi, tocați mărunt (sau 1 linguriță de usturoi pudră)",
+      "Sare de mare și piper negru proaspăt măcinat, după gust"
+    ],
+    "instructions": [
+      "Preîncălziți cuptorul la 200°C (400°F). Acoperiți o tavă mare de copt cu hârtie de copt.",
+      "Într-un bol mare, combinați vânătă, broccoli și ardeiul roșu. Stropiți cu 1 lingură de ulei de măsline, o jumătate de linguriță de oregano, sare și piper. Amestecați bine pentru ca legumele să fie acoperite uniform.",
+      "Întindeți legumele într-un singur strat pe tava de copt pregătită. Coaceți în cuptorul preîncălzit timp de 20-25 de minute, sau până când legumele sunt fragede și ușor rumenite. Amestecați la jumătatea timpului de coacere.",
+      "În timp ce legumele se coc, încălziți lingura rămasă de ulei de măsline într-o tigaie mare la foc mediu-mare. Adăugați carnea tocată de miel și gătiți-o, fărâmițând-o cu o lingură, până când este complet rumenită și gătită. Scurgeți orice exces de grăsime.",
+      "Reduceți focul la mediu. Adăugați usturoiul tocat, jumătatea de linguriță rămasă de oregano, chimenul și boiaua dulce la mielul gătit. Gătiți încă 1-2 minute, amestecând constant, până când mirodeniile sunt aromate.",
+      "Împărțiți mielul condimentat și legumele coapte uniform în 4 recipiente individuale potrivite pentru congelator.",
+      "Lăsați bolurile să se răcească *complet* la temperatura camerei înainte de a le acoperi etanș. Acest pas este crucial pentru a evita condensul și formarea cristalelor de gheață, ceea ce ajută la menținerea calității alimentelor la congelare.",
+      "Congelați bolurile până la 3 luni.",
+      "**Pentru reîncălzire:** Îndepărtați capacul sau deschideți un colț al recipientului pentru ventilare. Încălziți în cuptorul cu microunde timp de 4-6 minute, amestecând la jumătatea timpului de gătire, până când conținutul este bine fierbinte. Alternativ, transferați conținutul bolului într-o tavă de copt și încălziți la 180°C (350°F) timp de 15-20 de minute, sau până când este fierbinte complet."
+    ],
+    "tags": [
+      "mediteranean",
+      "miel",
+      "low-carb",
+      "meal prep",
+      "congelabil",
+      "fără gluten"
+    ],
+    "nutrition": {
+      "kcal": 430,
+      "protein_g": 28,
+      "carbs_g": 13,
+      "fat_g": 29
+    },
+    "imageUrl": "https://pub-fc7bc8001c00468599d59941325319d4.r2.dev/recipes/bonos/cuenco-power-mediterraneo-cordero-berenjena-brocoli-14344ba6.png"
+  },
+  {
+    "seq": 76,
+    "id": "cuenco-oriental-keto-cerdo-jengibre-coles",
+    "name": "Bol Oriental Keto cu Carne de Porc și Glazură de Ghimbir și Varză Sotată",
+    "block": "Boluri Proteice",
+    "section": "Low Carb",
+    "prepTime": 25,
+    "servings": 4,
+    "protein": "32g",
+    "ingredients": [
+      "450g mușchiuleț de porc sau file, tăiat cuburi de 2-3 cm",
+      "1 lingură de ulei de avocado sau cocos",
+      "4 linguri de tamari (sau sos de soia cu conținut scăzut de sodiu)",
+      "2 linguri de oțet de orez",
+      "1 linguriță de ulei de susan prăjit",
+      "1 lingură de ghimbir proaspăt ras (pentru glazură)",
+      "2 căței de usturoi tocați (pentru glazură)",
+      "1-2 lingurițe de eritritol sau îndulcitor keto granulat (după gust)",
+      "1/4 linguriță de fulgi de chili (opțional)",
+      "1 lingură de ulei de avocado sau cocos (pentru sotare)",
+      "300g varză de Bruxelles, tăiată în jumătate",
+      "200g varză albă, feliată fin",
+      "1 ardei roșu mediu, tăiat fâșii subțiri",
+      "2 căței de usturoi tocați (pentru sotare)",
+      "1 linguriță de ghimbir proaspăt ras (pentru sotare)",
+      "Semințe de susan (pentru decor, opțional)",
+      "Cibule proaspăt tocat (pentru decor, opțional)"
+    ],
+    "instructions": [
+      "Într-un bol mic, combinați tamari, oțetul de orez, uleiul de susan, 1 lingură de ghimbir ras, 2 căței de usturoi tocați și eritritolul (și fulgii de chili dacă folosiți). Amestecați bine și puneți deoparte pentru glazură.",
+      "Încălziți 1 lingură de ulei într-o tigaie mare sau wok la foc mediu-mare. Adăugați cuburile de carne de porc și gătiți-le până sunt rumenite pe toate părțile și gătite, aproximativ 5-7 minute. Scoateți carnea de porc din tigaie și puneți-o deoparte.",
+      "Puneți din nou tigaia la foc mediu-înalt și adăugați 1 lingură de ulei. Adăugați varza de Bruxelles, varza feliată și ardeiul roșu. Sotați timp de 5-7 minute, sau până când legumele sunt fragede, dar încă crocante.",
+      "Adăugați cei 2 căței de usturoi tocați și 1 linguriță de ghimbir ras la legumele sotate. Gătiți încă 1 minut, până devin aromate.",
+      "Puneți înapoi carnea de porc în tigaie cu legumele. Turnați amestecul de glazură de ghimbir peste carne de porc și legume. Gătiți, amestecând constant, timp de 2-3 minute, până când glazura se îngroașă ușor și acoperă bine toate ingredientele.",
+      "Luați de pe foc. Împărțiți preparatul în 4 recipiente individuale potrivite pentru congelator. Lăsați să se răcească complet la temperatura camerei înainte de a le acoperi etanș.",
+      "Odată reci, transferați recipientele la congelator. Se pot păstra până la 3 luni.",
+      "Pentru reîncălzire: Scoateți un bol din congelator și îndepărtați capacul. Încălziți în cuptorul cu microunde timp de 4-6 minute, amestecând la jumătatea timpului, sau până când este bine fierbinte. Dacă preferați, puteți reîncălzi într-o tigaie la foc mediu, adăugând un strop de apă sau supă pentru a preveni uscarea."
+    ],
+    "tags": [
+      "Keto",
+      "Low Carb",
+      "Oriental",
+      "Porc",
+      "Meal Prep",
+      "Congelabil",
+      "Fără Gluten"
+    ],
+    "nutrition": {
+      "kcal": 300,
+      "protein_g": 32,
+      "carbs_g": 12,
+      "fat_g": 13
+    },
+    "imageUrl": "https://pub-fc7bc8001c00468599d59941325319d4.r2.dev/recipes/bonos/cuenco-oriental-keto-cerdo-jengibre-coles-46880e8a.png"
+  },
+  {
+    "seq": 77,
+    "id": "cuenco-tex-mex-pavo-especiado-coliflor",
+    "name": "Bol Tex-Mex cu Curcan Condimentat, Orez de Conopidă și Ardei Copți",
+    "block": "Boluri Proteice",
+    "section": "Low Carb",
+    "prepTime": 45,
+    "servings": 4,
+    "protein": "35g",
+    "ingredients": [
+      "500g carne tocată de curcan (93% slabă)",
+      "1 conopidă mare (aprox. 600g), dată pe răzătoare sau procesată pentru a face „orez”",
+      "1 ardei roșu mare, tăiat fâșii",
+      "1 ardei verde mare, tăiat fâșii",
+      "1/2 ceapă roșie, tăiată julienne groasă",
+      "1 dovlecel mediu, tăiat jumătăți de lună sau cuburi",
+      "2 linguri de ulei de măsline extravirgin",
+      "2 căței de usturoi tocați",
+      "1 linguriță de chimen măcinat",
+      "1 linguriță de pudră de chili (sau boia iute)",
+      "1/2 linguriță de oregano uscat",
+      "1/4 linguriță de piper cayenne (opțional, pentru mai mult picant)",
+      "Sare și piper negru, după gust",
+      "Zeama de la 1 lime",
+      "1/4 cană de coriandru proaspăt tocat"
+    ],
+    "instructions": [
+      "Preîncălziți cuptorul la 200°C (390°F).",
+      "Într-o tavă mare de copt, amestecați ardeii, ceapa roșie și dovlecelul cu 1 lingură de ulei de măsline, sare, piper și jumătate din chimen. Întindeți-le într-un singur strat și coaceți-le timp de 20-25 de minute, sau până când legumele sunt fragede și ușor caramelizate. Puneți deoparte.",
+      "Între timp, încălziți lingura rămasă de ulei de măsline într-o tigaie mare la foc mediu-înalt. Adăugați carnea tocată de curcan și gătiți-o, fărâmițând-o cu o lingură, până când este rumenită și gătită complet (aproximativ 8-10 minute). Scurgeți excesul de grăsime, dacă este necesar.",
+      "Adăugați usturoiul tocat, chimenul rămas, pudra de chili, oregano și piperul cayenne (dacă folosiți) în tigaie cu curcanul. Gătiți încă 1-2 minute, amestecând constant, până când mirodeniile sunt aromate. Condimentați cu sare și piper, după gust. Luați de pe foc.",
+      "În aceeași tigaie (sau una nouă), sotați „orezul” de conopidă la foc mediu-înalt timp de 5-7 minute, sau până când este fraged, dar încă cu o anumită textură. Luați de pe foc și amestecați cu zeama de lime și coriandrul proaspăt tocat. Condimentați cu sare și piper.",
+      "Pentru a asambla bolurile: împărțiți „orezul” de conopidă între 4 recipiente potrivite pentru congelator. Apoi, distribuiți curcanul condimentat și legumele coapte peste orezul de conopidă în fiecare recipient.",
+      "Lăsați bolurile să se răcească complet la temperatura camerei înainte de a le acoperi și a le transfera la congelator. Se pot păstra congelate până la 3 luni.",
+      "Pentru reîncălzire: îndepărtați capacul sau deschideți un colț pentru ventilare. Încălziți în cuptorul cu microunde timp de 4-6 minute, sau până când este bine fierbinte, amestecând la jumătatea timpului de gătire. Alternativ, preîncălziți cuptorul la 175°C (350°F) și coaceți conținutul bolului (transferat într-un recipient potrivit pentru cuptor) timp de 20-25 de minute, sau până când este fierbinte. Dacă doriți, adăugați o lingură de avocado cuburi sau smântână după reîncălzire."
+    ],
+    "tags": [
+      "mexican",
+      "tex-mex",
+      "curcan",
+      "conopidă",
+      "legume coapte",
+      "meal prep",
+      "congelabil",
+      "fără gluten",
+      "keto",
+      "paleo"
+    ],
+    "nutrition": {
+      "kcal": 380,
+      "protein_g": 35,
+      "carbs_g": 18,
+      "fat_g": 20
+    },
+    "imageUrl": "https://pub-fc7bc8001c00468599d59941325319d4.r2.dev/recipes/bonos/cuenco-tex-mex-pavo-especiado-coliflor-0fb49199.png"
+  },
+  {
+    "seq": 78,
+    "id": "cuenco-rustico-ternera-champinones-coliflor",
+    "name": "Bol Rustic cu Carne de Vită și Ciuperci cu Cremă de Conopidă și Spanac",
+    "block": "Boluri Proteice",
+    "section": "Low Carb",
+    "prepTime": 35,
+    "servings": 4,
+    "protein": "43g",
+    "ingredients": [
+      "600g carne de vită pentru tocană sau mușchiuleț, tăiată în fâșii groase",
+      "1 conopidă mare (aprox. 800g), tăiată bucăți",
+      "400g ciuperci proaspete, feliate",
+      "200g spanac baby proaspăt",
+      "1 ceapă medie, tocată mărunt",
+      "2 căței de usturoi, tocați",
+      "2-3 linguri de ulei de măsline extravirgin",
+      "100ml smântână pentru gătit low-carb (sau frișcă/cremă de cocos pentru o opțiune cu sau fără lactate)",
+      "1 linguriță de boia afumată dulce (sau iute, după gust)",
+      "1/2 linguriță de cimbru uscat",
+      "120ml supă de carne (cu conținut scăzut de sodiu)",
+      "Sare și piper negru proaspăt măcinat, după gust"
+    ],
+    "instructions": [
+      "**1. Pregătiți Piureul de Conopidă:** Gătiți conopida tăiată bucăți la abur sau fiartă în apă cu sare până devine foarte fragedă (aproximativ 10-15 minute). Scurgeți bine conopida, asigurându-vă că eliminați excesul de apă. Transferați conopida într-un robot de bucătărie sau într-un bol mare. Adăugați smântâna pentru gătit, sare și piper. Paseți sau zdrobiți până obțineți un piure fin și cremos. Puneți deoparte.",
+      "**2. Gătiți Carnea de Vită:** Tăiați carnea de vită în fâșii groase și condimentați-o generos cu sare și piper. Încălziți 1 lingură de ulei de măsline într-o tigaie mare la foc mediu-înalt. Gătiți carnea de vită în tranșe, pentru a nu supraîncărca tigaia, până devine rumenită pe toate părțile (aproximativ 2-3 minute pe tranșă). Nu este necesar să fie gătită complet, deoarece se va găti până la capăt cu legumele. Scoateți carnea de vită din tigaie și puneți-o deoparte.",
+      "**3. Sotați Ciupercile și Legumele:** În aceeași tigaie, adăugați încă 1-2 linguri de ulei dacă este necesar. Adăugați ceapa tocată și gătiți-o până devine transparentă (aproximativ 5 minute). Adăugați usturoiul tocat și gătiți încă 1 minut până devine aromat. Încorporați ciupercile feliate și cimbrul. Gătiți, amestecând ocazional, până când ciupercile își eliberează apa și se rumenesc ușor (aproximativ 7-10 minute). Adăugați boiaua afumată și gătiți timp de 1 minut, amestecând constant. Încorporați spanacul baby și gătiți doar până se ofilește (1-2 minute).",
+      "**4. Combinați și Creați Sosul:** Puneți înapoi carnea de vită în tigaie cu legumele. Turnați supa de carne și răzuiți fundul tigăii pentru a desprinde orice bucățele caramelizate. Aduceți la fierbere ușoară și gătiți timp de aproximativ 2-3 minute, permițând sosului să se reducă ușor. Gustați și ajustați sarea și piperul, dacă este necesar.",
+      "**5. Asamblare și Răcire:** Împărțiți piureul de conopidă în 4 recipiente potrivite pentru congelator. Distribuiți amestecul de carne de vită și ciuperci peste piureul de conopidă în fiecare recipient. Lăsați bolurile să se răcească complet la temperatura camerei (aproximativ 1-2 ore) înainte de a le acoperi și a le refrigera sau congela. Acest pas este crucial pentru a evita condensul și pentru a asigura o bună calitate la decongelare.",
+      "**6. Pentru Congelare și Reîncălzire:** Odată reci, acoperiți etanș recipientele și congelați-le până la 3 luni. Pentru reîncălzire: Îndepărtați capacul sau deschideți-l ușor. Încălziți direct din congelator în cuptorul cu microunde la putere medie-înaltă timp de 5-7 minute, sau până când este bine fierbinte, amestecând la jumătatea timpului. De asemenea, puteți decongela în frigider peste noapte și apoi încălzi în cuptorul cu microunde timp de 2-3 minute sau în cuptorul preîncălzit la 180°C (350°F) timp de 15-20 de minute, acoperit cu folie de aluminiu."
+    ],
+    "tags": [
+      "Carne de Vită",
+      "Carne",
+      "Ciuperci",
+      "Conopidă",
+      "Spanac",
+      "Low-carb",
+      "Congelabil",
+      "Meal Prep",
+      "Proteină"
+    ],
+    "nutrition": {
+      "kcal": 475,
+      "protein_g": 43,
+      "carbs_g": 14,
+      "fat_g": 28
+    },
+    "imageUrl": "https://pub-fc7bc8001c00468599d59941325319d4.r2.dev/recipes/bonos/cuenco-rustico-ternera-champinones-coliflor-b91efebb.png"
+  },
+  {
+    "seq": 79,
+    "id": "cuenco-camarones-limon-oregano-brocoli-calabacin",
+    "name": "Bol Răcoritor cu Creveți cu Lămâie și Oregano cu Orez de Broccoli și Dovlecel",
+    "block": "Boluri Proteice",
+    "section": "Low Carb",
+    "prepTime": 30,
+    "servings": 4,
+    "protein": "35g",
+    "ingredients": [
+      "600g creveți mari, curățați și decorticați (proaspeți sau decongelați)",
+      "2 linguri de ulei de măsline extravirgin, și puțin mai mult pentru boluri",
+      "4 căței de usturoi tocați mărunt",
+      "1 lămâie mare (zeamă și coajă rasă)",
+      "1 linguriță de oregano uscat (sau 2 lingurițe de oregano proaspăt tocat)",
+      "1/2 linguriță de fulgi de ardei iute (opțional, pentru o notă picantă)",
+      "Sare de mare și piper negru proaspăt măcinat, după gust",
+      "600g broccoli (aproximativ 2 căpățâni medii), tăiat în buchețele",
+      "400g dovlecel (aproximativ 2 medii), tăiat bucăți mari",
+      "2 linguri de apă sau supă de legume (pentru „orezul” de broccoli)",
+      "Pătrunjel proaspăt tocat pentru decor (opțional)"
+    ],
+    "instructions": [
+      "Pregătiți „orezul” de broccoli și dovlecel: Spălați și uscați broccoli și dovlecelul. Procesati buchețelele de broccoli într-un robot de bucătărie până obțineți o textură similară cu cea a orezului (nu procesați prea mult pentru a evita transformarea în piure). Faceți același lucru cu bucățile de dovlecel, dar separat, astfel încât să rămână bucăți puțin mai mari și să ajute la absorbția umidității.",
+      "Gătiți „orezul” de broccoli: Într-o tigaie mare la foc mediu, încălziți 1 lingură de ulei de măsline. Adăugați broccoli procesat, apa sau supa de legume, un praf de sare și piper. Gătiți acoperit timp de 5-7 minute, amestecând ocazional, până când este fraged, dar încă crocant. Luați de pe foc și puneți deoparte într-un bol mare.",
+      "Sotați dovlecelul: În aceeași tigaie, încălziți 1/2 lingură de ulei de măsline. Adăugați dovlecelul procesat și sotați la foc mediu-înalt timp de 3-4 minute, amestecând frecvent, până când este ușor fraged și lichidul s-a evaporat. Luați de pe foc și amestecați ușor cu broccoli rezervat.",
+      "Pregătiți și gătiți creveții: Între timp, într-un bol, amestecați creveții curățați și decorticați cu 1/2 lingură de ulei de măsline, usturoiul tocat, coaja rasă de lămâie, oregano, fulgii de ardei roșu (dacă folosiți), sare și piper. Asigurați-vă că creveții sunt bine acoperiți cu amestecul de condimente.",
+      "Gătiți creveții: În aceeași tigaie curată (sau una nouă), încălziți 1/2 lingură rămasă de ulei de măsline la foc mediu-înalt. Adăugați creveții într-un singur strat (gătiți-i în tranșe dacă este necesar pentru a nu supraîncărca tigaia) și gătiți timp de 2-3 minute pe fiecare parte, sau până când sunt roz și gătiti. Stoarceți zeama de lămâie direct peste creveți chiar înainte de a-i lua de pe foc.",
+      "Asamblați bolurile: Împărțiți „orezul” de broccoli și dovlecel în 4 recipiente individuale potrivite pentru congelare. Așezați o porție de creveți cu lămâie și oregano peste fiecare strat de legume. Dacă doriți, decorați cu pătrunjel proaspăt tocat.",
+      "Răcire și congelare: Lăsați bolurile să se răcească complet la temperatura camerei (aproximativ 1-2 ore) înainte de a le acoperi etanș. Odată reci și bine sigilate, transferați-le la congelator. Se păstrează perfect până la 3 luni.",
+      "Pentru reîncălzire: Scoateți un bol din congelator. Dacă folosiți cuptorul cu microunde, deschideți capacul sau lăsați-l ușor deschis pentru ventilare. Încălziți la putere maximă timp de 4-6 minute, sau până când este bine fierbinte și creveții s-au decongelat și încălzit complet. Alternativ, puteți reîncălzi într-un cuptor preîncălzit la 175°C (350°F) timp de 20-25 de minute, acoperit cu folie de aluminiu pentru a preveni uscarea."
+    ],
+    "tags": [
+      "low carb",
+      "fructe de mare",
+      "creveți",
+      "fără gluten",
+      "mediteranean",
+      "meal prep",
+      "congelabil"
+    ],
+    "nutrition": {
+      "kcal": 317,
+      "protein_g": 35.2,
+      "carbs_g": 14,
+      "fat_g": 15.8
+    },
+    "imageUrl": "https://pub-fc7bc8001c00468599d59941325319d4.r2.dev/recipes/bonos/cuenco-camarones-limon-oregano-brocoli-calabacin-26750194.png"
+  },
+  {
+    "seq": 80,
+    "id": "cuenco-mediterraneo-pollo-limon-zaatar-cuscus-coliflor",
+    "name": "Bol Mediteranean cu Pui cu Lămâie și Za'atar cu Cușcuș de Conopidă",
+    "block": "Boluri Proteice",
+    "section": "Low Carb",
+    "prepTime": 50,
+    "servings": 4,
+    "protein": "40g",
+    "ingredients": [
+      "720g (aprox. 4 bucăți) piept de pui dezosat și fără piele",
+      "4 linguri de ulei de măsline extravirgin, împărțite",
+      "2 lămâi, zeama și coaja rasă",
+      "2 lingurițe de Za'atar",
+      "1 linguriță de boia dulce (paprika)",
+      "Sare și piper negru, după gust",
+      "1 conopidă mare (aprox. 800g), în buchețele",
+      "1 dovlecel mediu, tăiat cuburi de 1.5 cm",
+      "1 ardei roșu, fără semințe și tăiat cuburi de 1.5 cm",
+      "1 ceapă roșie mică, tăiată cuburi mari",
+      "2 linguri de pătrunjel proaspăt tocat (pentru decor, opțional după încălzire)",
+      "4 linguri de măsline Kalamata, fără sâmburi și tăiate în jumătate (opțional)"
+    ],
+    "instructions": [
+      "Preîncălziți cuptorul la 200°C (400°F). Acoperiți două tăvi de copt cu hârtie de pergament.",
+      "Într-un bol mare, combinați 2 linguri de ulei de măsline, zeama și coaja rasă de la 1 lămâie, 1 linguriță de Za'atar, boiaua, sare și piper. Adăugați piepturile de pui și amestecați bine pentru a le acoperi. Lăsați să se marineze timp de 15-20 de minute.",
+      "Într-un alt bol, amestecați dovlecelul, ardeiul roșu și ceapa roșie cu 1 lingură de ulei de măsline, zeama de la 1/2 lămâie, sare și piper. Întindeți legumele pe una dintre tăvile de copt și puiul marinat pe cealaltă.",
+      "Coaceți legumele timp de 20-25 de minute, sau până când sunt fragede și ușor rumenite. Coaceți puiul timp de 20-25 de minute, sau până când este gătit (temperatura internă de 74°C/165°F). Lăsați puiul să se odihnească câteva minute înainte de a-l tăia în fâșii sau cuburi.",
+      "În timp ce puiul și legumele se coc, procesați buchețelele de conopidă într-un robot de bucătărie până obțineți o textură similară cu cea a cușcușului sau a orezului. Într-o tigaie mare la foc mediu-înalt, încălziți lingura rămasă de ulei de măsline. Adăugați cușcușul de conopidă și sotați timp de 5-7 minute, amestecând ocazional, până când este fraged, dar încă crocant. Condimentați cu sare, piper și zeama de la 1/2 lămâie rămasă și 1 linguriță de Za'atar.",
+      "Împărțiți cușcușul de conopidă gătit în 4 recipiente potrivite pentru congelator. Așezați o porție de pui gătit și legumele coapte peste cușcușul de conopidă în fiecare recipient. Dacă folosiți, adăugați măslinele Kalamata.",
+      "Lăsați bolurile să se răcească complet la temperatura camerei (acest lucru este crucial pentru a evita formarea cristalelor de gheață și pentru a menține textura) înainte de a le acoperi etanș.",
+      "Congelați bolurile până la 3 luni.",
+      "Pentru reîncălzire: Îndepărtați capacul și încălziți în cuptorul cu microunde timp de 3-5 minute, sau până când este bine fierbinte, amestecând la jumătatea timpului. Alternativ, puteți reîncălzi într-un cuptor preîncălzit la 175°C (350°F) timp de 20-25 de minute, sau până când este fierbinte. Dacă doriți, decorați cu pătrunjel proaspăt tocat înainte de servire."
+    ],
+    "tags": [
+      "Mediteranean",
+      "Pui",
+      "LowCarb",
+      "FărăGluten",
+      "Congelabil",
+      "MealPrep",
+      "Zaatar",
+      "Conopidă",
+      "Lămâie"
+    ],
+    "nutrition": {
+      "kcal": 550,
+      "protein_g": 40,
+      "carbs_g": 25,
+      "fat_g": 30
+    },
+    "imageUrl": "https://pub-fc7bc8001c00468599d59941325319d4.r2.dev/recipes/bonos/cuenco-mediterraneo-pollo-limon-zaatar-cuscus-coliflor-9f6b3103.png"
+  }
+];

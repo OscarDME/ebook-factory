@@ -1,0 +1,118 @@
+{
+  "productName": "Saladas Perfeitas para o Dia a Dia",
+  "language": "Español",
+  "outputDir": "src/data/saladas500/generated",
+  "generateImages": false,
+  "blocks": [
+    {
+      "name": "Saladas Verdes",
+      "sections": [
+        "Saladas com Folhas",
+        "Saladas Detox",
+        "Saladas com Rúcula",
+        "Saladas com Espinafre",
+        "Saladas com Couve"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Saladas Proteicas",
+      "sections": [
+        "Saladas com Frango",
+        "Saladas com Atum",
+        "Saladas com Ovo",
+        "Saladas com Camarão",
+        "Saladas com Carne"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Saladas com Grãos e Cereais",
+      "sections": [
+        "Saladas com Quinoa",
+        "Saladas com Grão-de-Bico",
+        "Saladas com Lentilha",
+        "Saladas com Feijão",
+        "Saladas com Arroz Integral"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Saladas de Frutas e Agridoces",
+      "sections": [
+        "Saladas com Manga",
+        "Saladas com Morango",
+        "Saladas com Maçã",
+        "Saladas Tropicais",
+        "Saladas Cítricas"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Saladas Internacionais",
+      "sections": [
+        "Saladas Mediterrâneas",
+        "Saladas Asiáticas",
+        "Saladas Mexicanas",
+        "Saladas Italianas",
+        "Saladas Árabes"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Saladas Low Carb",
+      "sections": [
+        "Saladas Keto",
+        "Saladas sem Carboidrato",
+        "Saladas com Abacate",
+        "Saladas com Queijo",
+        "Saladas Cetogênicas"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Saladas Veganas",
+      "sections": [
+        "Saladas com Tofu",
+        "Saladas com Cogumelos",
+        "Saladas com Nozes",
+        "Saladas com Sementes",
+        "Saladas Cruas"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Saladas Quentes",
+      "sections": [
+        "Saladas Grelhadas",
+        "Saladas Assadas",
+        "Saladas com Legumes Quentes",
+        "Saladas com Massa Quente",
+        "Saladas Mistas"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Molhos para Salada",
+      "sections": [
+        "Molhos Cremosos",
+        "Vinagretes",
+        "Molhos Cítricos",
+        "Molhos Orientais",
+        "Molhos Especiais"
+      ],
+      "recipesPerSection": 10
+    },
+    {
+      "name": "Acompanhamentos para Salada",
+      "sections": [
+        "Croutons Fit",
+        "Toppings Crocantes",
+        "Pães e Torradas",
+        "Chips de Legumes",
+        "Complementos Proteicos"
+      ],
+      "recipesPerSection": 10
+    }
+  ]
+}
